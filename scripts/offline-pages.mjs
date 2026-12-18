@@ -1,6 +1,6 @@
 // Writes public/offline-pages.json: every page the service worker caches on install.
 import fs from 'node:fs';
-const pages = ['/', '/progress', '/mock'];
+const pages = ['/', '/practice', '/progress', '/mock'];
 const years = new Set();
 for (const f of fs.readdirSync('content').filter((f) => f.endsWith('.json'))) {
   const c = JSON.parse(fs.readFileSync(`content/${f}`, 'utf8'));

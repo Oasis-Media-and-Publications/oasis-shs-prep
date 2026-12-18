@@ -1,7 +1,7 @@
 {
-  "name": "WASSCE Question Bank",
-  "short_name": "Question Bank",
-  "description": "WASSCE-style Additional Mathematics and Mathematics practice, marked step by step.",
+  "name": "Oasis SHS Prep",
+  "short_name": "SHS Prep",
+  "description": "SHS Additional Mathematics textbook, WASSCE-style practice and mock papers.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

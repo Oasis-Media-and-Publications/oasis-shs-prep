@@ -8,7 +8,7 @@ export type QMeta = { chapter: string; chapterTitle: string; sk: string; skill: 
 export default function ProgressView({ meta }: { meta: Record<string, QMeta> }) {
   const { att } = useProgress();
   const ids = Object.keys(att).filter((id) => meta[id]);
-  if (!ids.length) return <p>You haven&apos;t answered any questions yet. <Link href="/">Choose a chapter</Link> to start.</p>;
+  if (!ids.length) return <p>You haven&apos;t answered any questions yet. <Link href="/practice">Choose a chapter</Link> to start.</p>;
 
   const bySkill = new Map<string, { m: QMeta; e: number; t: number; n: number }>();
   for (const id of ids) {

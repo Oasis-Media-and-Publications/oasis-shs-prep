@@ -26,7 +26,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ chapte
   }));
   return (
     <>
-      <Link href="/" className="back">← All chapters</Link>
+      <Link href="/practice" className="back">← All chapters</Link>
       <h2>{SUBJECTS[c.subject].name} · Year {c.year}, Chapter {c.ch}: {c.title}</h2>
       {c.book && <p className="small"><a href={c.book}>Read this chapter in the online textbook</a></p>}
       <Suspense>

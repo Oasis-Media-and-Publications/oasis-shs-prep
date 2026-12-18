@@ -3,10 +3,11 @@ import Link from 'next/link';
 import './globals.css';
 import SWRegister from '@/components/SWRegister';
 import HashRedirect from '@/components/HashRedirect';
+import Nav from '@/components/Nav';
 
 export const metadata: Metadata = {
-  title: { default: 'WASSCE Question Bank', template: '%s · WASSCE Question Bank' },
-  description: 'WASSCE-style Additional Mathematics and Mathematics practice for SHS students, marked step by step the way WAEC examiners mark.',
+  title: { default: 'Oasis SHS Prep', template: '%s · Oasis SHS Prep' },
+  description: 'The SHS Additional Mathematics textbook, WASSCE-style practice questions and timed mock papers, for Ghana\'s new curriculum.',
   manifest: '/manifest.webmanifest',
   icons: { icon: '/icons/icon-192.png', apple: '/icons/icon-192.png' },
 };
@@ -23,14 +24,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="top">
           <div className="in">
-            <h1><Link href="/" style={{ color: '#fff', textDecoration: 'none' }}>WASSCE Question Bank</Link></h1>
-            <p>Additional Mathematics and Mathematics · NaCCA curriculum · marked the WAEC way</p>
-            <nav>
-              <Link href="/">Practice</Link>
-              <Link href="/mock">Mock papers</Link>
-              <Link href="/progress">My progress</Link>
-              <a href="/book/">Textbook</a>
-            </nav>
+            <h1><Link href="/" style={{ color: '#fff', textDecoration: 'none' }}>Oasis SHS Prep</Link></h1>
+            <p>Additional Mathematics textbook, practice and mock papers · new NaCCA curriculum</p>
+            <Nav />
           </div>
         </header>
         <main className="wrap">{children}</main>
