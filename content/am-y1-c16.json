@@ -1,0 +1,486 @@
+{
+"id": "am-y1-c16",
+"subject": "am",
+"year": 1,
+"ch": 16,
+"title": "Differentiation",
+"prefix": "DF",
+"lo": "Differentiate from first principles and with the power rule, and apply derivatives to tangents, normals and rates of change",
+"book": "https://claude.ai/artifact/MLZK9mRBtQh8FTvKoS4giC",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"fp": "First principles",
+"pr": "The power rule",
+"tn": "Tangents and normals",
+"rs": "Rates of change and stationary points"
+},
+"ideas": {
+"fp": [
+"f′(x) is the limit, as h → 0, of (f(x + h) − f(x))/h. Expand f(x + h), subtract f(x), divide every term by h, then let h → 0.",
+"§16.1, Worked Examples 1 and 2"
+],
+"pr": [
+"If y = axⁿ, dy/dx = naxⁿ⁻¹. Differentiate term by term; a constant differentiates to 0. Rewrite 1/x² as x⁻² and √x as x^(1/2) first.",
+"§16.2, Worked Examples 3 to 5"
+],
+"tn": [
+"The gradient of the tangent at x = a is f′(a). The tangent is y − y₁ = m(x − x₁). The normal is perpendicular to the tangent, so its gradient is −1/m.",
+"§16.3, Worked Example 6"
+],
+"rs": [
+"dy/dx is the rate of change of y with respect to x. At a stationary point dy/dx = 0; check the sign of dy/dx either side, or think about the situation, to decide maximum or minimum. For motion, velocity v = ds/dt.",
+"§16.4, Worked Examples 7 to 9"
+]
+},
+"q": [
+{
+"id": "DF-P1-001",
+"p": "P1",
+"sk": "pr",
+"d": 1,
+"dok": 1,
+"stem": "<p>Differentiate 4x³ − 2x + 7 with respect to x.</p>",
+"o": [
+[
+"12x² − 2",
+""
+],
+[
+"12x² − 2 + 7",
+"A constant differentiates to 0."
+],
+[
+"4x² − 2",
+"Multiply by the power: 3 × 4x² = 12x²."
+],
+[
+"12x³ − 2",
+"Reduce the power by 1: x³ becomes x²."
+]
+],
+"k": 0,
+"h": "Use naxⁿ⁻¹ on each term.",
+"sol": "3 × 4x² − 2 + 0 = 12x² − 2."
+},
+{
+"id": "DF-P1-002",
+"p": "P1",
+"sk": "pr",
+"d": 2,
+"dok": 1,
+"stem": "<p>y = 3/x². Find dy/dx.</p>",
+"o": [
+[
+"6/x³",
+"The power is −2, so the derivative is negative."
+],
+[
+"−6/x³",
+""
+],
+[
+"−6/x",
+"x⁻² becomes x⁻³, not x⁻¹."
+],
+[
+"3/(2x)",
+"Write 3/x² as 3x⁻² first."
+]
+],
+"k": 1,
+"h": "Write y = 3x⁻².",
+"sol": "y = 3x⁻², so dy/dx = −6x⁻³ = −6/x³."
+},
+{
+"id": "DF-P1-003",
+"p": "P1",
+"sk": "fp",
+"d": 2,
+"dok": 2,
+"stem": "<p>For f(x) = x², the expression (f(x + h) − f(x))/h simplifies to</p>",
+"o": [
+[
+"2x",
+"That is the limit as h → 0, not the expression itself."
+],
+[
+"2x + h",
+""
+],
+[
+"x + h",
+"(x + h)² − x² = 2xh + h²."
+],
+[
+"2xh + h²",
+"Divide by h."
+]
+],
+"k": 1,
+"h": "Expand (x + h)² − x², then divide by h.",
+"sol": "((x + h)² − x²)/h = (2xh + h²)/h = 2x + h."
+},
+{
+"id": "DF-P1-004",
+"p": "P1",
+"sk": "tn",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the gradient of the tangent to y = x² − 3x at the point (4, 4).</p>",
+"o": [
+[
+"−1/5",
+"That is the gradient of the normal."
+],
+[
+"4",
+"4 is the y-coordinate."
+],
+[
+"5",
+""
+],
+[
+"8",
+"Do not forget the −3."
+]
+],
+"k": 2,
+"h": "dy/dx = 2x − 3. Put x = 4.",
+"sol": "dy/dx = 2x − 3 = 8 − 3 = 5."
+},
+{
+"id": "DF-P1-005",
+"p": "P1",
+"sk": "rs",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the x-coordinate of the stationary point of y = x² − 6x + 1.</p>",
+"o": [
+[
+"−3",
+"2x − 6 = 0 gives x = +3."
+],
+[
+"1",
+"1 is the y-intercept."
+],
+[
+"3",
+""
+],
+[
+"6",
+"Divide by 2: 2x = 6."
+]
+],
+"k": 2,
+"h": "Solve dy/dx = 0.",
+"sol": "dy/dx = 2x − 6 = 0, so x = 3."
+},
+{
+"id": "DF-P1-006",
+"p": "P1",
+"sk": "rs",
+"d": 3,
+"dok": 2,
+"stem": "<p>A particle moves so that s = t³ − 3t² metres after t seconds. Find its velocity when t = 4.</p>",
+"o": [
+[
+"16 m/s",
+"That is the displacement s at t = 4."
+],
+[
+"18 m/s",
+"That is the second derivative, 6t − 6."
+],
+[
+"24 m/s",
+""
+],
+[
+"48 m/s",
+"Include the −6t term: 48 − 24."
+]
+],
+"k": 2,
+"h": "v = ds/dt.",
+"sol": "v = 3t² − 6t = 48 − 24 = 24 m/s."
+},
+{
+"id": "DF-P2A-001",
+"p": "A",
+"sk": "fp",
+"d": 3,
+"dok": 2,
+"stem": "<p>Differentiate f(x) = 3x² − x from first principles.</p><p>(a) Simplify f(x + h) − f(x). (2 marks)<br>(b) Divide by h. (1 mark)<br>(c) Hence write down f′(x). (1 mark)<br>(d) Find f′(2). (2 marks)</p>",
+"h": [
+"f(x + h) = 3(x + h)² − (x + h) = 3x² + 6xh + 3h² − x − h.",
+"After dividing by h, let h → 0."
+],
+"c": [
+{
+"l": "(a) f(x + h) − f(x) =",
+"t": "e",
+"a": "6xh+3h^2-h",
+"m": [
+"M1",
+"A1"
+],
+"sk": "fp",
+"keys": [
+"x",
+"h",
+"^",
+"+",
+"−",
+"(",
+")"
+]
+},
+{
+"l": "(b) Divided by h",
+"t": "e",
+"a": "6x+3h-1",
+"m": [
+"A1"
+],
+"sk": "fp",
+"keys": [
+"x",
+"h",
+"+",
+"−",
+"(",
+")"
+]
+},
+{
+"l": "(c) f′(x) =",
+"t": "e",
+"a": "6x-1",
+"m": [
+"A1"
+],
+"sk": "fp",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"/",
+"(",
+")"
+]
+},
+{
+"l": "(d) f′(2) =",
+"t": "v",
+"a": "11",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr"
+}
+],
+"sol": "(a) 3(x + h)² − (x + h) − (3x² − x) = 6xh + 3h² − h. (b) 6x + 3h − 1. (c) As h → 0, f′(x) = 6x − 1. (d) 12 − 1 = 11."
+},
+{
+"id": "DF-P2A-002",
+"p": "A",
+"sk": "tn",
+"d": 3,
+"dok": 2,
+"stem": "<p>The curve y = x³ − 2x² + 1 passes through P(2, 1).</p><p>(a) Find the gradient of the curve at P. (2 marks)<br>(b) Find the equation of the tangent at P in the form y = mx + c. (2 marks)<br>(c) Find the equation of the normal at P in the form y = mx + c. (2 marks)</p>",
+"h": [
+"dy/dx = 3x² − 4x.",
+"The normal's gradient is −1/(the tangent's gradient)."
+],
+"c": [
+{
+"l": "(a) Gradient at P",
+"t": "v",
+"a": "4",
+"m": [
+"M1",
+"A1"
+],
+"sk": "tn"
+},
+{
+"l": "(b) Tangent: y =",
+"t": "e",
+"a": "4x-7",
+"m": [
+"M1",
+"A1"
+],
+"sk": "tn",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"/",
+"(",
+")"
+],
+"ft": "#0*(x-2)+1"
+},
+{
+"l": "(c) Normal: y =",
+"t": "e",
+"a": "-x/4+3/2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "tn",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"/",
+"(",
+")"
+],
+"ft": "-(x-2)/#0+1"
+}
+],
+"sol": "(a) dy/dx = 3x² − 4x = 12 − 8 = 4. (b) y − 1 = 4(x − 2), y = 4x − 7. (c) Gradient −1/4: y − 1 = −(1/4)(x − 2), y = −x/4 + 3/2."
+},
+{
+"id": "DF-P2B-001",
+"p": "B",
+"sk": "rs",
+"d": 4,
+"dok": 3,
+"stem": "<p>An open box is made from a square sheet of metal 30 cm by 30 cm by cutting a square of side x cm from each corner and folding up the sides.</p><p>(a) Write the volume V as a polynomial in x. (2 marks)<br>(b) Find dV/dx. (2 marks)<br>(c) Find the values of x for which dV/dx = 0. (2 marks)<br>(d) Which value gives the largest box? (1 mark)<br>(e) Find the largest volume. (2 marks)<br>(f) Find the rate of change of V with respect to x when x = 2. (2 marks)<br>(g) When x = 10, find dV/dx and say whether V is increasing or decreasing. (2 marks)</p>",
+"h": [
+"V = x(30 − 2x)².",
+"dV/dx = 12(x² − 20x + 75)."
+],
+"c": [
+{
+"l": "(a) V =",
+"t": "e",
+"a": "4x^3-120x^2+900x",
+"m": [
+"M1",
+"A1"
+],
+"sk": "rs",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"/",
+"(",
+")"
+]
+},
+{
+"l": "(b) dV/dx =",
+"t": "e",
+"a": "12x^2-240x+900",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"/",
+"(",
+")"
+]
+},
+{
+"l": "(c) Values of x",
+"t": "m",
+"f": [
+"smaller",
+"larger"
+],
+"a": [
+"5",
+"15"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "rs"
+},
+{
+"l": "(d) The largest box comes from",
+"t": "c",
+"ch": [
+"x = 5, because x = 15 makes the base zero",
+"x = 15, because it is the larger value",
+"both values give the same volume"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "rs"
+},
+{
+"l": "(e) Largest volume (cm³)",
+"t": "v",
+"a": "2000",
+"m": [
+"M1",
+"A1"
+],
+"sk": "rs"
+},
+{
+"l": "(f) Rate of change at x = 2 (cm³ per cm)",
+"t": "v",
+"a": "468",
+"m": [
+"M1",
+"A1"
+],
+"sk": "rs"
+},
+{
+"l": "(g) dV/dx at x = 10",
+"t": "v",
+"a": "-300",
+"m": [
+"B1"
+],
+"sk": "rs"
+},
+{
+"l": "(g) At x = 10, V is",
+"t": "c",
+"ch": [
+"decreasing",
+"increasing",
+"stationary"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "rs"
+}
+],
+"sol": "(a) V = x(30 − 2x)² = 4x³ − 120x² + 900x. (b) 12x² − 240x + 900. (c) 12(x − 5)(x − 15) = 0, x = 5 or 15. (d) x = 15 gives a base of 0 cm, so x = 5. (e) 5 × 20² = 2000 cm³. (f) 48 − 480 + 900 = 468. (g) 1200 − 2400 + 900 = −300 < 0, so V is decreasing."
+}
+]
+}

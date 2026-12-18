@@ -1,0 +1,479 @@
+{
+"id": "am-y3-c09",
+"subject": "am",
+"year": 3,
+"ch": 9,
+"title": "Conditional and Binomial Probability",
+"prefix": "CB",
+"lo": "Use dependent and independent events, conditional probability, tree diagrams and the binomial distribution",
+"book": "https://claude.ai/artifact/CnpJRFgerjpdEwLnQGX95e",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"de": "Dependent and independent events",
+"cp": "Conditional probability",
+"tr": "Tree diagrams and reversing a condition",
+"bi": "Binomial distribution"
+},
+"ideas": {
+"de": [
+"Independent: P(A ∩ B) = P(A)P(B). Without replacement, the second probability changes.",
+"§9.1, Worked Examples 1 to 3"
+],
+"cp": [
+"P(A | B) = P(A ∩ B)/P(B). In a table, restrict to the row or column you are given.",
+"§9.2, Worked Examples 4 and 5"
+],
+"tr": [
+"Multiply along branches, add the paths you want. To reverse a condition, divide the path by the total.",
+"§9.3, Worked Examples 6 and 7"
+],
+"bi": [
+"X ~ B(n, p): P(X = r) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ, E(X) = np, Var(X) = np(1 − p).",
+"§9.4, Worked Examples 8 to 10"
+]
+},
+"q": [
+{
+"id": "CB-P1-001",
+"p": "P1",
+"sk": "de",
+"d": 2,
+"dok": 1,
+"stem": "<p>A and B are independent, with P(A) = 0.3 and P(B) = 0.5. Find P(A ∩ B).</p>",
+"o": [
+[
+"0.15",
+""
+],
+[
+"0.8",
+"That is P(A) + P(B). Multiply for independent events."
+],
+[
+"0.65",
+"That is P(A ∪ B). Multiply instead."
+],
+[
+"0.2",
+"Multiply 0.3 by 0.5."
+]
+],
+"k": 0,
+"h": "For independent events, P(A ∩ B) = P(A) × P(B).",
+"sol": "0.3 × 0.5 = 0.15."
+},
+{
+"id": "CB-P1-002",
+"p": "P1",
+"sk": "bi",
+"d": 2,
+"dok": 1,
+"stem": "<p>X ~ B(4, 0.5). Find E(X).</p>",
+"o": [
+[
+"2",
+""
+],
+[
+"1",
+"E(X) = np = 4 × 0.5."
+],
+[
+"4",
+"Multiply n by p."
+],
+[
+"0.5",
+"That is p. E(X) = np."
+]
+],
+"k": 0,
+"h": "E(X) = np.",
+"sol": "4 × 0.5 = 2."
+},
+{
+"id": "CB-P1-003",
+"p": "P1",
+"sk": "cp",
+"d": 3,
+"dok": 2,
+"stem": "<p>P(A ∩ B) = 0.12 and P(B) = 0.4. Find P(A | B).</p>",
+"o": [
+[
+"0.3",
+""
+],
+[
+"0.048",
+"Divide by P(B); don't multiply."
+],
+[
+"0.52",
+"Divide, don't add."
+],
+[
+"3.33",
+"P(A | B) = P(A ∩ B)/P(B), not the other way round."
+]
+],
+"k": 0,
+"h": "P(A | B) = P(A ∩ B) / P(B).",
+"sol": "0.12/0.4 = 0.3."
+},
+{
+"id": "CB-P1-004",
+"p": "P1",
+"sk": "de",
+"d": 3,
+"dok": 2,
+"stem": "<p>Two cards are drawn from a pack of 52 without replacement. Find the probability that both are aces.</p>",
+"o": [
+[
+"1/221",
+""
+],
+[
+"1/169",
+"Without replacement, the second draw is 3/51."
+],
+[
+"2/13",
+"Multiply the two probabilities."
+],
+[
+"1/26",
+"4/52 × 3/51 = 12/2652."
+]
+],
+"k": 0,
+"h": "The second probability depends on the first draw.",
+"sol": "4/52 × 3/51 = 1/221."
+},
+{
+"id": "CB-P1-005",
+"p": "P1",
+"sk": "tr",
+"d": 4,
+"dok": 3,
+"stem": "<p>P(A) = 0.3, P(B | A) = 0.5 and P(B | A′) = 0.2. Find P(B).</p>",
+"o": [
+[
+"0.29",
+""
+],
+[
+"0.7",
+"Weight each conditional probability by its branch."
+],
+[
+"0.15",
+"That is only the A branch. Add the A′ branch: 0.7 × 0.2."
+],
+[
+"0.35",
+"Use P(A′) = 0.7 for the second branch."
+]
+],
+"k": 0,
+"h": "P(B) = P(A)P(B | A) + P(A′)P(B | A′).",
+"sol": "0.3 × 0.5 + 0.7 × 0.2 = 0.15 + 0.14 = 0.29."
+},
+{
+"id": "CB-P1-006",
+"p": "P1",
+"sk": "bi",
+"d": 4,
+"dok": 3,
+"stem": "<p>A fair coin is tossed 5 times. Find the probability of at least 4 heads.</p>",
+"o": [
+[
+"3/16",
+""
+],
+[
+"5/32",
+"That is exactly 4 heads. Add P(5 heads) = 1/32."
+],
+[
+"1/32",
+"That is only 5 heads."
+],
+[
+"1/2",
+"At least 4 out of 5 is less likely than that."
+]
+],
+"k": 0,
+"h": "P(X = 4) + P(X = 5) for X ~ B(5, ½).",
+"sol": "5/32 + 1/32 = 6/32 = 3/16."
+},
+{
+"id": "CB-P2A-001",
+"p": "A",
+"sk": "cp",
+"d": 3,
+"dok": 2,
+"stem": "<p>In a survey of 200 people in Kumasi, 120 were vaccinated and 12 of them caught flu. Of the 80 who were not vaccinated, 24 caught flu. One person is chosen at random.</p><p>(a) Find P(caught flu). (1 mark)<br>(b) Find P(flu | vaccinated). (2 marks)<br>(c) Find P(vaccinated | flu). (2 marks)<br>(d) Are \"vaccinated\" and \"caught flu\" independent? (1 mark)</p>",
+"h": [
+"36 of the 200 caught flu.",
+"For (c), restrict to the 36 people who caught flu."
+],
+"c": [
+{
+"l": "(a) P(flu)",
+"t": "v",
+"a": "0.18",
+"m": [
+"B1"
+],
+"sk": "cp"
+},
+{
+"l": "(b) P(flu | vaccinated)",
+"t": "v",
+"a": "0.1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "cp"
+},
+{
+"l": "(c) P(vaccinated | flu)",
+"t": "v",
+"a": "1/3",
+"m": [
+"M1",
+"A1"
+],
+"sk": "cp"
+},
+{
+"l": "(d) Independent?",
+"t": "c",
+"ch": [
+"No, because P(flu | vaccinated) ≠ P(flu)",
+"Yes, because both events can happen",
+"Yes, because the groups are different sizes"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "de"
+}
+],
+"sol": "(a) 36/200 = 0.18. (b) 12/120 = 0.1. (c) 12/36 = 1/3. (d) No: 0.1 ≠ 0.18, so being vaccinated changes the chance of flu."
+},
+{
+"id": "CB-P2A-002",
+"p": "A",
+"sk": "tr",
+"d": 3,
+"dok": 2,
+"stem": "<p>A factory has two machines. Machine A makes 60% of the bolts and 3% of its bolts are faulty. Machine B makes the rest and 5% of its bolts are faulty. A bolt is chosen at random.</p><p>(a) Find P(faulty). (2 marks)<br>(b) Given that the bolt is faulty, find the probability it came from machine A, correct to 4 decimal places. (2 marks)<br>(c) Find P(not faulty). (1 mark)<br>(d) How many faulty bolts are expected in a batch of 1,000? (1 mark)</p>",
+"h": [
+"Draw a tree: first machine, then faulty or not.",
+"P(A | faulty) = P(A and faulty)/P(faulty)."
+],
+"c": [
+{
+"l": "(a) P(faulty)",
+"t": "v",
+"a": "0.038",
+"m": [
+"M1",
+"A1"
+],
+"sk": "tr"
+},
+{
+"l": "(b) P(A | faulty)",
+"t": "r",
+"lo": 0.4735,
+"hi": 0.474,
+"m": [
+"M1",
+"A1"
+],
+"sk": "tr",
+"ex": "0.4737"
+},
+{
+"l": "(c) P(not faulty)",
+"t": "v",
+"a": "0.962",
+"m": [
+"B1"
+],
+"sk": "tr",
+"ft": "1-#0"
+},
+{
+"l": "(d) Expected number",
+"t": "v",
+"a": "38",
+"m": [
+"B1"
+],
+"sk": "tr",
+"ft": "1000*#0"
+}
+],
+"sol": "(a) 0.6 × 0.03 + 0.4 × 0.05 = 0.018 + 0.020 = 0.038. (b) 0.018/0.038 = 0.4737. (c) 1 − 0.038 = 0.962. (d) 1,000 × 0.038 = 38."
+},
+{
+"id": "CB-P2A-003",
+"p": "A",
+"sk": "bi",
+"d": 3,
+"dok": 2,
+"stem": "<p>10% of mangoes in a crate are bruised. Ten mangoes are picked at random. X is the number bruised.</p><p>(a) Find P(X = 0), correct to 4 decimal places. (1 mark)<br>(b) Find P(X = 1), correct to 4 decimal places. (2 marks)<br>(c) Find E(X). (1 mark)<br>(d) Find P(X ≥ 2), correct to 4 decimal places. (2 marks)</p>",
+"h": [
+"X ~ B(10, 0.1).",
+"P(X ≥ 2) = 1 − P(0) − P(1)."
+],
+"c": [
+{
+"l": "(a) P(X = 0)",
+"t": "r",
+"lo": 0.3486,
+"hi": 0.3488,
+"m": [
+"B1"
+],
+"sk": "bi",
+"ex": "0.3487"
+},
+{
+"l": "(b) P(X = 1)",
+"t": "r",
+"lo": 0.3873,
+"hi": 0.3875,
+"m": [
+"M1",
+"A1"
+],
+"sk": "bi",
+"ex": "0.3874"
+},
+{
+"l": "(c) E(X)",
+"t": "v",
+"a": "1",
+"m": [
+"B1"
+],
+"sk": "bi"
+},
+{
+"l": "(d) P(X ≥ 2)",
+"t": "r",
+"lo": 0.2638,
+"hi": 0.264,
+"m": [
+"M1",
+"A1"
+],
+"sk": "bi",
+"ex": "0.2639"
+}
+],
+"sol": "(a) 0.9¹⁰ = 0.3487. (b) 10 × 0.1 × 0.9⁹ = 0.3874. (c) np = 1. (d) 1 − 0.3487 − 0.3874 = 0.2639."
+},
+{
+"id": "CB-P2B-001",
+"p": "B",
+"sk": "bi",
+"d": 4,
+"dok": 3,
+"stem": "<p>The school bus is late on any day with probability 0.2, independently of other days.</p><p>(a) Over a 5-day week, find the probability that the bus is late on exactly 2 days, correct to 4 decimal places. (3 marks)<br>(b) Find the probability that it is late on at most 1 day, correct to 4 decimal places. (3 marks)<br>(c) Find the mean and variance of the number of late days in a week. (2 marks)<br>(d) Ama is late for school with probability 0.7 if the bus is late and 0.1 if it is not. Find P(Ama is late) on a given day. (2 marks)<br>(e) Given that Ama is late, find the probability that the bus was late, correct to 3 decimal places. (2 marks)<br>(f) How many days is Ama expected to be late in a 20-day month? (1 mark)</p>",
+"h": [
+"X ~ B(5, 0.2). Var(X) = np(1 − p).",
+"For (e), use P(bus late and Ama late)/P(Ama late)."
+],
+"c": [
+{
+"l": "(a) P(X = 2)",
+"t": "r",
+"lo": 0.2047,
+"hi": 0.2049,
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "bi",
+"ex": "0.2048"
+},
+{
+"l": "(b) P(X ≤ 1)",
+"t": "r",
+"lo": 0.7372,
+"hi": 0.7374,
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "bi",
+"ex": "0.7373"
+},
+{
+"l": "(c) Values",
+"t": "m",
+"f": [
+"mean",
+"variance"
+],
+"a": [
+"1",
+"0.8"
+],
+"m": [
+"B1",
+"B1"
+],
+"sk": "bi"
+},
+{
+"l": "(d) P(Ama late)",
+"t": "v",
+"a": "0.22",
+"m": [
+"M1",
+"A1"
+],
+"sk": "tr"
+},
+{
+"l": "(e) P(bus late | Ama late)",
+"t": "r",
+"lo": 0.6355,
+"hi": 0.637,
+"m": [
+"M1",
+"A1"
+],
+"sk": "tr",
+"ex": "7/11 ≈ 0.636"
+},
+{
+"l": "(f) Expected days",
+"t": "v",
+"a": "4.4",
+"m": [
+"B1"
+],
+"sk": "tr",
+"ft": "20*#3"
+}
+],
+"sol": "(a) ⁵C₂(0.2)²(0.8)³ = 10 × 0.04 × 0.512 = 0.2048. (b) 0.8⁵ + 5(0.2)(0.8)⁴ = 0.32768 + 0.4096 = 0.7373. (c) Mean = 5 × 0.2 = 1; variance = 5 × 0.2 × 0.8 = 0.8. (d) 0.2 × 0.7 + 0.8 × 0.1 = 0.14 + 0.08 = 0.22. (e) 0.14/0.22 = 7/11 ≈ 0.636. (f) 20 × 0.22 = 4.4 days."
+}
+]
+}

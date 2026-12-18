@@ -1,0 +1,689 @@
+{
+"id": "am-y1-c01",
+"subject": "am",
+"year": 1,
+"ch": 1,
+"title": "Binary Operations",
+"prefix": "BO",
+"lo": "1.1.1.LO.1: Solve problems involving properties of binary operations",
+"book": "https://claude.ai/artifact/XJ6YAh5ia5it8Jaxp442gf",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ev": "Evaluating operations",
+"ct": "Cayley tables",
+"pr": "Properties (closure, commutative, associative, distributive)",
+"id": "Identity and inverse",
+"so": "Solving equations"
+},
+"ideas": {
+"ev": [
+"Replace a and b in the rule with the numbers, keeping their order. Work out any bracket first, then use its answer as the new number.",
+"§1.1, Worked Examples 1 to 3"
+],
+"ct": [
+"In a Cayley table the row element comes first and the column element second: each cell is row * column. A table is commutative when it is symmetric about the leading diagonal.",
+"§1.2, Worked Examples 4 and 5"
+],
+"pr": [
+"Closed: every result is in the set. Commutative: a * b = b * a. Associative: (a * b) * c = a * (b * c). Prove a property with letters for all values; one numerical counter-example is enough to disprove it.",
+"§1.3, Worked Examples 6 to 9"
+],
+"id": [
+"The identity e satisfies a * e = a for every a. Find e first. Then the inverse of a satisfies a * a⁻¹ = e. In a table, e is the row that repeats the headings.",
+"§1.4, Worked Examples 10 to 12"
+],
+"so": [
+"Write each side using the rule, then solve the ordinary equation. In a table, look along the row or down the column for the result you need.",
+"§1.1, Worked Example 3; §1.4, Worked Example 12"
+]
+},
+"q": [
+{
+"id": "BO-P1-001",
+"p": "P1",
+"sk": "ev",
+"d": 1,
+"stem": "<p>A binary operation * is defined on the set of real numbers by a * b = 2a + b − 3. Evaluate (2 * 3) * 1.</p>",
+"o": [
+[
+"3",
+"You swapped a and b in the second step: 2(1) + 4 − 3."
+],
+[
+"4",
+"You stopped after working out the bracket 2 * 3."
+],
+[
+"5",
+"You worked out 2 * (3 * 1) instead of (2 * 3) * 1."
+],
+[
+"6",
+""
+]
+],
+"k": 3,
+"h": "Work out the bracket first, then use its answer as the new a.",
+"sol": "2 * 3 = 2(2) + 3 − 3 = 4. Then 4 * 1 = 2(4) + 1 − 3 = 6.",
+"dok": 1
+},
+{
+"id": "BO-P1-002",
+"p": "P1",
+"sk": "id",
+"d": 2,
+"stem": "<p>A binary operation ∘ is defined on the set of real numbers by a ∘ b = a + b + ab. Find the inverse of 2 under ∘.</p>",
+"o": [
+[
+"−2/3",
+""
+],
+[
+"−2",
+"That is the inverse under ordinary addition, not under ∘."
+],
+[
+"1/2",
+"That is the inverse under ordinary multiplication, not under ∘."
+],
+[
+"−1/3",
+"You took the identity as 1. Here the identity is 0."
+]
+],
+"k": 0,
+"h": "Find the identity e first from a ∘ e = a. Then solve 2 ∘ y = e.",
+"sol": "a + e + ae = a gives e(1 + a) = 0, so e = 0. Then 2 + y + 2y = 0, so 3y = −2 and y = −2/3.",
+"dok": 2
+},
+{
+"id": "BO-P1-003",
+"p": "P1",
+"sk": "id",
+"d": 2,
+"stem": "<p>The table shows the operation ⊗, multiplication modulo 8, on the set {1, 3, 5, 7}. Find the inverse of 5.</p><div class=\"tbl\"><table class=\"ct\"><tr><th>⊗</th><th>1</th><th>3</th><th>5</th><th>7</th></tr><tr><th>1</th><td>1</td><td>3</td><td>5</td><td>7</td></tr><tr><th>3</th><td>3</td><td>1</td><td>7</td><td>5</td></tr><tr><th>5</th><td>5</td><td>7</td><td>1</td><td>3</td></tr><tr><th>7</th><td>7</td><td>5</td><td>3</td><td>1</td></tr></table></div>",
+"o": [
+[
+"1",
+"1 is the identity, not the inverse of 5."
+],
+[
+"3",
+"You read row 5, column 7. Look for the identity 1 in row 5."
+],
+[
+"5",
+""
+],
+[
+"7",
+"You read row 5, column 3. Look for the identity 1 in row 5."
+]
+],
+"k": 2,
+"h": "Find the identity first: the row that repeats the column headings. Then look along row 5 for that identity.",
+"sol": "Row 1 repeats the headings, so the identity is 1. In row 5, 5 ⊗ 5 = 1, so the inverse of 5 is 5.",
+"dok": 2
+},
+{
+"id": "BO-P1-004",
+"p": "P1",
+"sk": "pr",
+"d": 2,
+"stem": "<p>Which of the following binary operations on the set of real numbers is commutative?</p>",
+"o": [
+[
+"a * b = a − b",
+"Subtraction is not commutative: 1 − 2 ≠ 2 − 1."
+],
+[
+"a * b = a + 2b",
+"Try a = 1, b = 2: 1 + 4 = 5 but 2 + 2 = 4."
+],
+[
+"a * b = ab + a + b",
+""
+],
+[
+"a * b = a²b",
+"Try a = 1, b = 2: 1²(2) = 2 but 2²(1) = 4."
+]
+],
+"k": 2,
+"h": "Swap a and b in each rule. Which rule gives the same expression?",
+"sol": "b * a = ba + b + a = ab + a + b = a * b, so C is commutative. For A, B and D, a = 1, b = 2 gives different results each way.",
+"dok": 2
+},
+{
+"id": "BO-P1-005",
+"p": "P1",
+"sk": "pr",
+"d": 2,
+"stem": "<p>Which of the following sets is closed under subtraction?</p>",
+"o": [
+[
+"Natural numbers",
+"2 − 5 = −3 is not a natural number."
+],
+[
+"Odd integers",
+"3 − 1 = 2 is not odd."
+],
+[
+"Integers",
+""
+],
+[
+"Even natural numbers",
+"2 − 4 = −2 is not a natural number."
+]
+],
+"k": 2,
+"h": "Look for one pair in each set whose difference falls outside the set.",
+"sol": "The difference of two integers is always an integer. Counter-examples for the others: 2 − 5 = −3, 3 − 1 = 2, 2 − 4 = −2.",
+"dok": 2
+},
+{
+"id": "BO-P1-006",
+"p": "P1",
+"sk": "so",
+"d": 2,
+"stem": "<p>A binary operation * is defined on the set of real numbers by a * b = 3a − 2b. Find x if x * 3 = 4 * x.</p>",
+"o": [
+[
+"18/5",
+""
+],
+[
+"6/5",
+"Sign error moving −6 across: it should give 5x = 12 + 6."
+],
+[
+"18",
+"You did not divide by 5 at the end."
+],
+[
+"17/5",
+"You swapped a and b on both sides: 9 − 2x = 3x − 8."
+]
+],
+"k": 0,
+"h": "Write each side with the rule, keeping the order of a and b, then solve the linear equation.",
+"sol": "x * 3 = 3x − 6 and 4 * x = 12 − 2x. So 3x − 6 = 12 − 2x, 5x = 18 and x = 18/5.",
+"dok": 2
+},
+{
+"id": "BO-P2A-001",
+"p": "A",
+"sk": "id",
+"d": 3,
+"stem": "<p>A binary operation * is defined on the set of real numbers by a * b = a + b + 2ab.</p><p>(a) Find the identity element of *. (2 marks)<br>(b) Find the inverse of 3 under *, and state the real number that has no inverse. (4 marks)</p>",
+"h": [
+"The identity e satisfies a * e = a for every a.",
+"For the inverse, write 3 * y = e and solve for y."
+],
+"c": [
+{
+"l": "(a) Identity element e =",
+"t": "v",
+"a": "0",
+"m": [
+"M1",
+"A1"
+],
+"sk": "id"
+},
+{
+"l": "(b) Inverse of 3 =",
+"t": "v",
+"a": "-3/7",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "id",
+"ft": "(#0-3)/7"
+},
+{
+"l": "(b) The real number with no inverse is",
+"t": "v",
+"a": "-1/2",
+"m": [
+"B1"
+],
+"sk": "id"
+}
+],
+"sol": "(a) a + e + 2ae = a, so e(1 + 2a) = 0 for every a, giving e = 0.<br>(b) a + a⁻¹ + 2a·a⁻¹ = 0, so a⁻¹ = −a/(1 + 2a), a ≠ −1/2. So 3⁻¹ = −3/7, and −1/2 has no inverse.",
+"dok": 2
+},
+{
+"id": "BO-P2A-002",
+"p": "A",
+"sk": "ct",
+"d": 2,
+"stem": "<p>The operation ⊕ is defined on S = {0, 1, 2, 3} by a ⊕ b = the remainder when a + b is divided by 4.</p><p>(a) Construct a table for ⊕ on S. (2 marks)<br>(b) State the identity element. (1 mark)<br>(c) Find the inverse of 3. (1 mark)<br>(d) Solve x ⊕ 3 = 1. (2 marks)</p>",
+"h": [
+"Add the row and column numbers, then keep the remainder on dividing by 4.",
+"For (d), look down the column headed 3 for the entry 1."
+],
+"c": [
+{
+"l": "(a) Complete the table (row ⊕ column)",
+"t": "g",
+"op": "⊕",
+"s": [
+0,
+1,
+2,
+3
+],
+"a": [
+[
+"0",
+"1",
+"2",
+"3"
+],
+[
+"1",
+"2",
+"3",
+"0"
+],
+[
+"2",
+"3",
+"0",
+"1"
+],
+[
+"3",
+"0",
+"1",
+"2"
+]
+],
+"m": [
+"B2"
+],
+"sk": "ct"
+},
+{
+"l": "(b) Identity element =",
+"t": "v",
+"a": "0",
+"m": [
+"B1"
+],
+"sk": "id"
+},
+{
+"l": "(c) Inverse of 3 =",
+"t": "v",
+"a": "1",
+"m": [
+"B1"
+],
+"sk": "id"
+},
+{
+"l": "(d) x =",
+"t": "v",
+"a": "2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "so"
+}
+],
+"sol": "(b) Row 0 repeats the headings, so the identity is 0. (c) 3 ⊕ 1 = 0, so 3⁻¹ = 1. (d) In the column headed 3, the entry 1 is in row 2, so x = 2.",
+"dok": 2
+},
+{
+"id": "BO-P2A-003",
+"p": "A",
+"sk": "pr",
+"d": 2,
+"stem": "<p>A binary operation * is defined on the set of real numbers by a * b = a + b − 5.</p><p>(a) Show that * is commutative. (2 marks)<br>(b) Show that * is associative. (3 marks)<br>(c) Evaluate (2 * 3) * 4. (1 mark)</p>",
+"h": [
+"For (a), write out b * a and compare it with a * b.",
+"For (b), simplify (a * b) * c and a * (b * c) separately, then compare."
+],
+"c": [
+{
+"l": "(a) b * a simplifies to",
+"t": "e",
+"a": "a+b-5",
+"m": [
+"M1"
+],
+"sk": "pr"
+},
+{
+"l": "(a) So * is",
+"t": "c",
+"ch": [
+"commutative",
+"not commutative"
+],
+"a": 0,
+"m": [
+"A1"
+],
+"sk": "pr",
+"need": [
+0
+]
+},
+{
+"l": "(b) (a * b) * c simplifies to",
+"t": "e",
+"a": "a+b+c-10",
+"m": [
+"M1"
+],
+"sk": "pr"
+},
+{
+"l": "(b) a * (b * c) simplifies to",
+"t": "e",
+"a": "a+b+c-10",
+"m": [
+"M1"
+],
+"sk": "pr"
+},
+{
+"l": "(b) So * is",
+"t": "c",
+"ch": [
+"associative",
+"not associative"
+],
+"a": 0,
+"m": [
+"A1"
+],
+"sk": "pr",
+"need": [
+2,
+3
+]
+},
+{
+"l": "(c) (2 * 3) * 4 =",
+"t": "v",
+"a": "-1",
+"m": [
+"B1"
+],
+"sk": "ev"
+}
+],
+"sol": "(a) b * a = b + a − 5 = a + b − 5 = a * b.<br>(b) (a * b) * c = a + b + c − 10 and a * (b * c) = a + b + c − 10, so * is associative.<br>(c) 2 * 3 = 0, then 0 * 4 = −1.",
+"dok": 2
+},
+{
+"id": "BO-P2B-001",
+"p": "B",
+"sk": "pr",
+"d": 4,
+"stem": "<p>The binary operations ⊕ and ⊗ are defined on the set of real numbers by a ⊕ b = a + b − 1 and a ⊗ b = a + b − ab.</p><p>(a) Find the identity element of ⊗. (2 marks)<br>(b) Find an expression for the inverse of a under ⊗, stating any value of a for which it does not exist. (3 marks)<br>(c) Hence find the inverse of 3. (1 mark)<br>(d) Show that ⊗ is distributive over ⊕. (5 marks)<br>(e) Solve x ⊗ 2 = 5. (2 marks)</p>",
+"h": [
+"For (d), you need a ⊗ (b ⊕ c) = (a ⊗ b) ⊕ (a ⊗ c). Work out each side on its own.",
+"On the left, replace b ⊕ c by b + c − 1 first, then apply the ⊗ rule with that whole expression as the second number."
+],
+"c": [
+{
+"l": "(a) Identity element e =",
+"t": "v",
+"a": "0",
+"m": [
+"M1",
+"A1"
+],
+"sk": "id"
+},
+{
+"l": "(b) a⁻¹ = (in terms of a)",
+"t": "e",
+"a": "a/(a-1)",
+"m": [
+"M1",
+"A1"
+],
+"sk": "id"
+},
+{
+"l": "(b) The inverse does not exist when a =",
+"t": "v",
+"a": "1",
+"m": [
+"B1"
+],
+"sk": "id"
+},
+{
+"l": "(c) Inverse of 3 =",
+"t": "v",
+"a": "3/2",
+"m": [
+"B1"
+],
+"sk": "id",
+"ft": "#1[a=3]"
+},
+{
+"l": "(d) a ⊗ (b ⊕ c) simplifies to",
+"t": "e",
+"a": "2a+b+c-ab-ac-1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr"
+},
+{
+"l": "(d) (a ⊗ b) ⊕ (a ⊗ c) simplifies to",
+"t": "e",
+"a": "2a+b+c-ab-ac-1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr"
+},
+{
+"l": "(d) Conclusion",
+"t": "c",
+"ch": [
+"⊗ is distributive over ⊕",
+"⊗ is not distributive over ⊕"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "pr",
+"need": [
+4,
+5
+]
+},
+{
+"l": "(e) x =",
+"t": "v",
+"a": "-3",
+"m": [
+"M1",
+"A1"
+],
+"sk": "so"
+}
+],
+"sol": "(a) a + e − ae = a, so e(1 − a) = 0 and e = 0.<br>(b) a + a⁻¹ − a·a⁻¹ = 0, so a⁻¹ = a/(a − 1), a ≠ 1.<br>(c) 3⁻¹ = 3/2.<br>(d) a ⊗ (b + c − 1) = a + (b + c − 1) − a(b + c − 1) = 2a + b + c − ab − ac − 1, and (a + b − ab) + (a + c − ac) − 1 = 2a + b + c − ab − ac − 1. Equal, so ⊗ is distributive over ⊕.<br>(e) x + 2 − 2x = 5, so x = −3.",
+"dok": 3
+},
+{
+"id": "BO-P2B-002",
+"p": "B",
+"sk": "ct",
+"d": 3,
+"stem": "<p>The operation ⊗ is defined on S = {1, 2, 3, 4} by a ⊗ b = the remainder when ab is divided by 5.</p><p>(a) Construct a table for ⊗ on S. (2 marks)<br>(b) Is S closed under ⊗? Give a reason. (1 mark)<br>(c) Is ⊗ commutative? Give a reason. (1 mark)<br>(d) State the identity element. (1 mark)<br>(e) Find the inverse of each element of S. (2 marks)<br>(f) Solve (2 ⊗ x) ⊗ 4 = 3. (4 marks)<br>(g) Find (3 ⊗ 4)⁻¹. (2 marks)</p>",
+"h": [
+"Multiply, then divide by 5 and keep only the remainder: 3 × 4 = 12, remainder 2.",
+"For (f), let y = 2 ⊗ x. Find y from the column headed 4 first, then find x."
+],
+"c": [
+{
+"l": "(a) Complete the table (row ⊗ column)",
+"t": "g",
+"op": "⊗",
+"s": [
+1,
+2,
+3,
+4
+],
+"a": [
+[
+"1",
+"2",
+"3",
+"4"
+],
+[
+"2",
+"4",
+"1",
+"3"
+],
+[
+"3",
+"1",
+"4",
+"2"
+],
+[
+"4",
+"3",
+"2",
+"1"
+]
+],
+"m": [
+"B2"
+],
+"sk": "ct"
+},
+{
+"l": "(b) Is S closed under ⊗?",
+"t": "c",
+"ch": [
+"Yes, every entry in the table is in S",
+"Yes, because 4 is the largest element",
+"No, some entries are outside S"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "pr"
+},
+{
+"l": "(c) Is ⊗ commutative?",
+"t": "c",
+"ch": [
+"No, the rows are all different",
+"Yes, the table is symmetric about the leading diagonal",
+"Yes, because row 1 repeats the headings"
+],
+"a": 1,
+"m": [
+"B1"
+],
+"sk": "pr"
+},
+{
+"l": "(d) Identity element =",
+"t": "v",
+"a": "1",
+"m": [
+"B1"
+],
+"sk": "id"
+},
+{
+"l": "(e) Inverses",
+"t": "m",
+"f": [
+"1⁻¹",
+"2⁻¹",
+"3⁻¹",
+"4⁻¹"
+],
+"a": [
+"1",
+"3",
+"2",
+"4"
+],
+"m": [
+"B2"
+],
+"sk": "id"
+},
+{
+"l": "(f) y = 2 ⊗ x =",
+"t": "v",
+"a": "2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "so"
+},
+{
+"l": "(f) x =",
+"t": "v",
+"a": "1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "so"
+},
+{
+"l": "(g) 3 ⊗ 4 =",
+"t": "v",
+"a": "2",
+"m": [
+"M1"
+],
+"sk": "ct"
+},
+{
+"l": "(g) (3 ⊗ 4)⁻¹ =",
+"t": "v",
+"a": "3",
+"m": [
+"A1"
+],
+"sk": "id",
+"need": [
+7
+]
+}
+],
+"sol": "(b) Every entry is in S. (c) The table is symmetric about the leading diagonal. (d) Identity 1. (e) 1⁻¹ = 1, 2⁻¹ = 3, 3⁻¹ = 2, 4⁻¹ = 4.<br>(f) Column 4 has 3 in row 2, so y = 2; then 2 ⊗ x = 2 gives x = 1.<br>(g) 3 ⊗ 4 = 2 and 2⁻¹ = 3.",
+"dok": 2
+}
+]
+}

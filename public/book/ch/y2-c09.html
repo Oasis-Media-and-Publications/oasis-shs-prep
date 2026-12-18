@@ -1,0 +1,395 @@
+<section id="s0" data-t="Where this chapter fits"><h2>Where this chapter fits</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Strand</td>
+<td>Handling Data</td>
+</tr>
+<tr>
+<td>NaCCA Year 2</td>
+<td>Section 7 (weeks 11 to 12): bivariate data, scatter diagrams, correlation coefficients, line of best fit</td>
+</tr>
+<tr>
+<td>Builds on</td>
+<td>Year 1 Chapter 17: Statistics</td>
+</tr>
+<tr>
+<td>Leads to</td>
+<td>Year 3 Chapter 8: Regression and Statistical Investigation</td>
+</tr>
+</tbody></table></div><h3>By the end of this chapter you should be able to</h3><ol>
+<li>draw and describe a scatter diagram for bivariate data;</li>
+<li>calculate and interpret Pearson's correlation coefficient r;</li>
+<li>find the least-squares regression line of y on x and use it to predict;</li>
+<li>calculate and interpret Spearman's rank correlation coefficient;</li>
+<li>explain why correlation does not prove cause and effect.</li>
+</ol><h3>Recap from Year 1</h3><ul>
+<li>The mean of x₁, x₂, …, xₙ is x̄ = Σx/n.</li>
+<li>The deviation of a value from the mean is x − x̄. Deviations always add up to 0.</li>
+<li>Variance = Σ(x − x̄)²/n, and the standard deviation is its square root.</li>
+<li>To rank data, give the largest value rank 1, the next rank 2, and so on.</li>
+</ul><p><strong>Quick check.</strong> Find the mean and the deviations of 4, 6, 8, 10, 12. <em>(Answer: mean 8; deviations −4, −2, 0, 2, 4.)</em></p></section>
+<section id="s1" data-t="9.1 Scatter diagrams and types of correlation"><h2>9.1 Scatter diagrams and types of correlation</h2><p><strong>Bivariate data</strong> are pairs of values (x, y) measured on the same thing, for example the hours a student studies and the mark they score. Plotting each pair as a point gives a <strong>scatter diagram</strong>.</p><p><strong>Correlation</strong> describes how closely the points follow a straight line.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Pattern of points</th>
+<th>Type of correlation</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rising from left to right</td>
+<td>Positive</td>
+<td>Height and weight of students</td>
+</tr>
+<tr>
+<td>Falling from left to right</td>
+<td>Negative</td>
+<td>Age of a car and its price</td>
+</tr>
+<tr>
+<td>No clear pattern</td>
+<td>No (zero) correlation</td>
+<td>Shoe size and Mathematics mark</td>
+</tr>
+<tr>
+<td>Points close to a line</td>
+<td>Strong</td>
+<td>Distance travelled and taxi fare</td>
+</tr>
+<tr>
+<td>Points spread widely about a line</td>
+<td>Weak</td>
+<td>Hours of sleep and test score</td>
+</tr>
+</tbody></table></div><p><strong>Variables.</strong> We usually put the variable we control or that comes first (the <strong>explanatory</strong> or independent variable) on the x-axis, and the variable we measure in response (the <strong>response</strong> or dependent variable) on the y-axis.</p><div class="we"><h3>Worked Example 1</h3><p>For each pair, state the likely type of correlation: (a) the amount of rainfall in a season and the maize harvest in Techiman; (b) the number of trotros on a road and the average speed of traffic; (c) a student's house number and their Physics mark.</p><div class="steps"><div class="step"><p>(a) Positive: more rain usually means a bigger harvest, up to a point.</p></div><div class="step"><p>(b) Negative: more vehicles slow the traffic.</p></div><div class="step"><p>(c) No correlation: house numbers have nothing to do with marks.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><h3>Exercise 9A</h3><div class="ex" data-key="ex-9a"><div class="q" data-q="y2-c09-ex-9a-1"><div class="qt"><b>1.</b> State the type of correlation you would expect between: (a) temperature and the number of sachets of water sold; (b) the price of fuel and the number of litres bought; (c) a person's height and their phone number.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> (a) Positive. (b) Negative. (c) No correlation.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9a-2"><div class="qt"><b>2.</b> Draw a scatter diagram for x: 1, 2, 3, 4, 5, 6 and y: 3, 5, 4, 7, 8, 9, and describe the correlation.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> The points rise from left to right, close to a line: strong positive correlation.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9a-3"><div class="qt"><b>3.</b> Explain the difference between a strong negative correlation and a weak positive correlation, using a sketch of each.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Strong negative: points close to a falling line. Weak positive: points loosely scattered about a rising line.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s2" data-t="9.2 Pearson's product-moment correlation coefficient"><h2>9.2 Pearson's product-moment correlation coefficient</h2><p>Pearson's coefficient r measures the strength of a straight-line relationship with a single number between −1 and +1.</p><div class="math"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>y</mi><mo>−</mo><mover accent="true"><mi>y</mi><mo>ˉ</mo></mover><mo stretchy="false">)</mo></mrow><msqrt><mrow><mo>∑</mo><mo stretchy="false">(</mo><mi>x</mi><mo>−</mo><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mtext> </mtext><mo>∑</mo><mo stretchy="false">(</mo><mi>y</mi><mo>−</mo><mover accent="true"><mi>y</mi><mo>ˉ</mo></mover><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></msqrt></mfrac><mo>=</mo><mfrac><msub><mi>S</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><msqrt><mrow><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub><msub><mi>S</mi><mrow><mi>y</mi><mi>y</mi></mrow></msub></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">r = \frac{\sum (x-\bar{x})(y-\bar{y})}{\sqrt{\sum (x-\bar{x})^2\,\sum (y-\bar{y})^2}} = \frac{S_{xy}}{\sqrt{S_{xx}S_{yy}}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.557em;vertical-align:-1.13em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.175em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.935em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7401em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">ˉ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7401em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span><span style="top:-2.895em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.305em;"><span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="mclose">)</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">ˉ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mclose">)</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.13em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.4903em;vertical-align:-1.13em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.2264em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8836em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">xx</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">yy</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span><span style="top:-2.8436em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z" /></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3564em;"><span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">x</span><span class="mord mathnormal mtight" style="margin-right:0.03588em;">y</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.13em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p>When you are given totals instead of the raw data, use the shortcut forms:</p><div class="math"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>S</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mo>∑</mo><mi>x</mi><mi>y</mi><mo>−</mo><mfrac><mrow><mo>∑</mo><mi>x</mi><mo>∑</mo><mi>y</mi></mrow><mi>n</mi></mfrac><mo separator="true">,</mo><mspace width="1em"></mspace><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub><mo>=</mo><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mfrac><mrow><mo stretchy="false">(</mo><mo>∑</mo><mi>x</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow><mi>n</mi></mfrac><mo separator="true">,</mo><mspace width="1em"></mspace><msub><mi>S</mi><mrow><mi>y</mi><mi>y</mi></mrow></msub><mo>=</mo><mo>∑</mo><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mfrac><mrow><mo stretchy="false">(</mo><mo>∑</mo><mi>y</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow><mi>n</mi></mfrac></mrow><annotation encoding="application/x-tex">S_{xy} = \sum xy - \frac{\sum x \sum y}{n}, \quad S_{xx} = \sum x^2 - \frac{(\sum x)^2}{n}, \quad S_{yy} = \sum y^2 - \frac{(\sum y)^2}{n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">x</span><span class="mord mathnormal mtight" style="margin-right:0.03588em;">y</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.6em;vertical-align:-0.55em;"></span><span class="mop op-symbol large-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.113em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">xx</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.6em;vertical-align:-0.55em;"></span><span class="mop op-symbol large-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.1771em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mopen">(</span><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:1em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">yy</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.6em;vertical-align:-0.55em;"></span><span class="mop op-symbol large-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.1771em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mopen">(</span><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p><strong>Interpreting r</strong></p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Value of r</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>+1</td>
+<td>Perfect positive: all points on a rising line</td>
+</tr>
+<tr>
+<td>0.7 to 0.99</td>
+<td>Strong positive</td>
+</tr>
+<tr>
+<td>0.3 to 0.69</td>
+<td>Weak (moderate) positive</td>
+</tr>
+<tr>
+<td>−0.29 to 0.29</td>
+<td>Little or no correlation</td>
+</tr>
+<tr>
+<td>−0.3 to −0.69</td>
+<td>Weak (moderate) negative</td>
+</tr>
+<tr>
+<td>−0.7 to −0.99</td>
+<td>Strong negative</td>
+</tr>
+<tr>
+<td>−1</td>
+<td>Perfect negative: all points on a falling line</td>
+</tr>
+</tbody></table></div><div data-widget="corr"></div><div class="we"><h3>Worked Example 2</h3><p>Six students recorded the hours of extra classes they attended each week (x) and their quiz scores out of 10 (y). Calculate r.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>x</th>
+<th>y</th>
+<th>x − x̄</th>
+<th>y − ȳ</th>
+<th>(x − x̄)(y − ȳ)</th>
+<th>(x − x̄)²</th>
+<th>(y − ȳ)²</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>3</td>
+<td>−2.5</td>
+<td>−3</td>
+<td>7.5</td>
+<td>6.25</td>
+<td>9</td>
+</tr>
+<tr>
+<td>2</td>
+<td>5</td>
+<td>−1.5</td>
+<td>−1</td>
+<td>1.5</td>
+<td>2.25</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>4</td>
+<td>−0.5</td>
+<td>−2</td>
+<td>1.0</td>
+<td>0.25</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>7</td>
+<td>0.5</td>
+<td>1</td>
+<td>0.5</td>
+<td>0.25</td>
+<td>1</td>
+</tr>
+<tr>
+<td>5</td>
+<td>8</td>
+<td>1.5</td>
+<td>2</td>
+<td>3.0</td>
+<td>2.25</td>
+<td>4</td>
+</tr>
+<tr>
+<td>6</td>
+<td>9</td>
+<td>2.5</td>
+<td>3</td>
+<td>7.5</td>
+<td>6.25</td>
+<td>9</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>21</strong></td>
+<td><strong>17.5</strong></td>
+<td><strong>28</strong></td>
+</tr>
+</tbody></table></div><div class="steps"><div class="step"><p>x̄ = 21/6 = 3.5 and ȳ = 36/6 = 6.</p></div><div class="step"><p>From the table, r = 21/√(17.5 × 28) = 21/√490 = 21/22.14 = <strong>0.95</strong>.</p></div><div class="step"><p>There is a strong positive correlation: students who attend more extra classes tend to score higher.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><div class="we"><h3>Worked Example 3</h3><p>For 5 pairs of data, Σx = 15, Σy = 40, Σxy = 130, Σx² = 55 and Σy² = 340. Find r.</p><div class="steps"><div class="step"><p>Sₓᵧ = 130 − (15 × 40)/5 = 10.</p></div><div class="step"><p>Sₓₓ = 55 − 225/5 = 10.</p></div><div class="step"><p>Sᵧᵧ = 340 − 1600/5 = 20. r = 10/√(10 × 20) = 10/√200 = 0.71, a strong positive correlation.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><h3>Exercise 9B</h3><div class="ex" data-key="ex-9b"><div class="q" data-q="y2-c09-ex-9b-1"><div class="qt"><b>1.</b> The table shows the age of five used cars, x years, and their price, y (in GH₵ 10,000s): x: 2, 4, 6, 8, 10 and y: 11, 10, 7, 5, 2. Calculate r and interpret it.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Sₓᵧ = −46, Sₓₓ = 40, Sᵧᵧ = 54, so r = −46/√2160 = −0.99. A very strong negative correlation: older cars sell for less.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9b-2"><div class="qt"><b>2.</b> For 8 pairs, Σx = 40, Σy = 64, Σxy = 350, Σx² = 240, Σy² = 560. Find r.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Sₓᵧ = 30, Sₓₓ = 40, Sᵧᵧ = 48, so r = 30/√1920 = 0.68, a moderate positive correlation.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9b-3"><div class="qt"><b>3.</b> What does r = −0.05 tell you about two variables?</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> There is almost no straight-line relationship between the variables.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s3" data-t="9.3 The line of best fit and the regression line"><h2>9.3 The line of best fit and the regression line</h2><p>A <strong>line of best fit</strong> is a straight line drawn through the middle of the points. It should pass through the <strong>mean point</strong> (x̄, ȳ), with roughly as many points above it as below.</p><p>Drawing by eye gives slightly different lines for different people. The <strong>least-squares regression line of y on x</strong> is the one line that makes the total of the squared vertical distances from the points to the line as small as possible:</p><div class="math"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi><mo separator="true">,</mo><mspace width="2em"></mspace><mi>b</mi><mo>=</mo><mfrac><msub><mi>S</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub></mfrac><mo separator="true">,</mo><mspace width="2em"></mspace><mi>a</mi><mo>=</mo><mover accent="true"><mi>y</mi><mo>ˉ</mo></mover><mo>−</mo><mi>b</mi><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">y = a + bx, \qquad b = \frac{S_{xy}}{S_{xx}}, \qquad a = \bar{y} - b\bar{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">b</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.1963em;vertical-align:-0.836em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">xx</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">x</span><span class="mord mathnormal mtight" style="margin-right:0.03588em;">y</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:2em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.1944em;"></span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">ˉ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">ˉ</span></span></span></span></span></span></span></span></span></span></span></div><p>The gradient b tells you how much y changes, on average, when x goes up by 1.</p><div class="we"><h3>Worked Example 4</h3><p>Find the regression line of y on x for the data in Worked Example 2, and estimate the quiz score of a student who attends 4.5 hours of extra classes.</p><div class="steps"><div class="step"><p>b = 21/17.5 = 1.2 and a = 6 − 1.2 × 3.5 = 1.8.</p></div><div class="step"><p>The line is <strong>y = 1.8 + 1.2x</strong> (Figure 9.1).</p></div><div class="step"><p>For x = 4.5: y = 1.8 + 5.4 = 7.2.</p></div><div class="step"><p>Each extra hour adds about 1.2 marks on average.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><figure><img src="fig/y2-c09-0.png" alt="Figure 9.1: scatter diagram of quiz score against hours of extra classes, with the regression line through the mean point" loading="lazy"><figcaption>Figure 9.1: scatter diagram of quiz score against hours of extra classes, with the regression line through the mean point</figcaption></figure><div class="we"><h3>Worked Example 5</h3><p>Using the totals in Worked Example 3, find the regression line of y on x.</p><div class="steps"><div class="step"><p>b = 10/10 = 1. x̄ = 15/5 = 3 and ȳ = 40/5 = 8, so a = 8 − 3 = 5. The line is y = 5 + x.</p></div><div class="step"><p><strong>Interpolation and extrapolation.</strong> Predicting y for an x inside the range of the data (<strong>interpolation</strong>) is usually reliable. Predicting for an x outside the range (<strong>extrapolation</strong>) can be badly wrong, because the pattern may not continue. A prediction is also only trustworthy when r is close to ±1.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><h3>Exercise 9C</h3><div class="ex" data-key="ex-9c"><div class="q" data-q="y2-c09-ex-9c-1"><div class="qt"><b>1.</b> Find the regression line of y on x for the car data in Exercise 9B question 1, and estimate the price of a 5-year-old car.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> b = −1.15 and a = 7 + 6.9 = 13.9, so y = 13.9 − 1.15x. For x = 5, y = 8.15, a price of about GH₵81,500.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9c-2"><div class="qt"><b>2.</b> Using the totals in Exercise 9B question 2, find the regression line of y on x and estimate y when x = 6.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> b = 0.75, a = 8 − 3.75 = 4.25, so y = 4.25 + 0.75x; when x = 6, y = 8.75.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9c-3"><div class="qt"><b>3.</b> Why would it be unwise to use the line in Worked Example 4 to predict the score of a student who attends 20 hours of extra classes?</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> 20 hours is far outside the data (extrapolation). The line gives 25.8, which is impossible for a quiz out of 10.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s4" data-t="9.4 Spearman's rank correlation coefficient"><h2>9.4 Spearman's rank correlation coefficient</h2><p>Sometimes we only have rankings (such as judges' placings in a competition), or the relationship is not a straight line. Then we use Spearman's coefficient, which works on ranks instead of the raw values:</p><div class="math"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>r</mi><mi>s</mi></msub><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>6</mn><mo>∑</mo><msup><mi>d</mi><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">r_s = 1 - \frac{6\sum d^2}{n(n^2 - 1)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.02778em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">s</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.4271em;vertical-align:-0.936em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7401em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">1</span><span class="mclose">)</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">6</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.936em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p>Here d is the difference between the two ranks of each item and n is the number of items. Like r, rₛ lies between −1 and +1.</p><p><strong>Tied values.</strong> If two values are equal, give each the average of the ranks they would share. For example, if two values tie for 3rd and 4th place, both get rank 3.5.</p><div class="we"><h3>Worked Example 6</h3><p>Two judges ranked six schools in a regional choir competition. Find rₛ.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>School</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Judge 1</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Judge 2</td>
+<td>2</td>
+<td>1</td>
+<td>4</td>
+<td>3</td>
+<td>6</td>
+<td>5</td>
+</tr>
+<tr>
+<td>d</td>
+<td>−1</td>
+<td>1</td>
+<td>−1</td>
+<td>1</td>
+<td>−1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>d²</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody></table></div><div class="steps"><div class="step"><p>Σd² = 6 and n = 6. rₛ = 1 − (6 × 6)/(6 × 35) = 1 − 36/210 = <strong>0.83</strong>.</p></div><div class="step"><p>The judges agree closely.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><div class="we"><h3>Worked Example 7</h3><p>The marks of seven students in Mathematics and Physics are shown. Find rₛ.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Student</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mathematics</td>
+<td>72</td>
+<td>65</td>
+<td>80</td>
+<td>50</td>
+<td>58</td>
+<td>90</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Physics</td>
+<td>68</td>
+<td>60</td>
+<td>75</td>
+<td>55</td>
+<td>52</td>
+<td>85</td>
+<td>48</td>
+</tr>
+<tr>
+<td>Maths rank</td>
+<td>3</td>
+<td>4</td>
+<td>2</td>
+<td>6</td>
+<td>5</td>
+<td>1</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Physics rank</td>
+<td>3</td>
+<td>4</td>
+<td>2</td>
+<td>5</td>
+<td>6</td>
+<td>1</td>
+<td>7</td>
+</tr>
+<tr>
+<td>d²</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table></div><div class="steps"><div class="step"><p>Σd² = 2 and n = 7. rₛ = 1 − (6 × 2)/(7 × 48) = 1 − 12/336 = <strong>0.96</strong>.</p></div><div class="step"><p>Students who do well in Mathematics also tend to do well in Physics.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><h3>Exercise 9D</h3><div class="ex" data-key="ex-9d"><div class="q" data-q="y2-c09-ex-9d-1"><div class="qt"><b>1.</b> Two judges ranked eight contestants in an inter-school debate. Judge P: 1, 2, 3, 4, 5, 6, 7, 8. Judge Q: 3, 1, 2, 5, 4, 8, 6, 7. Find rₛ and comment.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Σd² = 14, rₛ = 1 − 84/504 = 0.83: the judges largely agree.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9d-2"><div class="qt"><b>2.</b> Five products were ranked by price and by popularity. Price ranks: 1, 2, 3, 4, 5. Popularity ranks: 5, 4, 3, 2, 1. Find rₛ and interpret it.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Σd² = 40, rₛ = −1: perfect negative correlation; the cheaper the product, the more popular it is.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-ex-9d-3"><div class="qt"><b>3.</b> Rank the values 12, 15, 15, 18, 20 from largest to smallest, dealing with the tie correctly.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> 20 → 1, 18 → 2, 15 → 3.5, 15 → 3.5, 12 → 5.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s5" data-t="Correlation is not causation"><h2>Correlation is not causation</h2><p>A strong correlation does not prove that one variable causes the other. For example, in Accra the sales of ice-cold sachet water and the number of cases of heat rash both rise in the dry season. They are strongly correlated, but drinking water does not cause heat rash. Both are caused by a third factor: hot weather. Always ask whether a hidden third variable could explain a correlation.</p></section>
+<section id="s6" data-t="Real-life applications"><h2>Real-life applications</h2><ul>
+<li><strong>Agriculture.</strong> The Ministry of Food and Agriculture studies how rainfall and fertiliser use relate to crop yields, and uses regression lines to forecast harvests.</li>
+<li><strong>Health.</strong> Researchers at Ghana's teaching hospitals look for correlations, such as between salt intake and blood pressure, before running careful studies to test cause and effect.</li>
+<li><strong>Business.</strong> A shop owner can use past data on advertising spending and sales to predict sales next month.</li>
+<li><strong>Education.</strong> Schools compare mock examination results with final WASSCE grades to see how well mocks predict performance.</li>
+<li><strong>Sports.</strong> Coaches rank players on training performance and match performance, and use Spearman's coefficient to see if the two agree.</li>
+</ul><h3>Group activity: arm span and height</h3><p>Work in groups of four, and collect data from at least ten classmates.</p><ul>
+<li><strong>Measurer:</strong> measures each person's height and arm span (fingertip to fingertip) in centimetres.</li>
+<li><strong>Recorder:</strong> records the pairs in a table.</li>
+<li><strong>Plotter:</strong> draws a scatter diagram and a line of best fit through the mean point.</li>
+<li><strong>Calculator:</strong> works out r and the regression line of arm span on height.</li>
+</ul><p><strong>Teacher's note.</strong> Arm span and height usually show a very strong positive correlation, with r above 0.9 and a gradient close to 1. Ask groups to compare their regression lines, and to discuss whether it would be sensible to use their line for a small child or a basketball player (extrapolation).</p></section>
+<section id="s7" data-t="Chapter summary"><h2>Chapter summary</h2><ul>
+<li>A scatter diagram shows bivariate data. Correlation can be positive, negative or zero, and strong or weak.</li>
+<li>Pearson's r = Sₓᵧ/√(SₓₓSᵧᵧ) measures straight-line correlation, from −1 to +1.</li>
+<li>The regression line of y on x is y = a + bx, with b = Sₓᵧ/Sₓₓ and a = ȳ − bx̄. It passes through (x̄, ȳ).</li>
+<li>Interpolation is usually reliable; extrapolation may not be.</li>
+<li>Spearman's rₛ = 1 − 6Σd²/(n(n² − 1)) works on ranks. Tied values share the average rank.</li>
+<li>Correlation does not prove causation.</li>
+</ul></section>
+<section id="s8" data-t="Review exercise"><h2>Review exercise</h2><div class="ex" data-key="review"><div class="q" data-q="y2-c09-review-1"><div class="qt"><b>1.</b> For x: 1, 2, 3, 4, 5 and y: 2, 4, 5, 4, 5, calculate r and find the regression line of y on x.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Sₓᵧ = 6, Sₓₓ = 10, Sᵧᵧ = 6, so r = 6/√60 = 0.77. b = 0.6 and a = 4 − 1.8 = 2.2, so y = 2.2 + 0.6x.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-review-2"><div class="qt"><b>2.</b> Five items are ranked 1, 2, 3, 4, 5 by one judge and 5, 4, 3, 2, 1 by another. Find rₛ and interpret it.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Σd² = 40, rₛ = −1: the judges completely disagree.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y2-c09-review-3"><div class="qt"><b>3.</b> In a town, the number of churches and the number of drinking bars are strongly positively correlated. Does building churches cause more bars to open? Explain.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> No. Both numbers grow with the size of the town's population, a third variable.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s9" data-t="WASSCE-style questions"><h2>WASSCE-style questions</h2><ol>
+<li>The marks of eight students in Mathematics and Chemistry are given.</li>
+</ol><div class="scroll"><table>
+<thead>
+<tr>
+<th>Student</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+<th>G</th>
+<th>H</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mathematics</td>
+<td>35</td>
+<td>42</td>
+<td>50</td>
+<td>28</td>
+<td>60</td>
+<td>45</td>
+<td>55</td>
+<td>38</td>
+</tr>
+<tr>
+<td>Chemistry</td>
+<td>40</td>
+<td>38</td>
+<td>52</td>
+<td>30</td>
+<td>58</td>
+<td>50</td>
+<td>48</td>
+<td>36</td>
+</tr>
+</tbody></table></div><p>Calculate Spearman's rank correlation coefficient and comment on your answer.</p><ol start="2">
+<li>The table shows rainfall (x cm) and the maize yield (y bags) on five farms near Ejura.</li>
+</ol><div class="scroll"><table>
+<thead>
+<tr>
+<th>x</th>
+<th>10</th>
+<th>20</th>
+<th>30</th>
+<th>40</th>
+<th>50</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>y</td>
+<td>8</td>
+<td>11</td>
+<td>15</td>
+<td>16</td>
+<td>20</td>
+</tr>
+</tbody></table></div><p>(a) Draw a scatter diagram. (b) Calculate Pearson's correlation coefficient. (c) Find the regression line of y on x. (d) Estimate the yield when the rainfall is 35 cm.</p><details class="wa"><summary>Show worked answers</summary><div><p>1. Mathematics ranks: 7, 5, 3, 8, 1, 4, 2, 6. Chemistry ranks: 5, 6, 2, 8, 1, 3, 4, 7. d²: 4, 1, 1, 0, 0, 1, 4, 1, so Σd² = 12. rₛ = 1 − 72/504 = 0.86: a strong positive correlation; students who do well in one subject tend to do well in the other.<br>2. (b) x̄ = 30, ȳ = 14, Sₓᵧ = 290, Sₓₓ = 1000, Sᵧᵧ = 86, so r = 290/√86000 = 0.99. (c) b = 0.29 and a = 14 − 8.7 = 5.3, so y = 5.3 + 0.29x. (d) y = 5.3 + 0.29 × 35 = 15.45, about 15 bags.</p></div></details></section>

@@ -1,0 +1,516 @@
+{
+"id": "am-y3-c08",
+"subject": "am",
+"year": 3,
+"ch": 8,
+"title": "Regression and Statistical Investigation",
+"prefix": "RG",
+"lo": "Find and use regression lines of y on x and x on y, and plan a statistical investigation",
+"book": "https://claude.ai/artifact/4Hgi44TwV3TmVevNLVTZM2",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ly": "Regression line of y on x",
+"lx": "Regression line of x on y",
+"iv": "Statistical investigation"
+},
+"ideas": {
+"ly": [
+"b = Sxy/Sxx and a = ȳ − b x̄. Use the line to estimate y within the range of the data.",
+"§8.2, Worked Examples 1 and 2"
+],
+"lx": [
+"d = Sxy/Syy and c = x̄ − d ȳ. Use it to estimate x from y. Both lines pass through (x̄, ȳ).",
+"§8.3, Worked Example 3"
+],
+"iv": [
+"Choose variables, a fair (random) sample and a scatter diagram. Correlation does not prove a cause.",
+"§8.4, Worked Example 4"
+]
+},
+"q": [
+{
+"id": "RG-P1-001",
+"p": "P1",
+"sk": "ly",
+"d": 2,
+"dok": 1,
+"stem": "<p>What is the regression line of y on x used for?</p>",
+"o": [
+[
+"Estimating y from a given value of x",
+""
+],
+[
+"Estimating x from a given value of y",
+"That is the line of x on y."
+],
+[
+"Proving that x causes y",
+"A regression line shows a pattern, not a cause."
+],
+[
+"Finding the mean of x",
+"The means are found first, from the data."
+]
+],
+"k": 0,
+"h": "The variable you want to estimate goes on the left.",
+"sol": "y on x: estimate y when x is known."
+},
+{
+"id": "RG-P1-002",
+"p": "P1",
+"sk": "iv",
+"d": 2,
+"dok": 1,
+"stem": "<p>A student records the heights of 30 classmates with a tape measure. What kind of data is this?</p>",
+"o": [
+[
+"Primary data",
+""
+],
+[
+"Secondary data",
+"Secondary data was collected by someone else."
+],
+[
+"Qualitative data",
+"Heights are numbers, so the data is quantitative."
+],
+[
+"Discrete data",
+"Height is measured, so it is continuous."
+]
+],
+"k": 0,
+"h": "Who collected the data?",
+"sol": "The student collected it directly, so it is primary data."
+},
+{
+"id": "RG-P1-003",
+"p": "P1",
+"sk": "ly",
+"d": 3,
+"dok": 2,
+"stem": "<p>For some data, Sxy = 30, Sxx = 20, x̄ = 4 and ȳ = 10. Find the regression line of y on x.</p>",
+"o": [
+[
+"y = 4 + 1.5x",
+""
+],
+[
+"y = 10 + 1.5x",
+"a = ȳ − b x̄ = 10 − 6."
+],
+[
+"y = 1.5 + 4x",
+"b is the slope, the coefficient of x."
+],
+[
+"y = 4 + 0.67x",
+"b = Sxy/Sxx = 30/20, not 20/30."
+]
+],
+"k": 0,
+"h": "b = Sxy/Sxx, a = ȳ − b x̄.",
+"sol": "b = 1.5, a = 10 − 1.5 × 4 = 4."
+},
+{
+"id": "RG-P1-004",
+"p": "P1",
+"sk": "lx",
+"d": 3,
+"dok": 2,
+"stem": "<p>For some data, Sxy = 30 and Syy = 60. Find the slope d of the regression line of x on y.</p>",
+"o": [
+[
+"0.5",
+""
+],
+[
+"2",
+"d = Sxy/Syy, not Syy/Sxy."
+],
+[
+"1.5",
+"Use Syy, not Sxx, for the line of x on y."
+],
+[
+"30",
+"Divide by Syy."
+]
+],
+"k": 0,
+"h": "x = c + dy, with d = Sxy/Syy.",
+"sol": "d = 30/60 = 0.5."
+},
+{
+"id": "RG-P1-005",
+"p": "P1",
+"sk": "lx",
+"d": 4,
+"dok": 3,
+"stem": "<p>Which point lies on both regression lines, y on x and x on y?</p>",
+"o": [
+[
+"(x̄, ȳ)",
+""
+],
+[
+"(0, 0)",
+"The lines pass through the origin only in special cases."
+],
+[
+"(0, a)",
+"Only the line of y on x has intercept a."
+],
+[
+"They have no common point",
+"Both lines pass through the mean point, so they meet there."
+]
+],
+"k": 0,
+"h": "Each line is built from a = ȳ − b x̄ or c = x̄ − d ȳ.",
+"sol": "Both lines pass through the mean point (x̄, ȳ)."
+},
+{
+"id": "RG-P1-006",
+"p": "P1",
+"sk": "iv",
+"d": 4,
+"dok": 3,
+"stem": "<p>To estimate how many hours SHS students in a district study each week, a student asks only her friends. What is the main weakness?</p>",
+"o": [
+[
+"The sample is biased",
+""
+],
+[
+"The sample is too random",
+"Asking friends is not random at all."
+],
+[
+"Hours cannot be measured",
+"Hours studied can be recorded."
+],
+[
+"There is nothing wrong",
+"Friends may study more or less than other students."
+]
+],
+"k": 0,
+"h": "Does every student in the district have a fair chance of being chosen?",
+"sol": "Friends are not representative, so the sample is biased. A random sample is better."
+},
+{
+"id": "RG-P2A-001",
+"p": "A",
+"sk": "ly",
+"d": 3,
+"dok": 2,
+"stem": "<p>For 5 pairs of values, Σx = 20, Σy = 40, Σxy = 185 and Σx² = 90.</p><p>(a) Find Sxy and Sxx. (2 marks)<br>(b) Find b and a for the regression line y = a + bx. (2 marks)<br>(c) Estimate y when x = 6. (2 marks)</p>",
+"h": [
+"Sxy = Σxy − (Σx)(Σy)/n; Sxx = Σx² − (Σx)²/n.",
+"x̄ = 4, ȳ = 8."
+],
+"c": [
+{
+"l": "(a) Values",
+"t": "m",
+"f": [
+"Sxy",
+"Sxx"
+],
+"a": [
+"25",
+"10"
+],
+"m": [
+"B1",
+"B1"
+],
+"sk": "ly"
+},
+{
+"l": "(b) Coefficients",
+"t": "m",
+"f": [
+"b",
+"a"
+],
+"a": [
+"2.5",
+"-2"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "ly"
+},
+{
+"l": "(c) Estimate of y",
+"t": "v",
+"a": "13",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ly",
+"ft": "#1.1+6*#1.0"
+}
+],
+"sol": "(a) Sxy = 185 − 20 × 40/5 = 25; Sxx = 90 − 400/5 = 10. (b) b = 25/10 = 2.5; a = 8 − 2.5 × 4 = −2. (c) y = −2 + 2.5 × 6 = 13."
+},
+{
+"id": "RG-P2A-002",
+"p": "A",
+"sk": "lx",
+"d": 3,
+"dok": 2,
+"stem": "<p>For the data in the last question, Σy² = 340.</p><p>(a) Find Syy. (1 mark)<br>(b) Find d and c for the regression line x = c + dy. (3 marks)<br>(c) Estimate x when y = 10. (2 marks)</p>",
+"h": [
+"Syy = Σy² − (Σy)²/n = 340 − 1600/5.",
+"d = Sxy/Syy, c = x̄ − d ȳ."
+],
+"c": [
+{
+"l": "(a) Syy",
+"t": "v",
+"a": "20",
+"m": [
+"B1"
+],
+"sk": "lx"
+},
+{
+"l": "(b) Coefficients",
+"t": "m",
+"f": [
+"d",
+"c"
+],
+"a": [
+"1.25",
+"-6"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "lx"
+},
+{
+"l": "(c) Estimate of x",
+"t": "v",
+"a": "6.5",
+"m": [
+"M1",
+"A1"
+],
+"sk": "lx"
+}
+],
+"sol": "(a) Syy = 340 − 320 = 20. (b) d = 25/20 = 1.25; c = 4 − 1.25 × 8 = −6. (c) x = −6 + 1.25 × 10 = 6.5."
+},
+{
+"id": "RG-P2A-003",
+"p": "A",
+"sk": "iv",
+"d": 3,
+"dok": 2,
+"stem": "<p>A student investigates whether time spent on social media affects test scores in a school of 800 students.</p><p>(a) Which is the explanatory variable? (1 mark)<br>(b) Which sampling method gives every student an equal chance? (1 mark)<br>(c) The sample has 40 students. What percentage of the school is that? (2 marks)<br>(d) Which graph should be drawn first? (1 mark)<br>(e) A strong negative correlation is found. Which conclusion is correct? (1 mark)</p>",
+"h": [
+"The explanatory variable is the one you think affects the other.",
+"40/800 × 100."
+],
+"c": [
+{
+"l": "(a) Explanatory variable",
+"t": "c",
+"ch": [
+"Time on social media",
+"Test score",
+"Number of students"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "iv"
+},
+{
+"l": "(b) Sampling",
+"t": "c",
+"ch": [
+"Simple random sampling from the school register",
+"Asking students in one class",
+"Asking volunteers"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "iv"
+},
+{
+"l": "(c) Percentage",
+"t": "v",
+"a": "5",
+"m": [
+"M1",
+"A1"
+],
+"sk": "iv"
+},
+{
+"l": "(d) Graph",
+"t": "c",
+"ch": [
+"Scatter diagram",
+"Pie chart",
+"Bar chart of scores only"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "iv"
+},
+{
+"l": "(e) Conclusion",
+"t": "c",
+"ch": [
+"Students who spend more time online tend to score lower",
+"Social media causes low scores",
+"There is no link"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "iv"
+}
+],
+"sol": "(a) Time on social media. (b) A simple random sample from the register. (c) 40/800 × 100 = 5%. (d) A scatter diagram. (e) More time online goes with lower scores. Correlation alone does not prove a cause."
+},
+{
+"id": "RG-P2B-001",
+"p": "B",
+"sk": "ly",
+"d": 4,
+"dok": 3,
+"stem": "<p>A farmer in Techiman records fertiliser used x (bags) and maize yield y (bags) on six plots.</p><table class='data'><tr><th>x</th><td>2</td><td>3</td><td>5</td><td>6</td><td>8</td><td>10</td></tr><tr><th>y</th><td>14</td><td>17</td><td>20</td><td>24</td><td>27</td><td>32</td></tr></table><p>(a) Find Σx, Σy, Σxy and Σx². (2 marks)<br>(b) Find Sxy and Sxx, correct to 2 decimal places. (2 marks)<br>(c) Find the regression line of y on x, with coefficients correct to 2 decimal places. (3 marks)<br>(d) Estimate the yield when 7 bags are used. (2 marks)<br>(e) Given Σy² = 3214, find the slope d of the line of x on y, correct to 2 decimal places. (2 marks)<br>(f) The farmer wants to know how many bags of fertiliser are needed for a yield of 30 bags. Which line should be used? (2 marks)</p>",
+"h": [
+"Sxy = Σxy − ΣxΣy/n, with n = 6.",
+"Use the line of x on y to estimate x from y."
+],
+"c": [
+{
+"l": "(a) Sums",
+"t": "m",
+"f": [
+"Σx",
+"Σy",
+"Σxy",
+"Σx²"
+],
+"a": [
+"34",
+"134",
+"859",
+"238"
+],
+"m": [
+"B2"
+],
+"sk": "ly"
+},
+{
+"l": "(b) Values",
+"t": "m",
+"f": [
+"Sxy",
+"Sxx"
+],
+"a": [
+"99.67",
+"45.33"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "ly"
+},
+{
+"l": "(c) Slope b",
+"t": "r",
+"lo": 2.195,
+"hi": 2.205,
+"m": [
+"M1",
+"A1"
+],
+"sk": "ly",
+"ex": "2.20"
+},
+{
+"l": "(c) Intercept a",
+"t": "r",
+"lo": 9.86,
+"hi": 9.89,
+"m": [
+"A1"
+],
+"sk": "ly",
+"ex": "9.88"
+},
+{
+"l": "(d) Estimate",
+"t": "r",
+"lo": 25.2,
+"hi": 25.3,
+"m": [
+"M1",
+"A1"
+],
+"sk": "ly",
+"ex": "25.26"
+},
+{
+"l": "(e) Slope d",
+"t": "r",
+"lo": 0.449,
+"hi": 0.455,
+"m": [
+"M1",
+"A1"
+],
+"sk": "lx",
+"ex": "0.45"
+},
+{
+"l": "(f) Line to use",
+"t": "c",
+"ch": [
+"x on y, since x is being estimated from y",
+"y on x, since it is the usual line",
+"Either line gives the same answer"
+],
+"a": 0,
+"m": [
+"B2"
+],
+"sk": "lx"
+}
+],
+"sol": "(a) Σx = 34, Σy = 134, Σxy = 859, Σx² = 238. (b) Sxy = 859 − 34 × 134/6 = 99.67; Sxx = 238 − 34²/6 = 45.33. (c) b = 99.67/45.33 = 2.20; a = 22.33 − 2.20 × 5.67 = 9.88, so y = 9.88 + 2.20x. (d) y = 9.88 + 2.20 × 7 ≈ 25.26 bags. (e) Syy = 3214 − 134²/6 = 221.33; d = 99.67/221.33 = 0.45. (f) The line of x on y, because x (fertiliser) is estimated from a given y."
+}
+]
+}

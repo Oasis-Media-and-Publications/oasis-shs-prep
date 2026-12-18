@@ -1,0 +1,507 @@
+{
+"id": "am-y2-c11",
+"subject": "am",
+"year": 2,
+"ch": 11,
+"title": "Trigonometry",
+"prefix": "T2",
+"lo": "Use trigonometric identities and compound angle formulae, solve trigonometric equations, and apply the sine and cosine rules",
+"book": "https://claude.ai/artifact/8VzvQN7pYxwc8UcBH7AMgL",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"id": "Identities",
+"cd": "Compound and double angles",
+"eq": "Trigonometric equations",
+"sr": "Sine and cosine rules"
+},
+"ideas": {
+"id": [
+"sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ. Use a right-angled triangle for the size of a ratio and the quadrant (CAST) for its sign.",
+"§11.1, Worked Examples 1 to 3"
+],
+"cd": [
+"sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B. sin 2A = 2 sin A cos A; cos 2A = 1 − 2sin²A.",
+"§11.2, Worked Examples 4 to 6"
+],
+"eq": [
+"Find the basic angle, then use the quadrants to find every solution in the range. For a quadratic in sin x or cos x, factorise first.",
+"§11.3, Worked Examples 7 to 10"
+],
+"sr": [
+"Sine rule for two angles and a side; cosine rule for two sides and the included angle, or three sides. Area = ½ab sin C.",
+"§11.4, Worked Examples 11 to 13"
+]
+},
+"q": [
+{
+"id": "T2-P1-001",
+"p": "P1",
+"sk": "id",
+"d": 2,
+"dok": 1,
+"stem": "<p>Simplify 1 − cos²θ.</p>",
+"o": [
+[
+"sin²θ",
+""
+],
+[
+"cos²θ",
+"sin²θ + cos²θ = 1, so 1 − cos²θ = sin²θ."
+],
+[
+"tan²θ",
+"tan²θ = sec²θ − 1."
+],
+[
+"1",
+"Only sin²θ + cos²θ equals 1."
+]
+],
+"k": 0,
+"h": "Use sin²θ + cos²θ = 1.",
+"sol": "1 − cos²θ = sin²θ."
+},
+{
+"id": "T2-P1-002",
+"p": "P1",
+"sk": "cd",
+"d": 2,
+"dok": 1,
+"stem": "<p>Which expression equals sin 2A?</p>",
+"o": [
+[
+"2 sin A cos A",
+""
+],
+[
+"2 sin A",
+"sin 2A is not twice sin A."
+],
+[
+"sin²A − cos²A",
+"That is −cos 2A."
+],
+[
+"cos²A − sin²A",
+"That is cos 2A."
+]
+],
+"k": 0,
+"h": "Put B = A in sin(A + B).",
+"sol": "sin(A + A) = sin A cos A + cos A sin A = 2 sin A cos A."
+},
+{
+"id": "T2-P1-003",
+"p": "P1",
+"sk": "cd",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the exact value of cos 15°.</p>",
+"o": [
+[
+"(√6 + √2)/4",
+""
+],
+[
+"(√6 − √2)/4",
+"That is sin 15°."
+],
+[
+"(√3 + 1)/2",
+"Check: cos(45° − 30°) = cos 45° cos 30° + sin 45° sin 30°."
+],
+[
+"√3/2",
+"That is cos 30°."
+]
+],
+"k": 0,
+"h": "cos 15° = cos(45° − 30°).",
+"sol": "(√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4."
+},
+{
+"id": "T2-P1-004",
+"p": "P1",
+"sk": "eq",
+"d": 3,
+"dok": 2,
+"stem": "<p>Solve sin x = 0.5 for 0° ≤ x ≤ 360°.</p>",
+"o": [
+[
+"30° and 150°",
+""
+],
+[
+"30° and 330°",
+"sin is negative at 330°. Sine is positive in the 1st and 2nd quadrants."
+],
+[
+"30° only",
+"There is a second solution in the 2nd quadrant."
+],
+[
+"60° and 120°",
+"sin 60° = √3/2, not 0.5."
+]
+],
+"k": 0,
+"h": "sin is positive in the 1st and 2nd quadrants.",
+"sol": "x = 30° or 180° − 30° = 150°."
+},
+{
+"id": "T2-P1-005",
+"p": "P1",
+"sk": "cd",
+"d": 4,
+"dok": 3,
+"stem": "<p>sin A = 5/13 and A is acute. Find cos 2A.</p>",
+"o": [
+[
+"119/169",
+""
+],
+[
+"120/169",
+"That is sin 2A."
+],
+[
+"−119/169",
+"1 − 2 sin²A = 1 − 50/169, which is positive."
+],
+[
+"144/169",
+"That is cos²A."
+]
+],
+"k": 0,
+"h": "cos 2A = 1 − 2 sin²A.",
+"sol": "1 − 2(25/169) = 119/169."
+},
+{
+"id": "T2-P1-006",
+"p": "P1",
+"sk": "id",
+"d": 4,
+"dok": 3,
+"stem": "<p>tan θ = 3/4 and 180° &lt; θ &lt; 270°. Find cos θ.</p>",
+"o": [
+[
+"−4/5",
+""
+],
+[
+"4/5",
+"In the 3rd quadrant cos θ is negative."
+],
+[
+"−3/5",
+"That is sin θ."
+],
+[
+"3/5",
+"Use a 3-4-5 triangle: cos θ is adjacent/hypotenuse."
+]
+],
+"k": 0,
+"h": "Draw a 3-4-5 triangle, then use the quadrant for the sign.",
+"sol": "The hypotenuse is 5 and cos is negative in the 3rd quadrant: cos θ = −4/5."
+},
+{
+"id": "T2-P2A-001",
+"p": "A",
+"sk": "eq",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Solve 2u² − u − 1 = 0, where u = cos x. (2 marks)<br>(b) Hence select all the solutions of 2cos²x − cos x − 1 = 0 for 0° ≤ x ≤ 360°. (3 marks)<br>(c) Solve tan x = √3 for 0° ≤ x ≤ 180°. (1 mark)</p>",
+"h": [
+"(2u + 1)(u − 1) = 0.",
+"cos x = 1 at 0° and 360°; cos x = −1/2 in the 2nd and 3rd quadrants."
+],
+"c": [
+{
+"l": "(a) Values of cos x",
+"t": "m",
+"f": [
+"larger",
+"smaller"
+],
+"a": [
+"1",
+"-1/2"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "eq"
+},
+{
+"l": "(b) Solutions",
+"t": "k",
+"o": [
+"0°",
+"30°",
+"60°",
+"120°",
+"180°",
+"240°",
+"300°",
+"330°",
+"360°"
+],
+"a": [
+0,
+3,
+5,
+8
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "eq"
+},
+{
+"l": "(c) x (degrees)",
+"t": "v",
+"a": "60",
+"m": [
+"B1"
+],
+"sk": "eq"
+}
+],
+"sol": "(a) (2u + 1)(u − 1) = 0, so cos x = 1 or −1/2. (b) cos x = 1: 0°, 360°; cos x = −1/2: 120°, 240°. (c) 60°."
+},
+{
+"id": "T2-P2A-002",
+"p": "A",
+"sk": "cd",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Find the exact value of sin 105°. (2 marks)<br>(b) Express cos 2x in terms of sin x only. (1 mark)<br>(c) cos A = 4/5 and A is acute. Find tan 2A. (2 marks)<br>(d) Find sin 2A. (1 mark)</p>",
+"h": [
+"sin 105° = sin(60° + 45°).",
+"tan A = 3/4 and tan 2A = 2tan A/(1 − tan²A)."
+],
+"c": [
+{
+"l": "(a) sin 105°",
+"t": "c",
+"ch": [
+"(√6 + √2)/4",
+"(√6 − √2)/4",
+"(√3 + √2)/2",
+"(1 + √3)/4"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "cd"
+},
+{
+"l": "(b) cos 2x =",
+"t": "c",
+"ch": [
+"1 − 2sin²x",
+"2sin²x − 1",
+"1 − sin²x",
+"2 sin x"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cd"
+},
+{
+"l": "(c) tan 2A",
+"t": "v",
+"a": "24/7",
+"m": [
+"M1",
+"A1"
+],
+"sk": "cd"
+},
+{
+"l": "(d) sin 2A",
+"t": "v",
+"a": "24/25",
+"m": [
+"B1"
+],
+"sk": "cd"
+}
+],
+"sol": "(a) sin 60° cos 45° + cos 60° sin 45° = (√6 + √2)/4. (b) 1 − 2sin²x. (c) tan A = 3/4; tan 2A = (3/2)/(7/16) = 24/7. (d) 2(3/5)(4/5) = 24/25."
+},
+{
+"id": "T2-P2A-003",
+"p": "A",
+"sk": "sr",
+"d": 3,
+"dok": 2,
+"stem": "<p>A triangular cocoa farm has two boundaries of 60 m and 80 m meeting at an angle of 50°.</p><p>(a) Find its area, to the nearest square metre. (2 marks)<br>(b) Find the length of the third boundary, correct to 1 decimal place. (2 marks)<br>(c) Find the perimeter. (1 mark)<br>(d) Fencing costs GH₵ 5 a metre. Find the cost of fencing the farm. (1 mark)</p>",
+"h": [
+"Area = ½ab sin C.",
+"c² = a² + b² − 2ab cos C."
+],
+"c": [
+{
+"l": "(a) Area (m²)",
+"t": "r",
+"lo": 1838,
+"hi": 1839.5,
+"m": [
+"M1",
+"A1"
+],
+"sk": "sr",
+"ex": "1,839 m²"
+},
+{
+"l": "(b) Third side (m)",
+"t": "r",
+"lo": 61.8,
+"hi": 61.95,
+"m": [
+"M1",
+"A1"
+],
+"sk": "sr",
+"ex": "61.9 m"
+},
+{
+"l": "(c) Perimeter (m)",
+"t": "r",
+"lo": 201.8,
+"hi": 201.95,
+"m": [
+"B1"
+],
+"sk": "sr",
+"ex": "201.9 m"
+},
+{
+"l": "(d) Cost (GH₵)",
+"t": "r",
+"lo": 1009,
+"hi": 1010,
+"m": [
+"B1"
+],
+"sk": "sr",
+"ex": "GH₵ 1,009.40"
+}
+],
+"sol": "(a) ½(60)(80)sin 50° = 1,838.5 ≈ 1,839 m². (b) c² = 3,600 + 6,400 − 9,600 cos 50° = 3,829.2, c = 61.9 m. (c) 60 + 80 + 61.9 = 201.9 m. (d) 201.9 × 5 = GH₵ 1,009.40."
+},
+{
+"id": "T2-P2B-001",
+"p": "B",
+"sk": "sr",
+"d": 4,
+"dok": 3,
+"stem": "<p>From a point A, the angle of elevation of the top T of a telecom mast is 25°. After walking 60 m straight towards the mast to B, the angle of elevation is 40°.</p><p>(a) Find angle ABT. (1 mark)<br>(b) Find angle ATB. (1 mark)<br>(c) Find BT, correct to 1 decimal place. (3 marks)<br>(d) Find the height of the mast, correct to 1 decimal place. (2 marks)<br>(e) Find the distance from B to the foot of the mast, correct to 1 decimal place. (2 marks)<br>(f) Select all the solutions of 2sin²x + 3cos x = 3 for 0° ≤ x ≤ 360°. (4 marks)</p>",
+"h": [
+"In triangle ABT, use the sine rule: BT/sin 25° = 60/sin 15°.",
+"(f) Replace sin²x by 1 − cos²x to get 2cos²x − 3cos x + 1 = 0."
+],
+"c": [
+{
+"l": "(a) Angle ABT (degrees)",
+"t": "v",
+"a": "140",
+"m": [
+"B1"
+],
+"sk": "sr"
+},
+{
+"l": "(b) Angle ATB (degrees)",
+"t": "v",
+"a": "15",
+"m": [
+"B1"
+],
+"sk": "sr"
+},
+{
+"l": "(c) BT (m)",
+"t": "r",
+"lo": 97.9,
+"hi": 98.05,
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "sr",
+"ex": "98.0 m"
+},
+{
+"l": "(d) Height (m)",
+"t": "r",
+"lo": 62.9,
+"hi": 63.05,
+"m": [
+"M1",
+"A1"
+],
+"sk": "sr",
+"ex": "63.0 m"
+},
+{
+"l": "(e) Distance (m)",
+"t": "r",
+"lo": 74.9,
+"hi": 75.15,
+"m": [
+"M1",
+"A1"
+],
+"sk": "sr",
+"ex": "75.1 m"
+},
+{
+"l": "(f) Solutions",
+"t": "k",
+"o": [
+"0°",
+"30°",
+"60°",
+"120°",
+"180°",
+"240°",
+"300°",
+"330°",
+"360°"
+],
+"a": [
+0,
+2,
+6,
+8
+],
+"m": [
+"M1",
+"M1",
+"A1",
+"A1"
+],
+"sk": "eq"
+}
+],
+"sol": "(a) 180° − 40° = 140°. (b) 180° − 25° − 140° = 15°. (c) BT = 60 sin 25°/sin 15° = 98.0 m. (d) 98.0 sin 40° = 63.0 m. (e) 98.0 cos 40° = 75.1 m. (f) (2cos x − 1)(cos x − 1) = 0: cos x = 1/2 gives 60°, 300°; cos x = 1 gives 0°, 360°."
+}
+]
+}

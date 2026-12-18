@@ -1,0 +1,748 @@
+{
+"id": "m-y1-c01",
+"subject": "m",
+"year": 1,
+"ch": 1,
+"title": "Real Number System",
+"prefix": "RN",
+"lo": "1.1.1.LO.1: Rational and irrational numbers",
+"book": null,
+"marks": {
+"P1": 1,
+"A": 8,
+"B": 12
+},
+"skills": {
+"cl": "Rational and irrational numbers",
+"cv": "Recurring decimals and fractions",
+"su": "Surds",
+"re": "Reasoning about number sets",
+"md": "Problems in context"
+},
+"ideas": {
+"cl": [
+"A rational number can be written as p/q with p and q integers and q ≠ 0. Terminating and recurring decimals are rational. Square roots of non-perfect squares, π, and decimals that never end and never repeat are irrational.",
+"Mathematics Year 1, 1.1.1.LO.1"
+],
+"cv": [
+"For a recurring decimal, let x be the number, multiply by 10 for one repeating digit or 100 for two, then subtract to remove the repeating part.",
+"Mathematics Year 1, 1.1.1.LO.1"
+],
+"su": [
+"Simplify √n by taking out the largest perfect square factor: √50 = √25 × √2 = 5√2. Only like surds can be added. Rationalise by multiplying top and bottom by √n, or by the conjugate a + √b for a − √b.",
+"Mathematics Year 1, 1.1.1.LO.1"
+],
+"re": [
+"To show a set is not closed, one counter-example is enough. To show a statement is always true, argue for all cases, for example (a/b)(c/d) = ac/bd.",
+"Mathematics Year 1, 1.1.1.LO.1"
+],
+"md": [
+"Turn the situation into numbers first: side of a square = √(area), diagonal = side × √2. Keep exact surd answers until the question asks for a decimal.",
+"Mathematics Year 1, 1.1.1.LO.1"
+]
+},
+"q": [
+{
+"id": "RN-P1-001",
+"p": "P1",
+"sk": "cl",
+"d": 1,
+"stem": "<p>Which of the following numbers is irrational?</p>",
+"o": [
+[
+"0.25",
+"0.25 = 1/4. Terminating decimals are rational."
+],
+[
+"√49",
+"√49 = 7, which is rational. Not every square root is irrational."
+],
+[
+"22/7",
+"22/7 is a fraction, so it is rational. It is only an approximation of π."
+],
+[
+"√12",
+""
+]
+],
+"k": 3,
+"h": "Rational means it can be written as p/q with integers p and q. Simplify each option first.",
+"sol": "0.25 = 1/4, √49 = 7 and 22/7 is a fraction, so all three are rational. 12 is not a perfect square, so √12 = 2√3 is irrational.",
+"dok": 1
+},
+{
+"id": "RN-P1-002",
+"p": "P1",
+"sk": "cv",
+"d": 2,
+"stem": "<p>Express 0.4̇ (that is, 0.444…) as a fraction.</p>",
+"o": [
+[
+"4/9",
+""
+],
+[
+"2/5",
+"2/5 = 0.4. You ignored the repeating digits."
+],
+[
+"11/25",
+"11/25 = 0.44, a cut-off of the decimal."
+],
+[
+"4/99",
+"99 is for a two-digit repeating block. Here only one digit repeats."
+]
+],
+"k": 0,
+"h": "Let x = 0.444…, multiply by 10, then subtract.",
+"sol": "10x = 4.444… and x = 0.444…, so 9x = 4 and x = 4/9.",
+"dok": 2
+},
+{
+"id": "RN-P1-003",
+"p": "P1",
+"sk": "su",
+"d": 2,
+"stem": "<p>Simplify √50 + √18.</p>",
+"o": [
+[
+"√68",
+"√a + √b is not √(a + b)."
+],
+[
+"8√2",
+""
+],
+[
+"15√2",
+"You multiplied 5 and 3 instead of adding."
+],
+[
+"2√17",
+"This simplifies √68, which came from adding under the root."
+]
+],
+"k": 1,
+"h": "Write each surd as a whole number × √2.",
+"sol": "√50 = 5√2 and √18 = 3√2, so the sum is 8√2.",
+"dok": 2
+},
+{
+"id": "RN-P1-004",
+"p": "P1",
+"sk": "su",
+"d": 2,
+"stem": "<p>Rationalise the denominator of 6/√3.</p>",
+"o": [
+[
+"2√3",
+""
+],
+[
+"6√3",
+"You multiplied the top by √3 but not the bottom."
+],
+[
+"√3/2",
+"You turned the fraction upside down."
+],
+[
+"2",
+"You cancelled 6 with the 3 inside the root."
+]
+],
+"k": 0,
+"h": "Multiply the top and bottom by √3.",
+"sol": "6/√3 × √3/√3 = 6√3/3 = 2√3.",
+"dok": 2
+},
+{
+"id": "RN-P1-005",
+"p": "P1",
+"sk": "re",
+"d": 3,
+"stem": "<p>Which of the following statements is true?</p>",
+"o": [
+[
+"The sum of two irrational numbers is always irrational.",
+"Counter-example: √2 + (−√2) = 0."
+],
+[
+"The product of two rational numbers is always rational.",
+""
+],
+[
+"Every integer is a natural number.",
+"−3 is an integer but not a natural number."
+],
+[
+"π = 22/7",
+"22/7 is only an approximation: π = 3.14159…, 22/7 = 3.14285…"
+]
+],
+"k": 1,
+"h": "Look for a counter-example to each statement.",
+"sol": "(a/b)(c/d) = ac/bd is again a ratio of integers, so the product of two rationals is rational.",
+"dok": 2
+},
+{
+"id": "RN-P1-006",
+"p": "P1",
+"sk": "su",
+"d": 1,
+"stem": "<p>Between which two consecutive whole numbers does √30 lie?</p>",
+"o": [
+[
+"4 and 5",
+"5² = 25 is already less than 30."
+],
+[
+"5 and 6",
+""
+],
+[
+"6 and 7",
+"6² = 36 is more than 30, so √30 is less than 6."
+],
+[
+"15 and 16",
+"You halved 30 instead of taking its square root."
+]
+],
+"k": 1,
+"h": "Find the perfect squares just below and above 30.",
+"sol": "5² = 25 and 6² = 36, and 25 < 30 < 36, so 5 < √30 < 6.",
+"dok": 1
+},
+{
+"id": "RN-P2A-001",
+"p": "A",
+"sk": "cv",
+"d": 2,
+"stem": "<p>(a) Express 0.2̇7̇ (that is, 0.272727…) as a fraction in its lowest terms. (3 marks)<br>(b) Simplify (√12 + √27) / √3. (3 marks)<br>(c) State whether your answer to (b) is rational or irrational, giving a reason. (2 marks)</p>",
+"h": [
+"In (a) two digits repeat, so multiply by 100 and subtract.",
+"In (b) write √12 and √27 as multiples of √3 first."
+],
+"c": [
+{
+"l": "(a) 0.2727… as a fraction in lowest terms =",
+"t": "v",
+"a": "3/11",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "cv",
+"low": 1
+},
+{
+"l": "(b) √12 = k√3. k =",
+"t": "v",
+"a": "2",
+"m": [
+"B1"
+],
+"sk": "su"
+},
+{
+"l": "(b) √27 = k√3. k =",
+"t": "v",
+"a": "3",
+"m": [
+"B1"
+],
+"sk": "su"
+},
+{
+"l": "(b) (√12 + √27) / √3 =",
+"t": "v",
+"a": "5",
+"m": [
+"A1"
+],
+"sk": "su"
+},
+{
+"l": "(c) The answer to (b) is",
+"t": "c",
+"ch": [
+"rational",
+"irrational"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cl"
+},
+{
+"l": "(c) Reason",
+"t": "c",
+"ch": [
+"It can be written as 5/1, a ratio of two integers",
+"It came from square roots, so it is irrational",
+"It is a whole number, and whole numbers are irrational"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cl"
+}
+],
+"sol": "(a) 100x = 27.2727…, so 99x = 27 and x = 27/99 = 3/11.<br>(b) √12 = 2√3 and √27 = 3√3, so (5√3)/√3 = 5.<br>(c) Rational, since 5 = 5/1.",
+"dok": 2
+},
+{
+"id": "RN-P2A-002",
+"p": "A",
+"sk": "su",
+"d": 3,
+"stem": "<p>(a) Express (3 + √2) / (3 − √2) in the form a + b√2, where a and b are rational numbers. (5 marks)<br>(b) State the values of a and b, find a + b, and say whether a + b is rational. (3 marks)</p>",
+"h": [
+"Multiply the top and bottom by the conjugate 3 + √2.",
+"(3 − √2)(3 + √2) = 9 − 2. The top is (3 + √2)²."
+],
+"c": [
+{
+"l": "(a) Numerator after multiplying by 3 + √2 (simplified) =",
+"t": "v",
+"a": "11+6√2",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "su"
+},
+{
+"l": "(a) Denominator =",
+"t": "v",
+"a": "7",
+"m": [
+"B1"
+],
+"sk": "su"
+},
+{
+"l": "(a) a + b√2 =",
+"t": "v",
+"a": "11/7+6/7√2",
+"m": [
+"A1"
+],
+"sk": "su",
+"need": [
+0,
+1
+]
+},
+{
+"l": "(b) Values of a and b",
+"t": "m",
+"f": [
+"a",
+"b"
+],
+"a": [
+"11/7",
+"6/7"
+],
+"m": [
+"B1"
+],
+"sk": "su"
+},
+{
+"l": "(b) a + b =",
+"t": "v",
+"a": "17/7",
+"m": [
+"B1"
+],
+"sk": "su",
+"ft": "#3.0+#3.1"
+},
+{
+"l": "(b) a + b is",
+"t": "c",
+"ch": [
+"rational",
+"irrational"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cl"
+}
+],
+"sol": "(3 + √2)²/(9 − 2) = (11 + 6√2)/7 = 11/7 + (6/7)√2. So a = 11/7, b = 6/7 and a + b = 17/7, which is rational.",
+"dok": 2
+},
+{
+"id": "RN-P2A-003",
+"p": "A",
+"sk": "md",
+"d": 2,
+"stem": "<p>A square plot of land in Ho has an area of 200 m².</p><p>(a) Find the exact length of one side, in its simplest surd form. (2 marks)<br>(b) Find the exact length of a diagonal. (2 marks)<br>(c) Is the length of the diagonal rational or irrational? (1 mark)<br>(d) Taking √2 = 1.414, find the perimeter, correct to one decimal place. (3 marks)</p>",
+"h": [
+"Side = √(area). Take out the perfect square 100 from 200.",
+"The diagonal of a square of side s is s√2."
+],
+"c": [
+{
+"l": "(a) Side in metres (simplest surd form) =",
+"t": "v",
+"a": "10√2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "su",
+"simp": 1
+},
+{
+"l": "(b) Diagonal in metres =",
+"t": "v",
+"a": "20",
+"m": [
+"M1",
+"A1"
+],
+"sk": "md",
+"ft": "#0*√2"
+},
+{
+"l": "(c) The diagonal is",
+"t": "c",
+"ch": [
+"rational",
+"irrational"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cl"
+},
+{
+"l": "(d) Perimeter in surd form =",
+"t": "v",
+"a": "40√2",
+"m": [
+"M1"
+],
+"sk": "md",
+"simp": 1
+},
+{
+"l": "(d) Perimeter using √2 = 1.414 =",
+"t": "v",
+"a": "56.56",
+"m": [
+"A1"
+],
+"sk": "md",
+"need": [
+3
+]
+},
+{
+"l": "(d) Perimeter to 1 decimal place =",
+"t": "v",
+"a": "56.6",
+"m": [
+"B1"
+],
+"sk": "md"
+}
+],
+"sol": "(a) √200 = √100 × √2 = 10√2 m. (b) 10√2 × √2 = 20 m. (c) Rational. (d) 4 × 10√2 = 40√2 = 56.56, so 56.6 m.",
+"dok": 2
+},
+{
+"id": "RN-P2B-001",
+"p": "B",
+"sk": "su",
+"d": 4,
+"stem": "<p>(a) Show that √2 + √8 = √18. (3 marks)<br>(b) Given that p = 2 + √3 and q = 2 − √3, find in simplest form (i) p + q (ii) pq (iii) 1/p + 1/q, and state which of the three results are rational. (6 marks)<br>(c) Hence, or otherwise, show that p² + q² = 14. (3 marks)</p>",
+"h": [
+"In (b)(iii), 1/p + 1/q = (p + q)/(pq).",
+"In (c), p² + q² = (p + q)² − 2pq."
+],
+"c": [
+{
+"l": "(a) √8 in simplest form =",
+"t": "v",
+"a": "2√2",
+"m": [
+"B1"
+],
+"sk": "su",
+"simp": 1
+},
+{
+"l": "(a) √18 in simplest form =",
+"t": "v",
+"a": "3√2",
+"m": [
+"B1"
+],
+"sk": "su",
+"simp": 1
+},
+{
+"l": "(a) Conclusion",
+"t": "c",
+"ch": [
+"Both sides equal 3√2, so √2 + √8 = √18",
+"√2 + √8 = √10, so the two sides are not equal"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "re",
+"need": [
+0,
+1
+]
+},
+{
+"l": "(b)(i) p + q =",
+"t": "v",
+"a": "4",
+"m": [
+"B1"
+],
+"sk": "su"
+},
+{
+"l": "(b)(ii) pq =",
+"t": "v",
+"a": "1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "su"
+},
+{
+"l": "(b)(iii) 1/p + 1/q =",
+"t": "v",
+"a": "4",
+"m": [
+"M1",
+"A1"
+],
+"sk": "su",
+"ft": "#3/#4"
+},
+{
+"l": "(b) Which results are rational?",
+"t": "c",
+"ch": [
+"All three",
+"Only (i)",
+"Only (i) and (ii)",
+"None of them"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cl"
+},
+{
+"l": "(c) p² + q² =",
+"t": "v",
+"a": "14",
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "su"
+}
+],
+"sol": "(a) √8 = 2√2, so the left side is 3√2; √18 = 3√2.<br>(b) p + q = 4; pq = 4 − 3 = 1; 1/p + 1/q = 4/1 = 4. All three are rational.<br>(c) (p + q)² − 2pq = 16 − 2 = 14.",
+"dok": 3
+},
+{
+"id": "RN-P2B-002",
+"p": "B",
+"sk": "cl",
+"d": 3,
+"stem": "<p>S = {−3, −1/2, 0, √5, 0.6̇, π, √16, 7/3, 1.010010001…}, where the last number continues with one more 0 before each 1.</p><p>(a) List the members of S that are (i) natural numbers (ii) integers (iii) rational (iv) irrational. (4 marks)<br>(b) Arrange the rational members in ascending order. (2 marks)<br>(c) Find 0.6̇ + 7/3. (2 marks)<br>(d) Kofi says \"√5 × √5 shows that the irrational numbers are not closed under multiplication.\" Explain why he is correct. (2 marks)<br>(e) Write down a rational number between √5 and π. (2 marks)</p>",
+"h": [
+"Simplify first: √16 = 4 and 0.6̇ = 2/3. A decimal that never ends and never repeats is irrational.",
+"For (e), √5 ≈ 2.24 and π ≈ 3.14."
+],
+"c": [
+{
+"l": "(a)(i) Tap the natural numbers",
+"t": "k",
+"o": [
+"−3",
+"−1/2",
+"0",
+"√5",
+"0.6̇",
+"π",
+"√16",
+"7/3",
+"1.010010001…"
+],
+"a": [
+6
+],
+"m": [
+"B1"
+],
+"sk": "cl"
+},
+{
+"l": "(a)(ii) Tap the integers",
+"t": "k",
+"o": [
+"−3",
+"−1/2",
+"0",
+"√5",
+"0.6̇",
+"π",
+"√16",
+"7/3",
+"1.010010001…"
+],
+"a": [
+0,
+2,
+6
+],
+"m": [
+"B1"
+],
+"sk": "cl"
+},
+{
+"l": "(a)(iii) Tap the rational numbers",
+"t": "k",
+"o": [
+"−3",
+"−1/2",
+"0",
+"√5",
+"0.6̇",
+"π",
+"√16",
+"7/3",
+"1.010010001…"
+],
+"a": [
+0,
+1,
+2,
+4,
+6,
+7
+],
+"m": [
+"B1"
+],
+"sk": "cl"
+},
+{
+"l": "(a)(iv) Tap the irrational numbers",
+"t": "k",
+"o": [
+"−3",
+"−1/2",
+"0",
+"√5",
+"0.6̇",
+"π",
+"√16",
+"7/3",
+"1.010010001…"
+],
+"a": [
+3,
+5,
+8
+],
+"m": [
+"B1"
+],
+"sk": "cl"
+},
+{
+"l": "(b) Rational members in ascending order",
+"t": "c",
+"ch": [
+"−3, −1/2, 0, 0.6̇, 7/3, √16",
+"−3, −1/2, 0, 7/3, 0.6̇, √16",
+"−1/2, −3, 0, 0.6̇, 7/3, √16"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "cl"
+},
+{
+"l": "(c) 0.6̇ + 7/3 =",
+"t": "v",
+"a": "3",
+"m": [
+"M1",
+"A1"
+],
+"sk": "cv"
+},
+{
+"l": "(d) √5 × √5 =",
+"t": "v",
+"a": "5",
+"m": [
+"B1"
+],
+"sk": "re"
+},
+{
+"l": "(d) Why is Kofi correct?",
+"t": "c",
+"ch": [
+"5 is rational, and one counter-example shows the set is not closed",
+"5 is irrational, so the set is closed",
+"√5 cannot be multiplied by itself"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "re"
+},
+{
+"l": "(e) A rational number between √5 and π",
+"t": "r",
+"lo": 2.23606797749979,
+"hi": 3.141592653589793,
+"m": [
+"M1",
+"A1"
+],
+"sk": "re"
+}
+],
+"sol": "(a) Natural {√16}; integers {−3, 0, √16}; rational {−3, −1/2, 0, 0.6̇, √16, 7/3}; irrational {√5, π, 1.010010001…}.<br>(b) −3, −1/2, 0, 0.6̇ (= 2/3), 7/3 (≈ 2.33), √16 (= 4).<br>(c) 2/3 + 7/3 = 3.<br>(d) √5 × √5 = 5, which is rational, so the irrationals are not closed under multiplication.<br>(e) For example 2.5 or 3, since √5 ≈ 2.24 and π ≈ 3.14.",
+"dok": 2
+}
+]
+}

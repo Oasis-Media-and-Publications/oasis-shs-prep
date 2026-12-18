@@ -1,0 +1,494 @@
+{
+"id": "am-y3-c05",
+"subject": "am",
+"year": 3,
+"ch": 5,
+"title": "Trigonometric Graphs and Harmonic Form",
+"prefix": "TG",
+"lo": "Sketch and transform trigonometric graphs and express a sin x + b cos x in harmonic form",
+"book": "https://claude.ai/artifact/Hfc1YYfhNHKUaC79k1EwTn",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"gr": "Amplitude, period and range",
+"hf": "Harmonic form",
+"eq": "Equations in harmonic form"
+},
+"ideas": {
+"gr": [
+"y = a sin kx + c has amplitude |a|, period 360°/k and range c − |a| ≤ y ≤ c + |a|.",
+"§5.1; §5.2, Worked Examples 1 to 3"
+],
+"hf": [
+"a sin x + b cos x = R sin(x + α) with R = √(a² + b²) and tan α = b/a. Its greatest value is R and least −R.",
+"§5.4, Worked Examples 4, 5 and 7"
+],
+"eq": [
+"Write the left side in harmonic form, solve for x + α in the extended range, then subtract α.",
+"§5.4, Worked Example 6"
+]
+},
+"q": [
+{
+"id": "TG-P1-001",
+"p": "P1",
+"sk": "gr",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the period of y = sin 3x.</p>",
+"o": [
+[
+"120°",
+""
+],
+[
+"360°",
+"The 3 squeezes the graph: divide 360° by 3."
+],
+[
+"1080°",
+"Divide by 3, don't multiply."
+],
+[
+"3",
+"3 sets the period; it is not the period."
+]
+],
+"k": 0,
+"h": "The period of sin kx is 360°/k.",
+"sol": "360°/3 = 120°."
+},
+{
+"id": "TG-P1-002",
+"p": "P1",
+"sk": "gr",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the amplitude of y = 4 cos 2x.</p>",
+"o": [
+[
+"4",
+""
+],
+[
+"2",
+"2 changes the period, not the amplitude."
+],
+[
+"8",
+"The amplitude is the number in front."
+],
+[
+"1",
+"cos x alone has amplitude 1."
+]
+],
+"k": 0,
+"h": "y = a cos kx has amplitude |a|.",
+"sol": "Amplitude 4."
+},
+{
+"id": "TG-P1-003",
+"p": "P1",
+"sk": "gr",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the range of y = 3 sin x − 1.</p>",
+"o": [
+[
+"−4 ≤ y ≤ 2",
+""
+],
+[
+"−1 ≤ y ≤ 3",
+"3 sin x runs from −3 to 3, then subtract 1."
+],
+[
+"−3 ≤ y ≤ 3",
+"Shift down by 1."
+],
+[
+"−2 ≤ y ≤ 4",
+"Subtract 1, don't add it."
+]
+],
+"k": 0,
+"h": "−1 ≤ sin x ≤ 1.",
+"sol": "−3 − 1 ≤ y ≤ 3 − 1."
+},
+{
+"id": "TG-P1-004",
+"p": "P1",
+"sk": "hf",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the greatest value of 5 sin x + 12 cos x.</p>",
+"o": [
+[
+"13",
+""
+],
+[
+"17",
+"R = √(5² + 12²), not 5 + 12."
+],
+[
+"12",
+"Combining the terms gives a bigger amplitude."
+],
+[
+"7",
+"Use R = √(a² + b²)."
+]
+],
+"k": 0,
+"h": "Write it as R sin(x + α) with R = √(a² + b²).",
+"sol": "R = √169 = 13."
+},
+{
+"id": "TG-P1-005",
+"p": "P1",
+"sk": "gr",
+"d": 4,
+"dok": 3,
+"stem": "<p>Find the greatest value of 1/(4 − sin x).</p>",
+"o": [
+[
+"1/3",
+""
+],
+[
+"1/5",
+"That is the least value."
+],
+[
+"1/4",
+"sin x can be as large as 1, making the bottom 3."
+],
+[
+"3",
+"The fraction is less than 1."
+]
+],
+"k": 0,
+"h": "The fraction is greatest when the bottom is least.",
+"sol": "4 − sin x is least (3) when sin x = 1, so the greatest value is 1/3."
+},
+{
+"id": "TG-P1-006",
+"p": "P1",
+"sk": "hf",
+"d": 4,
+"dok": 3,
+"stem": "<p>Which expression equals √3 sin x + cos x?</p>",
+"o": [
+[
+"2 sin(x + 30°)",
+""
+],
+[
+"2 sin(x + 60°)",
+"tan α = 1/√3, so α = 30°."
+],
+[
+"2 cos(x + 30°)",
+"Expand: 2 cos(x + 30°) = √3 cos x − sin x."
+],
+[
+"4 sin(x + 30°)",
+"R = √(3 + 1) = 2."
+]
+],
+"k": 0,
+"h": "R sin(x + α) = R sin x cos α + R cos x sin α.",
+"sol": "R cos α = √3, R sin α = 1: R = 2, α = 30°."
+},
+{
+"id": "TG-P2A-001",
+"p": "A",
+"sk": "gr",
+"d": 3,
+"dok": 2,
+"stem": "<p>y = 2 sin 3x + 1, for 0° ≤ x ≤ 360°.</p><p>(a) State the amplitude. (1 mark)<br>(b) State the period. (1 mark)<br>(c) State the maximum and minimum values. (1 mark)<br>(d) Find the smallest positive x at which y is greatest. (2 marks)<br>(e) How many maximum points are there in the range? (1 mark)</p>",
+"h": [
+"The period is 360°/3.",
+"y is greatest when sin 3x = 1, so 3x = 90°."
+],
+"c": [
+{
+"l": "(a) Amplitude",
+"t": "v",
+"a": "2",
+"m": [
+"B1"
+],
+"sk": "gr"
+},
+{
+"l": "(b) Period (degrees)",
+"t": "v",
+"a": "120",
+"m": [
+"B1"
+],
+"sk": "gr"
+},
+{
+"l": "(c) Values",
+"t": "m",
+"f": [
+"maximum",
+"minimum"
+],
+"a": [
+"3",
+"-1"
+],
+"m": [
+"B1"
+],
+"sk": "gr"
+},
+{
+"l": "(d) x (degrees)",
+"t": "v",
+"a": "30",
+"m": [
+"M1",
+"A1"
+],
+"sk": "gr"
+},
+{
+"l": "(e) Maxima",
+"t": "v",
+"a": "3",
+"m": [
+"B1"
+],
+"sk": "gr"
+}
+],
+"sol": "(a) 2. (b) 120°. (c) 3 and −1. (d) 3x = 90°, x = 30°. (e) x = 30°, 150°, 270°: 3."
+},
+{
+"id": "TG-P2A-002",
+"p": "A",
+"sk": "hf",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Express 8 sin x + 6 cos x in the form R sin(x + α). Find R. (2 marks)<br>(b) Find α, correct to 1 decimal place. (2 marks)<br>(c) State the greatest value. (1 mark)<br>(d) Find x between 0° and 360° where it occurs, correct to 1 decimal place. (1 mark)</p>",
+"h": [
+"R cos α = 8 and R sin α = 6.",
+"Greatest when x + α = 90°."
+],
+"c": [
+{
+"l": "(a) R",
+"t": "v",
+"a": "10",
+"m": [
+"M1",
+"A1"
+],
+"sk": "hf"
+},
+{
+"l": "(b) α (degrees)",
+"t": "r",
+"lo": 36.8,
+"hi": 36.9,
+"m": [
+"M1",
+"A1"
+],
+"sk": "hf",
+"ex": "36.9°"
+},
+{
+"l": "(c) Greatest value",
+"t": "v",
+"a": "10",
+"m": [
+"B1"
+],
+"sk": "hf"
+},
+{
+"l": "(d) x (degrees)",
+"t": "r",
+"lo": 53.05,
+"hi": 53.2,
+"m": [
+"B1"
+],
+"sk": "hf",
+"ex": "53.1°"
+}
+],
+"sol": "(a) R = √(64 + 36) = 10. (b) tan α = 6/8, α = 36.9°. (c) 10. (d) x = 90° − 36.9° = 53.1°."
+},
+{
+"id": "TG-P2A-003",
+"p": "A",
+"sk": "eq",
+"d": 3,
+"dok": 2,
+"stem": "<p>Use 8 sin x + 6 cos x = 10 sin(x + 36.87°) to solve 8 sin x + 6 cos x = 5 for 0° ≤ x ≤ 360°.</p><p>(a) Find sin(x + 36.87°). (1 mark)<br>(b) Find the smaller solution, correct to 1 decimal place. (2 marks)<br>(c) Find the larger solution, correct to 1 decimal place. (2 marks)<br>(d) Why is x + 36.87° = 30° not used? (1 mark)</p>",
+"h": [
+"x + 36.87° lies between 36.87° and 396.87°.",
+"sin θ = 0.5 for θ = 30°, 150°, 390°, …"
+],
+"c": [
+{
+"l": "(a) sin(x + 36.87°)",
+"t": "v",
+"a": "0.5",
+"m": [
+"B1"
+],
+"sk": "eq"
+},
+{
+"l": "(b) Smaller x (degrees)",
+"t": "r",
+"lo": 113.05,
+"hi": 113.2,
+"m": [
+"M1",
+"A1"
+],
+"sk": "eq",
+"ex": "113.1°"
+},
+{
+"l": "(c) Larger x (degrees)",
+"t": "r",
+"lo": 353.05,
+"hi": 353.2,
+"m": [
+"M1",
+"A1"
+],
+"sk": "eq",
+"ex": "353.1°"
+},
+{
+"l": "(d) Reason",
+"t": "c",
+"ch": [
+"It gives x = −6.87°, outside the range",
+"sin 30° is not 0.5",
+"30° is in the wrong quadrant"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "eq"
+}
+],
+"sol": "(a) 0.5. (b) x + 36.87° = 150°, x = 113.1°. (c) x + 36.87° = 390°, x = 353.1°. (d) It gives a negative x."
+},
+{
+"id": "TG-P2B-001",
+"p": "B",
+"sk": "eq",
+"d": 4,
+"dok": 3,
+"stem": "<p>The depth of water at a harbour in Tema is d = 6 + 2.5 sin(30t)° metres, t hours after midnight.</p><p>(a) Find the greatest and least depths. (2 marks)<br>(b) Find the period. (2 marks)<br>(c) When is the first high tide? (1 mark)<br>(d) Find the depth at 5 a.m. (2 marks)<br>(e) A ship needs at least 7 m of water. After midnight, when does the depth first reach 7 m? Give t to 2 decimal places. (3 marks)<br>(f) When does it fall below 7 m again, to 2 decimal places? (1 mark)<br>(g) For how long can the ship enter in that window? (2 marks)</p>",
+"h": [
+"d ≥ 7 means sin(30t)° ≥ 0.4.",
+"sin θ = 0.4 at θ = 23.58° and 156.42°. Divide by 30."
+],
+"c": [
+{
+"l": "(a) Depths (m)",
+"t": "m",
+"f": [
+"greatest",
+"least"
+],
+"a": [
+"8.5",
+"3.5"
+],
+"m": [
+"B1",
+"B1"
+],
+"sk": "gr"
+},
+{
+"l": "(b) Period (hours)",
+"t": "v",
+"a": "12",
+"m": [
+"M1",
+"A1"
+],
+"sk": "gr"
+},
+{
+"l": "(c) t (hours)",
+"t": "v",
+"a": "3",
+"m": [
+"B1"
+],
+"sk": "gr"
+},
+{
+"l": "(d) Depth (m)",
+"t": "v",
+"a": "7.25",
+"m": [
+"M1",
+"A1"
+],
+"sk": "gr"
+},
+{
+"l": "(e) t (hours)",
+"t": "r",
+"lo": 0.78,
+"hi": 0.79,
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "eq",
+"ex": "0.79"
+},
+{
+"l": "(f) t (hours)",
+"t": "r",
+"lo": 5.21,
+"hi": 5.22,
+"m": [
+"A1"
+],
+"sk": "eq",
+"ex": "5.21"
+},
+{
+"l": "(g) Time (hours)",
+"t": "r",
+"lo": 4.42,
+"hi": 4.44,
+"m": [
+"M1",
+"A1"
+],
+"sk": "eq",
+"ex": "4.43 hours"
+}
+],
+"sol": "(a) 8.5 m and 3.5 m. (b) 360°/30° = 12 hours. (c) 30t = 90, t = 3 (3 a.m.). (d) 6 + 2.5 sin 150° = 7.25 m. (e) sin(30t) = 0.4: 30t = 23.58°, t = 0.79. (f) 30t = 156.42°, t = 5.21. (g) 5.21 − 0.79 = 4.43 hours."
+}
+]
+}

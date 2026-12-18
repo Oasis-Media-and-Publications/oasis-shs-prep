@@ -1,0 +1,599 @@
+{
+"id": "am-y3-c01",
+"subject": "am",
+"year": 3,
+"ch": 1,
+"title": "Logic and Truth Tables",
+"prefix": "LG",
+"lo": "Use propositions, connectives and truth tables to test statements and arguments",
+"book": "https://claude.ai/artifact/9Gf3Z9epX7tYnNTnyyGXSQ",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"pr": "Propositions and negation",
+"tt": "Connectives and truth tables",
+"cc": "Converse, inverse and contrapositive",
+"ar": "Valid and invalid arguments"
+},
+"ideas": {
+"pr": [
+"A proposition is either true or false. The negation of 'all' is 'some … not'; the negation of 'some' is 'none'.",
+"§1.1, Worked Examples 1 and 2"
+],
+"tt": [
+"∧ is true only when both are true; ∨ is false only when both are false; p ⇒ q is false only when p is true and q is false. With n propositions a table has 2ⁿ rows.",
+"§1.2, Worked Examples 3 to 5; §1.5, Worked Example 10"
+],
+"cc": [
+"Converse q ⇒ p, inverse ~p ⇒ ~q, contrapositive ~q ⇒ ~p. Only the contrapositive always has the same truth value as the original.",
+"§1.3, Worked Examples 6 and 7"
+],
+"ar": [
+"An argument is valid if the conclusion must be true whenever all the premises are true. Test with a truth table or a Venn diagram.",
+"§1.4, Worked Examples 8 and 9"
+]
+},
+"q": [
+{
+"id": "LG-P1-001",
+"p": "P1",
+"sk": "pr",
+"d": 2,
+"dok": 1,
+"stem": "<p>Which of these is a proposition?</p>",
+"o": [
+[
+"Accra is the capital of Ghana.",
+""
+],
+[
+"Close the door.",
+"A command is neither true nor false."
+],
+[
+"Is it raining?",
+"A question is not a proposition."
+],
+[
+"x + 2 = 5",
+"Its truth depends on x, so it is an open sentence."
+]
+],
+"k": 0,
+"h": "A proposition is a statement that is either true or false.",
+"sol": "'Accra is the capital of Ghana' is a statement that is true."
+},
+{
+"id": "LG-P1-002",
+"p": "P1",
+"sk": "pr",
+"d": 2,
+"dok": 1,
+"stem": "<p>Which is the negation of 'Some students wear glasses'?</p>",
+"o": [
+[
+"No student wears glasses.",
+""
+],
+[
+"Some students do not wear glasses.",
+"Both can be true at once, so this is not the negation."
+],
+[
+"All students wear glasses.",
+"That does not contradict the statement."
+],
+[
+"Every student wears glasses.",
+"That agrees with the statement rather than denying it."
+]
+],
+"k": 0,
+"h": "The negation must be true exactly when the statement is false.",
+"sol": "'Some … do' is false exactly when none do."
+},
+{
+"id": "LG-P1-003",
+"p": "P1",
+"sk": "tt",
+"d": 3,
+"dok": 2,
+"stem": "<p>p is true and q is false. What is the truth value of p ⇒ q?</p>",
+"o": [
+[
+"False",
+""
+],
+[
+"True",
+"An implication is false only when a true hypothesis leads to a false conclusion, which is this case."
+],
+[
+"It cannot be decided",
+"Both truth values are known."
+],
+[
+"Both true and false",
+"A proposition has one truth value."
+]
+],
+"k": 0,
+"h": "T ⇒ F is the only false case.",
+"sol": "p ⇒ q is false when p is true and q is false."
+},
+{
+"id": "LG-P1-004",
+"p": "P1",
+"sk": "cc",
+"d": 3,
+"dok": 2,
+"stem": "<p>Which is the contrapositive of 'If a shape is a square, then it has four sides'?</p>",
+"o": [
+[
+"If a shape does not have four sides, then it is not a square.",
+""
+],
+[
+"If a shape has four sides, then it is a square.",
+"That is the converse."
+],
+[
+"If a shape is not a square, then it does not have four sides.",
+"That is the inverse."
+],
+[
+"If a shape has four sides, then it is not a square.",
+"Negate both parts and swap them."
+]
+],
+"k": 0,
+"h": "Contrapositive of p ⇒ q is ~q ⇒ ~p.",
+"sol": "~q ⇒ ~p: if it does not have four sides, it is not a square."
+},
+{
+"id": "LG-P1-005",
+"p": "P1",
+"sk": "tt",
+"d": 4,
+"dok": 3,
+"stem": "<p>Which of these is a tautology?</p>",
+"o": [
+[
+"p ∨ ~p",
+""
+],
+[
+"p ∧ ~p",
+"That is always false: a contradiction."
+],
+[
+"p ⇒ ~p",
+"It is false when p is true."
+],
+[
+"p ∧ q",
+"It is false unless both are true."
+]
+],
+"k": 0,
+"h": "A tautology is true in every row.",
+"sol": "p ∨ ~p is true whether p is true or false."
+},
+{
+"id": "LG-P1-006",
+"p": "P1",
+"sk": "ar",
+"d": 4,
+"dok": 3,
+"stem": "<p>Is this argument valid? 'If Ama studies, she passes. Ama passed. Therefore Ama studied.'</p>",
+"o": [
+[
+"Invalid",
+""
+],
+[
+"Valid",
+"She could have passed without studying. This is affirming the consequent."
+],
+[
+"Valid only if Ama is clever",
+"Validity depends only on the form of the argument."
+],
+[
+"It cannot be decided",
+"Check whether the premises can be true with the conclusion false."
+]
+],
+"k": 0,
+"h": "Can the premises be true while the conclusion is false?",
+"sol": "p ⇒ q and q do not force p: the argument is invalid."
+},
+{
+"id": "LG-P2A-001",
+"p": "A",
+"sk": "tt",
+"d": 3,
+"dok": 2,
+"stem": "<p>Rows are in the order (p, q) = (T, T), (T, F), (F, T), (F, F).</p><p>(a) Give the column for p ∨ q. (1 mark)<br>(b) Give the column for ~(p ∨ q). (2 marks)<br>(c) Give the column for ~p ∧ ~q. (2 marks)<br>(d) What do (b) and (c) show? (1 mark)</p>",
+"h": [
+"p ∨ q is false only when both are false.",
+"~p is F F T T and ~q is F T F T."
+],
+"c": [
+{
+"l": "(a) p ∨ q",
+"t": "c",
+"ch": [
+"T T T F",
+"F F F T",
+"T F T T",
+"T T F T",
+"F T T F"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "tt"
+},
+{
+"l": "(b) ~(p ∨ q)",
+"t": "c",
+"ch": [
+"T T T F",
+"F F F T",
+"T F T T",
+"T T F T",
+"F T T F"
+],
+"a": 1,
+"m": [
+"M1",
+"A1"
+],
+"sk": "tt"
+},
+{
+"l": "(c) ~p ∧ ~q",
+"t": "c",
+"ch": [
+"T T T F",
+"F F F T",
+"T F T T",
+"T T F T",
+"F T T F"
+],
+"a": 1,
+"m": [
+"M1",
+"A1"
+],
+"sk": "tt"
+},
+{
+"l": "(d) Conclusion",
+"t": "c",
+"ch": [
+"~(p ∨ q) ≡ ~p ∧ ~q (De Morgan's law)",
+"~(p ∨ q) ≡ ~p ∨ ~q",
+"p ∨ q is a tautology"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "tt"
+}
+],
+"sol": "(a) T T T F. (b) F F F T. (c) F F F T. (d) The columns match, so ~(p ∨ q) ≡ ~p ∧ ~q."
+},
+{
+"id": "LG-P2A-002",
+"p": "A",
+"sk": "cc",
+"d": 3,
+"dok": 2,
+"stem": "<p>Statement: 'If a number is divisible by 6, then it is divisible by 3.'</p><p>(a) Write the converse. (1 mark)<br>(b) Is the converse true? (1 mark)<br>(c) Write the contrapositive. (1 mark)<br>(d) Is the contrapositive true? (1 mark)<br>(e) Write the inverse. (1 mark)<br>(f) Which statement always has the same truth value as the original? (1 mark)</p>",
+"h": [
+"Converse: q ⇒ p. Inverse: ~p ⇒ ~q. Contrapositive: ~q ⇒ ~p.",
+"Try 9 for the converse."
+],
+"c": [
+{
+"l": "(a) Converse",
+"t": "c",
+"ch": [
+"If a number is divisible by 3, then it is divisible by 6.",
+"If a number is not divisible by 6, then it is not divisible by 3.",
+"If a number is not divisible by 3, then it is not divisible by 6."
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cc"
+},
+{
+"l": "(b) Converse true?",
+"t": "c",
+"ch": [
+"No: 9 is divisible by 3 but not by 6",
+"Yes, always",
+"Yes, for even numbers only, so it is true"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cc"
+},
+{
+"l": "(c) Contrapositive",
+"t": "c",
+"ch": [
+"If a number is not divisible by 3, then it is not divisible by 6.",
+"If a number is divisible by 3, then it is divisible by 6.",
+"If a number is not divisible by 6, then it is not divisible by 3."
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cc"
+},
+{
+"l": "(d) Contrapositive true?",
+"t": "c",
+"ch": [
+"Yes",
+"No"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cc"
+},
+{
+"l": "(e) Inverse",
+"t": "c",
+"ch": [
+"If a number is not divisible by 6, then it is not divisible by 3.",
+"If a number is divisible by 3, then it is divisible by 6.",
+"If a number is not divisible by 3, then it is not divisible by 6."
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cc"
+},
+{
+"l": "(f) Same truth value",
+"t": "c",
+"ch": [
+"The contrapositive",
+"The converse",
+"The inverse"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cc"
+}
+],
+"sol": "(a) If divisible by 3, then divisible by 6. (b) No, 9 is a counter-example. (c) If not divisible by 3, then not divisible by 6. (d) Yes. (e) If not divisible by 6, then not divisible by 3 (false: 9). (f) The contrapositive."
+},
+{
+"id": "LG-P2A-003",
+"p": "A",
+"sk": "tt",
+"d": 3,
+"dok": 2,
+"stem": "<p>A shop alarm sounds if the door is open (p) or the window is open (q), but never when the system is switched off (r).</p><p>(a) Which expression describes when the alarm sounds? (2 marks)<br>(b) How many rows does a truth table for p, q and r have? (1 mark)<br>(c) In how many rows does the alarm sound? (2 marks)<br>(d) The door is open, the window is shut and the system is off. Does the alarm sound? (1 mark)</p>",
+"h": [
+"'But never when r' means ~r must be true.",
+"p ∨ q is true in 3 of the 4 (p, q) rows."
+],
+"c": [
+{
+"l": "(a) Expression",
+"t": "c",
+"ch": [
+"(p ∨ q) ∧ ~r",
+"(p ∧ q) ∨ ~r",
+"p ∨ (q ∧ ~r)",
+"(p ∨ q) ∧ r"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "tt"
+},
+{
+"l": "(b) Rows",
+"t": "v",
+"a": "8",
+"m": [
+"B1"
+],
+"sk": "tt"
+},
+{
+"l": "(c) Rows where it sounds",
+"t": "v",
+"a": "3",
+"m": [
+"M1",
+"A1"
+],
+"sk": "tt"
+},
+{
+"l": "(d) Sounds?",
+"t": "c",
+"ch": [
+"No",
+"Yes"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "tt"
+}
+],
+"sol": "(a) (p ∨ q) ∧ ~r. (b) 2³ = 8. (c) p ∨ q is true in 3 rows of (p, q), each with r false: 3 rows. (d) r is true, so ~r is false: no."
+},
+{
+"id": "LG-P2B-001",
+"p": "B",
+"sk": "ar",
+"d": 4,
+"dok": 3,
+"stem": "<p>Rows are in the order (p, q) = (T, T), (T, F), (F, T), (F, F).</p><p>(a) Give the column for p ⇒ q. (1 mark)<br>(b) Give the column for ~q ⇒ ~p. (1 mark)<br>(c) What do (a) and (b) show? (1 mark)<br>(d) Is [(p ⇒ q) ∧ p] ⇒ q a tautology? (2 marks)<br>(e) Is this argument valid? 'If the market is busy, prices rise. Prices did not rise. Therefore the market was not busy.' (2 marks)<br>(f) Is this argument valid? 'All the mangoes in the basket are ripe. This fruit is ripe. Therefore it is a mango from the basket.' (2 marks)<br>(g) Negate 'All the lights are on and the door is locked.' (2 marks)<br>(h) How many rows does a truth table for four propositions have? (1 mark)<br>(i) Which expression is equivalent to ~(p ⇒ q)? (1 mark)</p>",
+"h": [
+"p ⇒ q is false only in the row T, F.",
+"(f) Draw a Venn diagram: the ripe fruit can lie outside the basket circle."
+],
+"c": [
+{
+"l": "(a) p ⇒ q",
+"t": "c",
+"ch": [
+"T T T F",
+"F F F T",
+"T F T T",
+"T T F T",
+"F T T F"
+],
+"a": 2,
+"m": [
+"B1"
+],
+"sk": "tt"
+},
+{
+"l": "(b) ~q ⇒ ~p",
+"t": "c",
+"ch": [
+"T T T F",
+"F F F T",
+"T F T T",
+"T T F T",
+"F T T F"
+],
+"a": 2,
+"m": [
+"B1"
+],
+"sk": "cc"
+},
+{
+"l": "(c) Conclusion",
+"t": "c",
+"ch": [
+"p ⇒ q ≡ ~q ⇒ ~p",
+"p ⇒ q ≡ q ⇒ p",
+"p ⇒ q is a tautology"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "cc"
+},
+{
+"l": "(d) Tautology?",
+"t": "c",
+"ch": [
+"Yes, it is true in every row",
+"No, it is false when p is false",
+"No, it is false when q is true"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "tt"
+},
+{
+"l": "(e) Valid?",
+"t": "c",
+"ch": [
+"Valid",
+"Invalid"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "ar"
+},
+{
+"l": "(f) Valid?",
+"t": "c",
+"ch": [
+"Invalid",
+"Valid"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "ar"
+},
+{
+"l": "(g) Negation",
+"t": "c",
+"ch": [
+"Some lights are not on, or the door is not locked.",
+"No lights are on and the door is not locked.",
+"All the lights are off or the door is locked.",
+"Some lights are not on and the door is not locked."
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr"
+},
+{
+"l": "(h) Rows",
+"t": "v",
+"a": "16",
+"m": [
+"B1"
+],
+"sk": "tt"
+},
+{
+"l": "(i) ~(p ⇒ q) ≡",
+"t": "c",
+"ch": [
+"p ∧ ~q",
+"~p ∧ q",
+"~p ⇒ ~q",
+"p ∨ ~q"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "tt"
+}
+],
+"sol": "(a) and (b) T F T T. (c) An implication and its contrapositive are equivalent. (d) Yes (this is modus ponens). (e) Valid: p ⇒ q and ~q give ~p (modus tollens). (f) Invalid: a ripe fruit need not be from the basket. (g) ~(A ∧ B) ≡ ~A ∨ ~B, and the negation of 'all are on' is 'some are not on'. (h) 2⁴ = 16. (i) p ∧ ~q."
+}
+]
+}

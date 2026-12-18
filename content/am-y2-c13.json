@@ -1,0 +1,473 @@
+{
+"id": "am-y2-c13",
+"subject": "am",
+"year": 2,
+"ch": 13,
+"title": "Integration",
+"prefix": "IN",
+"lo": "Integrate standard functions, evaluate definite integrals and find areas, and apply integration to motion and rates",
+"book": "https://claude.ai/artifact/Qu8WsMERiTRtbB7fps6Zwt",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ad": "Integration as reverse differentiation",
+"st": "Standard integrals",
+"ar": "Definite integrals and areas",
+"mo": "Motion and rates of change"
+},
+"ideas": {
+"ad": [
+"∫xⁿ dx = xⁿ⁺¹/(n + 1) + c (n ≠ −1). Use a point on the curve to find c.",
+"§13.1, Worked Examples 1 to 3"
+],
+"st": [
+"∫(ax + b)ⁿ dx = (ax + b)ⁿ⁺¹/(a(n + 1)); ∫eᵃˣ dx = eᵃˣ/a; ∫cos ax dx = (sin ax)/a; ∫sin ax dx = −(cos ax)/a; ∫1/x dx = ln|x|.",
+"§13.2, Worked Example 4"
+],
+"ar": [
+"Area under a curve = ∫y dx between the x-intercepts. Below the axis the integral is negative: take its size. Between two curves, integrate (upper − lower).",
+"§13.3, Worked Examples 5 to 8"
+],
+"mo": [
+"Displacement = ∫v dt. For distance, split the time where v = 0 and add the sizes. Total cost = ∫ marginal cost + fixed cost.",
+"§13.4, Worked Examples 9 and 10"
+]
+},
+"q": [
+{
+"id": "IN-P1-001",
+"p": "P1",
+"sk": "ad",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find ∫(4x³ + 2) dx.</p>",
+"o": [
+[
+"x⁴ + 2x + c",
+""
+],
+[
+"12x² + c",
+"That is the derivative. Integrate instead: add 1 to the power and divide by the new power."
+],
+[
+"x⁴ + c",
+"The constant 2 integrates to 2x."
+],
+[
+"4x⁴ + 2x + c",
+"Divide by the new power, 4."
+]
+],
+"k": 0,
+"h": "∫xⁿ dx = xⁿ⁺¹/(n + 1) + c.",
+"sol": "4x⁴/4 + 2x + c = x⁴ + 2x + c."
+},
+{
+"id": "IN-P1-002",
+"p": "P1",
+"sk": "st",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find ∫cos 2x dx.</p>",
+"o": [
+[
+"½ sin 2x + c",
+""
+],
+[
+"2 sin 2x + c",
+"Divide by 2, don't multiply."
+],
+[
+"−½ sin 2x + c",
+"cos integrates to +sin."
+],
+[
+"sin 2x + c",
+"Divide by the 2 inside the bracket."
+]
+],
+"k": 0,
+"h": "∫cos ax dx = (1/a) sin ax + c.",
+"sol": "½ sin 2x + c."
+},
+{
+"id": "IN-P1-003",
+"p": "P1",
+"sk": "ar",
+"d": 3,
+"dok": 2,
+"stem": "<p>Evaluate the integral of 3x² from x = 1 to x = 2.</p>",
+"o": [
+[
+"7",
+""
+],
+[
+"8",
+"Subtract the value at the lower limit, 1³ = 1."
+],
+[
+"9",
+"[x³] from 1 to 2 is 8 − 1."
+],
+[
+"21",
+"Integrate 3x² to x³, not 3x³."
+]
+],
+"k": 0,
+"h": "[x³] from 1 to 2.",
+"sol": "2³ − 1³ = 7."
+},
+{
+"id": "IN-P1-004",
+"p": "P1",
+"sk": "st",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find ∫e²ˣ dx.</p>",
+"o": [
+[
+"½e²ˣ + c",
+""
+],
+[
+"2e²ˣ + c",
+"That is the derivative. Divide by 2 when integrating."
+],
+[
+"e²ˣ + c",
+"Check: d/dx e²ˣ = 2e²ˣ, so divide by 2."
+],
+[
+"e²ˣ/(2x) + c",
+"Divide by the constant 2, not by 2x."
+]
+],
+"k": 0,
+"h": "∫eᵃˣ dx = (1/a)eᵃˣ + c.",
+"sol": "½e²ˣ + c."
+},
+{
+"id": "IN-P1-005",
+"p": "P1",
+"sk": "ar",
+"d": 4,
+"dok": 3,
+"stem": "<p>Find the area enclosed by y = x² − 1 and the x-axis.</p>",
+"o": [
+[
+"4/3",
+""
+],
+[
+"−4/3",
+"An area is positive. The region is below the axis, so take the size."
+],
+[
+"2/3",
+"Integrate from −1 to 1, not 0 to 1."
+],
+[
+"2",
+"∫(1 − x²) dx from −1 to 1 = 2 − 2/3."
+]
+],
+"k": 0,
+"h": "The curve crosses the axis at x = ±1 and is below it in between.",
+"sol": "∫ from −1 to 1 of (x² − 1) dx = [x³/3 − x] = −4/3, so the area is 4/3."
+},
+{
+"id": "IN-P1-006",
+"p": "P1",
+"sk": "mo",
+"d": 4,
+"dok": 3,
+"stem": "<p>A body moves with velocity v = 6t − 3t² m/s. How far does it travel in the first 2 seconds?</p>",
+"o": [
+[
+"4 m",
+""
+],
+[
+"0 m",
+"v ≥ 0 for 0 ≤ t ≤ 2, so the distance is ∫v dt."
+],
+[
+"6 m",
+"[3t² − t³] from 0 to 2 = 12 − 8."
+],
+[
+"12 m",
+"Subtract t³ = 8."
+]
+],
+"k": 0,
+"h": "Distance = ∫v dt when v does not change sign.",
+"sol": "[3t² − t³] from 0 to 2 = 12 − 8 = 4 m."
+},
+{
+"id": "IN-P2A-001",
+"p": "A",
+"sk": "ad",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Find ∫(6x² − 4x + 3) dx. Leave out the constant. (2 marks)<br>(b) The gradient of a curve is dy/dx = 4x + 1, and the curve passes through (1, 5). Find the constant c in its equation y = 2x² + x + c. (2 marks)<br>(c) Evaluate the integral of (2x + 1)³ from x = 0 to x = 1. (2 marks)</p>",
+"h": [
+"(b) Put x = 1, y = 5.",
+"(c) ∫(2x + 1)³ dx = (2x + 1)⁴/8."
+],
+"c": [
+{
+"l": "(a) ∫ =",
+"t": "e",
+"a": "2x^3-2x^2+3x",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ad",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"/"
+]
+},
+{
+"l": "(b) c",
+"t": "v",
+"a": "2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ad"
+},
+{
+"l": "(c) Value",
+"t": "v",
+"a": "10",
+"m": [
+"M1",
+"A1"
+],
+"sk": "st"
+}
+],
+"sol": "(a) 2x³ − 2x² + 3x + c. (b) 5 = 2 + 1 + c, c = 2. (c) [(2x + 1)⁴/8] from 0 to 1 = (81 − 1)/8 = 10."
+},
+{
+"id": "IN-P2A-002",
+"p": "A",
+"sk": "ar",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Where does y = 6x − x² meet the x-axis? (1 mark)<br>(b) Find the area enclosed by y = 6x − x² and the x-axis. (3 marks)<br>(c) Evaluate the integral of sin x from 0 to π/2. (1 mark)<br>(d) Evaluate the integral of 1/x from 1 to e. (1 mark)</p>",
+"h": [
+"x(6 − x) = 0.",
+"[3x² − x³/3] from 0 to 6."
+],
+"c": [
+{
+"l": "(a) x-values",
+"t": "m",
+"f": [
+"smaller",
+"larger"
+],
+"a": [
+"0",
+"6"
+],
+"m": [
+"B1"
+],
+"sk": "ar"
+},
+{
+"l": "(b) Area",
+"t": "v",
+"a": "36",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "ar"
+},
+{
+"l": "(c) Value",
+"t": "v",
+"a": "1",
+"m": [
+"B1"
+],
+"sk": "st"
+},
+{
+"l": "(d) Value",
+"t": "v",
+"a": "1",
+"m": [
+"B1"
+],
+"sk": "st"
+}
+],
+"sol": "(a) x = 0 and x = 6. (b) [3x² − x³/3] from 0 to 6 = 108 − 72 = 36. (c) [−cos x] = 0 − (−1) = 1. (d) [ln x] = ln e − ln 1 = 1."
+},
+{
+"id": "IN-P2A-003",
+"p": "A",
+"sk": "mo",
+"d": 3,
+"dok": 2,
+"stem": "<p>A workshop in Kumasi makes school bags. The marginal cost is dC/dx = 30 + 0.6x cedis, where x is the number of bags, and the fixed cost is GH₵ 500.</p><p>(a) Find the cost function C(x). (2 marks)<br>(b) Find the cost of making 100 bags. (2 marks)<br>(c) Find the extra cost of increasing production from 100 to 200 bags. (2 marks)</p>",
+"h": [
+"C(x) = ∫(30 + 0.6x) dx + 500.",
+"(c) Integrate the marginal cost from 100 to 200."
+],
+"c": [
+{
+"l": "(a) C(x) =",
+"t": "e",
+"a": "500+30x+0.3x^2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "mo",
+"keys": [
+"x",
+"^",
+"+",
+"."
+]
+},
+{
+"l": "(b) Cost (GH₵)",
+"t": "v",
+"a": "6500",
+"m": [
+"M1",
+"A1"
+],
+"sk": "mo"
+},
+{
+"l": "(c) Extra cost (GH₵)",
+"t": "v",
+"a": "12000",
+"m": [
+"M1",
+"A1"
+],
+"sk": "mo"
+}
+],
+"sol": "(a) C = 30x + 0.3x² + 500. (b) 3,000 + 3,000 + 500 = GH₵ 6,500. (c) [30x + 0.3x²] from 100 to 200 = 3,000 + 0.3(40,000 − 10,000) = GH₵ 12,000."
+},
+{
+"id": "IN-P2B-001",
+"p": "B",
+"sk": "ar",
+"d": 4,
+"dok": 3,
+"stem": "<p>(a) Find the x-coordinates where y = 6x − x² meets y = 2x. (2 marks)<br>(b) Find the area enclosed between the two graphs. (3 marks)</p><p>A particle moves with velocity v = t² − 4t + 3 m/s.</p><p>(c) When is it at rest? (2 marks)<br>(d) Find its displacement in the first 3 seconds. (2 marks)<br>(e) Find the total distance it travels in the first 3 seconds. (3 marks)<br>(f) Why are your answers to (d) and (e) different? (1 mark)</p>",
+"h": [
+"(b) Area = ∫(6x − x² − 2x) dx from 0 to 4.",
+"(e) v changes sign at t = 1. Find the distance on each part separately."
+],
+"c": [
+{
+"l": "(a) x-values",
+"t": "m",
+"f": [
+"smaller",
+"larger"
+],
+"a": [
+"0",
+"4"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "ar"
+},
+{
+"l": "(b) Area",
+"t": "v",
+"a": "32/3",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "ar"
+},
+{
+"l": "(c) Times (s)",
+"t": "m",
+"f": [
+"first",
+"second"
+],
+"a": [
+"1",
+"3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "mo"
+},
+{
+"l": "(d) Displacement (m)",
+"t": "v",
+"a": "0",
+"m": [
+"M1",
+"A1"
+],
+"sk": "mo"
+},
+{
+"l": "(e) Distance (m)",
+"t": "v",
+"a": "8/3",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "mo"
+},
+{
+"l": "(f) Reason",
+"t": "c",
+"ch": [
+"The particle turns back at t = 1, so it returns to its start",
+"Displacement is always 0",
+"Distance is the derivative of displacement"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "mo"
+}
+],
+"sol": "(a) x(4 − x) = 0: x = 0 and 4. (b) [2x² − x³/3] from 0 to 4 = 32 − 64/3 = 32/3. (c) (t − 1)(t − 3) = 0: t = 1 s and 3 s. (d) [t³/3 − 2t² + 3t] from 0 to 3 = 9 − 18 + 9 = 0. (e) 0 to 1: 4/3; 1 to 3: −4/3; distance = 4/3 + 4/3 = 8/3 m. (f) It moves forward, then back the same distance."
+}
+]
+}

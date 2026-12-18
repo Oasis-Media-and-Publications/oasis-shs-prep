@@ -1,0 +1,39 @@
+{
+"id":"am-y1-c04","subject":"am","year":1,"ch":4,"title":"Surds","prefix":"SU",
+"lo":"1.1.1.LO.4: Perform basic operations on surds",
+"book":"https://claude.ai/artifact/VKEQopYoxVLzPAorMvnH3L",
+"marks":{"P1":1,"A":6,"B":13},
+"skills":{"si":"Simplifying surds","as":"Adding, subtracting and multiplying surds","ra":"Rationalising the denominator"},
+"ideas":{
+"si":["Write the number under the root as (largest perfect square) × (something), then take the square root of the perfect square: √72 = √36 × √2 = 6√2.","§4.1, Worked Examples 1 and 2"],
+"as":["Only like surds can be added: 5√2 + 3√2 = 8√2, but √2 + √3 cannot be combined. Simplify each surd first. Expand brackets as in algebra, using √a × √a = a.","§4.2, Worked Examples 3 to 5"],
+"ra":["Multiply top and bottom by √a when the denominator is √a. When it is a + √b, multiply by the conjugate a − √b, because (a + √b)(a − √b) = a² − b has no surd.","§4.3, Worked Examples 6 to 8"]},
+"q":[
+{"id":"SU-P1-001","p":"P1","sk":"si","d":1,"dok":1,"stem":"<p>Simplify √72.</p>","o":[["6√2",""],["3√8","√8 can be simplified further: use the largest square factor, 36."],["2√18","√18 can be simplified further: use the largest square factor, 36."],["36√2","Take the square root of 36, not half of 72."]],"k":0,"h":"Find the largest perfect square that divides 72.","sol":"√72 = √36 × √2 = 6√2."},
+{"id":"SU-P1-002","p":"P1","sk":"as","d":1,"dok":1,"stem":"<p>Simplify √50 + √18 − √8.</p>","o":[["4√2","Check the sign: it is − √8 = −2√2, so 5 + 3 − 2."],["6√2",""],["10√2","You added all three. The last surd is subtracted."],["√60","Surds cannot be added by adding the numbers under the root."]],"k":1,"h":"Write each surd as a multiple of √2 first.","sol":"√50 = 5√2, √18 = 3√2, √8 = 2√2. So 5√2 + 3√2 − 2√2 = 6√2."},
+{"id":"SU-P1-003","p":"P1","sk":"as","d":2,"dok":1,"stem":"<p>Evaluate (3 + √2)(3 − √2).</p>","o":[["1","Square each term first: 3² − (√2)²."],["7",""],["9","You left out (√2)² = 2."],["11","The middle terms cancel and the last term is −(√2)² = −2."]],"k":1,"h":"(a + b)(a − b) = a² − b².","sol":"(3 + √2)(3 − √2) = 3² − (√2)² = 9 − 2 = 7."},
+{"id":"SU-P1-004","p":"P1","sk":"ra","d":2,"dok":1,"stem":"<p>Rationalise the denominator of 6/√3.</p>","o":[["2√3",""],["6√3","You multiplied the top by √3 but forgot to divide by 3."],["√3/2","You turned the fraction upside down."],["3","6/√3 is not 6/3."]],"k":0,"h":"Multiply the top and the bottom by √3.","sol":"6/√3 × √3/√3 = 6√3/3 = 2√3."},
+{"id":"SU-P1-005","p":"P1","sk":"ra","d":3,"dok":2,"stem":"<p>Express 1/(√5 − 2) with a rational denominator.</p>","o":[["√5 − 2","Multiply by the conjugate √5 + 2, which changes the sign."],["√5 + 2",""],["(√5 + 2)/3","(√5)² = 5, so the denominator is 5 − 4 = 1."],["(√5 + 2)/9","The denominator is 5 − 4, not 5 + 4."]],"k":1,"h":"Multiply the top and the bottom by √5 + 2.","sol":"1/(√5 − 2) × (√5 + 2)/(√5 + 2) = (√5 + 2)/(5 − 4) = √5 + 2."},
+{"id":"SU-P1-006","p":"P1","sk":"as","d":2,"dok":2,"stem":"<p>Expand (√7 + √3)².</p>","o":[["10","You left out the middle term 2√7√3."],["10 + √21","The middle term is 2 × √7 × √3 = 2√21."],["10 + 2√21",""],["4 + 2√21","(√3)² = +3, so 7 + 3 = 10."]],"k":2,"h":"(a + b)² = a² + 2ab + b².","sol":"(√7)² + 2√7√3 + (√3)² = 7 + 2√21 + 3 = 10 + 2√21."},
+{"id":"SU-P2A-001","p":"A","sk":"ra","d":3,"dok":2,"stem":"<p>(a) Express (3 + √5)/(3 − √5) in the form a + b√5, where a and b are rational numbers. (5 marks)<br>(b) Hence find a + b. (1 mark)</p>","h":["Multiply the top and the bottom by the conjugate 3 + √5.","(3 + √5)² = 9 + 6√5 + 5."],"c":[
+{"l":"(a) Denominator after multiplying by the conjugate","t":"v","a":"4","m":["M1"],"sk":"ra"},
+{"l":"(a) Numerator after multiplying by the conjugate","t":"v","a":"14+6√5","m":["M1","A1"],"sk":"as","keys":["√","+","−","(",")"]},
+{"l":"(a) a =","t":"v","a":"7/2","m":["A1"],"sk":"ra"},
+{"l":"(a) b =","t":"v","a":"3/2","m":["A1"],"sk":"ra"},
+{"l":"(b) a + b =","t":"v","a":"5","m":["B1"],"sk":"ra","ft":"#2+#3"}],
+"sol":"(a) (3 + √5)/(3 − √5) × (3 + √5)/(3 + √5) = (9 + 6√5 + 5)/(9 − 5) = (14 + 6√5)/4 = 7/2 + (3/2)√5. So a = 7/2 and b = 3/2. (b) a + b = 5."},
+{"id":"SU-P2A-002","p":"A","sk":"as","d":3,"dok":2,"stem":"<p>A rectangular garden is (5 + √3) m long and (5 − √3) m wide.</p><p>(a) Find its perimeter. (2 marks)<br>(b) Find its area. (2 marks)<br>(c) Find the length of a diagonal, in its simplest surd form. (2 marks)</p>","h":["The area is (5 + √3)(5 − √3), a difference of two squares.","Diagonal² = length² + width²."],"c":[
+{"l":"(a) Perimeter (m)","t":"v","a":"20","m":["M1","A1"],"sk":"as"},
+{"l":"(b) Area (m²)","t":"v","a":"22","m":["M1","A1"],"sk":"as"},
+{"l":"(c) Diagonal (m), simplest form","t":"v","a":"2√14","m":["M1","A1"],"sk":"si","simp":1,"keys":["√","(",")"]}],
+"sol":"(a) 2(5 + √3 + 5 − √3) = 20 m. (b) (5 + √3)(5 − √3) = 25 − 3 = 22 m². (c) Diagonal² = (28 + 10√3) + (28 − 10√3) = 56, so the diagonal is √56 = √4 × √14 = 2√14 m."},
+{"id":"SU-P2B-001","p":"B","sk":"ra","d":4,"dok":3,"stem":"<p>(a) Simplify √48 − √27 + √12. (2 marks)<br>(b) Given that x = 2 + √3, find (i) 1/x in the form a + b√3 (ii) x + 1/x (iii) x² + 1/x². (5 marks)<br>(c) Find p if p√2 + 3 = √8 + 5, giving your answer in the form a + √b. (3 marks)<br>(d) Show that (√5 + 1)/(√5 − 1) = (3 + √5)/2 by finding the numerator and denominator after rationalising. (3 marks)</p>","h":["For (b)(iii), use x² + 1/x² = (x + 1/x)² − 2.","For (c), √8 = 2√2, so p√2 = 2√2 + 2. Divide by √2."],"c":[
+{"l":"(a) √48 − √27 + √12 =","t":"v","a":"3√3","m":["M1","A1"],"sk":"si","simp":1,"keys":["√","(",")"]},
+{"l":"(b)(i) 1/x =","t":"v","a":"2-√3","m":["M1","A1"],"sk":"ra","keys":["√","+","−","(",")"]},
+{"l":"(b)(ii) x + 1/x =","t":"v","a":"4","m":["B1"],"sk":"as","ft":"2+√3+#1"},
+{"l":"(b)(iii) x² + 1/x² =","t":"v","a":"14","m":["M1","A1"],"sk":"as","ft":"#2^2-2"},
+{"l":"(c) p =","t":"v","a":"2+√2","m":["M1","M1","A1"],"sk":"ra","keys":["√","+","−","/","(",")"]},
+{"l":"(d) Denominator after rationalising","t":"v","a":"4","m":["M1"],"sk":"ra"},
+{"l":"(d) Numerator after rationalising","t":"v","a":"6+2√5","m":["M1","A1"],"sk":"as","keys":["√","+","−","(",")"]}],
+"sol":"(a) 4√3 − 3√3 + 2√3 = 3√3. (b)(i) 1/(2 + √3) × (2 − √3)/(2 − √3) = (2 − √3)/(4 − 3) = 2 − √3. (ii) (2 + √3) + (2 − √3) = 4. (iii) (x + 1/x)² − 2 = 16 − 2 = 14. (c) p√2 = 2√2 + 2, so p = 2 + 2/√2 = 2 + √2. (d) Multiply by (√5 + 1)/(√5 + 1): numerator (√5 + 1)² = 6 + 2√5, denominator 5 − 1 = 4. (6 + 2√5)/4 = (3 + √5)/2."}
+]}

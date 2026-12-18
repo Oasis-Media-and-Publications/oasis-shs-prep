@@ -1,0 +1,592 @@
+{
+"id": "am-y3-c02",
+"subject": "am",
+"year": 3,
+"ch": 2,
+"title": "Linear Transformations",
+"prefix": "LT",
+"lo": "Represent linear transformations by matrices, find images of points and lines, and combine and invert transformations",
+"book": "https://claude.ai/artifact/8eviCmbyf7vGeYHrqgqSh4",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"mt": "Matrices of transformations",
+"im": "Images of lines",
+"st": "Reflections, rotations and enlargements",
+"co": "Combining and inverting"
+},
+"ideas": {
+"mt": [
+"The columns of the matrix are the images of (1, 0) and (0, 1). |det| is the area scale factor.",
+"§2.1, Worked Examples 1 to 3"
+],
+"im": [
+"Write x and y in terms of x′ and y′, substitute into the line, and drop the dashes. For a translation by (a, b), replace x by x − a and y by y − b.",
+"§2.2, Worked Examples 4 and 5"
+],
+"st": [
+"Reflection in y = x swaps x and y. Rotation of 90° anticlockwise: (x, y) → (−y, x). Enlargement by k multiplies areas by k².",
+"§2.3, Worked Examples 6 and 7"
+],
+"co": [
+"A followed by B has matrix BA. The inverse transformation has matrix M⁻¹; use it to find an object from its image.",
+"§2.4, Worked Examples 8 and 9"
+]
+},
+"q": [
+{
+"id": "LT-P1-001",
+"p": "P1",
+"sk": "mt",
+"d": 2,
+"dok": 1,
+"stem": "<p>Which matrix represents T(x, y) = (x + 2y, 3x − y)?</p>",
+"o": [
+[
+"<table class=\"mx\"><tr><td>1</td><td>2</td></tr><tr><td>3</td><td>−1</td></tr></table>",
+""
+],
+[
+"<table class=\"mx\"><tr><td>1</td><td>3</td></tr><tr><td>2</td><td>−1</td></tr></table>",
+"The first row holds the coefficients of x′ = x + 2y."
+],
+[
+"<table class=\"mx\"><tr><td>2</td><td>1</td></tr><tr><td>−1</td><td>3</td></tr></table>",
+"Put the x coefficient first in each row."
+],
+[
+"<table class=\"mx\"><tr><td>1</td><td>2</td></tr><tr><td>−1</td><td>3</td></tr></table>",
+"The second row comes from y′ = 3x − y."
+]
+],
+"k": 0,
+"h": "Each row holds the coefficients of x and y in one output.",
+"sol": "x′ = 1x + 2y and y′ = 3x − 1y."
+},
+{
+"id": "LT-P1-002",
+"p": "P1",
+"sk": "st",
+"d": 2,
+"dok": 1,
+"stem": "<p>Which matrix represents a reflection in the x-axis?</p>",
+"o": [
+[
+"<table class=\"mx\"><tr><td>1</td><td>0</td></tr><tr><td>0</td><td>−1</td></tr></table>",
+""
+],
+[
+"<table class=\"mx\"><tr><td>−1</td><td>0</td></tr><tr><td>0</td><td>1</td></tr></table>",
+"That reflects in the y-axis."
+],
+[
+"<table class=\"mx\"><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td></tr></table>",
+"That reflects in the line y = x."
+],
+[
+"<table class=\"mx\"><tr><td>0</td><td>−1</td></tr><tr><td>1</td><td>0</td></tr></table>",
+"That is a rotation of 90°."
+]
+],
+"k": 0,
+"h": "A reflection in the x-axis sends (x, y) to (x, −y).",
+"sol": "(1, 0) stays and (0, 1) goes to (0, −1)."
+},
+{
+"id": "LT-P1-003",
+"p": "P1",
+"sk": "st",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the image of (3, 1) under a rotation of 90° anticlockwise about the origin.</p>",
+"o": [
+[
+"(−1, 3)",
+""
+],
+[
+"(1, −3)",
+"That is a clockwise rotation."
+],
+[
+"(−3, −1)",
+"That is a half turn."
+],
+[
+"(1, 3)",
+"That is a reflection in y = x."
+]
+],
+"k": 0,
+"h": "A 90° anticlockwise rotation sends (x, y) to (−y, x).",
+"sol": "(3, 1) goes to (−1, 3)."
+},
+{
+"id": "LT-P1-004",
+"p": "P1",
+"sk": "st",
+"d": 3,
+"dok": 2,
+"stem": "<p>A shape of area 5 square units is enlarged with scale factor 2, centre O. Find the area of the image.</p>",
+"o": [
+[
+"20",
+""
+],
+[
+"10",
+"Area scales by the square of the scale factor."
+],
+[
+"5",
+"An enlargement changes the area."
+],
+[
+"40",
+"Use 2² = 4, not 2³."
+]
+],
+"k": 0,
+"h": "The determinant of the enlargement matrix is 4.",
+"sol": "5 × 2² = 20."
+},
+{
+"id": "LT-P1-005",
+"p": "P1",
+"sk": "co",
+"d": 4,
+"dok": 3,
+"stem": "<p>M =</p><table class=\"mx\"><tr><td>2</td><td>1</td></tr><tr><td>5</td><td>3</td></tr></table><p>The image of P under M is (4, 9). Find P.</p>",
+"o": [
+[
+"(3, −2)",
+""
+],
+[
+"(−2, 3)",
+"Check: M(−2, 3) = (−1, −1)."
+],
+[
+"(17, 47)",
+"That is the image of (4, 9), not the object."
+],
+[
+"(4, 9)",
+"That is the image."
+]
+],
+"k": 0,
+"h": "P = M⁻¹(4, 9). det M = 1.",
+"sol": "M⁻¹ has rows (3, −1) and (−5, 2), so P = (12 − 9, −20 + 18) = (3, −2)."
+},
+{
+"id": "LT-P1-006",
+"p": "P1",
+"sk": "im",
+"d": 4,
+"dok": 3,
+"stem": "<p>Find the image of the line y = 2x under the transformation x′ = 2x, y′ = x + y.</p>",
+"o": [
+[
+"y = 3x/2",
+""
+],
+[
+"y = 2x",
+"The line is not mapped to itself."
+],
+[
+"y = 3x",
+"x′ = 2x, so x = x′/2."
+],
+[
+"y = 2x/3",
+"Check: y′ = 3x and x′ = 2x."
+]
+],
+"k": 0,
+"h": "On the line, y′ = x + 2x = 3x and x′ = 2x.",
+"sol": "y′ = 3x = (3/2)x′, so the image is y = 3x/2."
+},
+{
+"id": "LT-P2A-001",
+"p": "A",
+"sk": "mt",
+"d": 3,
+"dok": 2,
+"stem": "<p>A linear transformation maps (1, 0) to (2, 3) and (0, 1) to (−1, 4).</p><p>(a) Find its matrix. (2 marks)<br>(b) Find the image of (2, 1). (2 marks)<br>(c) Find the determinant. (1 mark)<br>(d) Find the area of the image of the unit square. (1 mark)</p>",
+"h": [
+"The images of (1, 0) and (0, 1) are the columns of the matrix.",
+"The area scale factor is |det|."
+],
+"c": [
+{
+"l": "(a) Matrix",
+"t": "m",
+"f": [
+"a (row 1, column 1)",
+"b (row 1, column 2)",
+"c (row 2, column 1)",
+"d (row 2, column 2)"
+],
+"a": [
+"2",
+"-1",
+"3",
+"4"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "mt"
+},
+{
+"l": "(b) Image",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"3",
+"10"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "mt"
+},
+{
+"l": "(c) Determinant",
+"t": "v",
+"a": "11",
+"m": [
+"B1"
+],
+"sk": "mt"
+},
+{
+"l": "(d) Area",
+"t": "v",
+"a": "11",
+"m": [
+"B1"
+],
+"sk": "st"
+}
+],
+"sol": "(a) Columns (2, 3) and (−1, 4): rows (2, −1) and (3, 4). (b) (4 − 1, 6 + 4) = (3, 10). (c) 8 + 3 = 11. (d) 11 × 1 = 11."
+},
+{
+"id": "LT-P2A-002",
+"p": "A",
+"sk": "im",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Under x′ = x − y, y′ = 3y, express x and y in terms of x′ and y′. (2 marks)<br>(b) Find the image of the line y = 2x − 1 in the form y = mx + c. (2 marks)<br>(c) Find the image of y = 2x − 1 under the translation by the vector (2, 3). (2 marks)</p>",
+"h": [
+"y = y′/3 and x = x′ + y′/3.",
+"(c) Replace x by x − 2 and y by y − 3."
+],
+"c": [
+{
+"l": "(a) x and y",
+"t": "c",
+"ch": [
+"x = x′ + y′/3, y = y′/3",
+"x = x′ − y′/3, y = 3y′",
+"x = x′ + 3y′, y = y′/3"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "im"
+},
+{
+"l": "(b) Image line",
+"t": "m",
+"f": [
+"m",
+"c"
+],
+"a": [
+"-6",
+"3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "im"
+},
+{
+"l": "(c) Image line",
+"t": "m",
+"f": [
+"m",
+"c"
+],
+"a": [
+"2",
+"-2"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "im"
+}
+],
+"sol": "(a) y = y′/3, x = x′ + y′/3. (b) y′/3 = 2x′ + 2y′/3 − 1 gives y′ = 3 − 6x′, so y = −6x + 3. (c) y − 3 = 2(x − 2) − 1 gives y = 2x − 2."
+},
+{
+"id": "LT-P2A-003",
+"p": "A",
+"sk": "st",
+"d": 3,
+"dok": 2,
+"stem": "<p>Triangle ABC has A(1, 1), B(3, 1) and C(1, 4). It is reflected in the line y = x.</p><p>(a) Choose the matrix of the reflection. (1 mark)<br>(b) Find B′. (1 mark)<br>(c) Find C′. (1 mark)<br>(d) Find the area of triangle ABC. (1 mark)<br>(e) ABC is enlarged with scale factor −2, centre O. Find the area of the image. (2 marks)</p>",
+"h": [
+"Reflection in y = x swaps x and y.",
+"The area scale factor is (−2)² = 4."
+],
+"c": [
+{
+"l": "(a) Matrix",
+"t": "c",
+"ch": [
+"Rows (0, 1) and (1, 0)",
+"Rows (1, 0) and (0, −1)",
+"Rows (0, −1) and (−1, 0)"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "st"
+},
+{
+"l": "(b) B′",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"1",
+"3"
+],
+"m": [
+"B1"
+],
+"sk": "st"
+},
+{
+"l": "(c) C′",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"4",
+"1"
+],
+"m": [
+"B1"
+],
+"sk": "st"
+},
+{
+"l": "(d) Area",
+"t": "v",
+"a": "3",
+"m": [
+"B1"
+],
+"sk": "st"
+},
+{
+"l": "(e) Area of image",
+"t": "v",
+"a": "12",
+"m": [
+"M1",
+"A1"
+],
+"sk": "st",
+"ft": "4*#3"
+}
+],
+"sol": "(a) Rows (0, 1), (1, 0). (b) (1, 3). (c) (4, 1). (d) ½ × 2 × 3 = 3. (e) 3 × 4 = 12."
+},
+{
+"id": "LT-P2B-001",
+"p": "B",
+"sk": "co",
+"d": 4,
+"dok": 3,
+"stem": "<p>R is a reflection in the y-axis and Q is a rotation of 90° anticlockwise about O.</p><p>(a) Find the matrix of R. (1 mark)<br>(b) Find the matrix of Q. (1 mark)<br>(c) Find the single matrix for R followed by Q. (3 marks)<br>(d) Describe this single transformation. (2 marks)<br>(e) Find the image of (1, 0) under it. (1 mark)</p><p>M has rows (3, 2) and (4, 3).</p><p>(f) Find M⁻¹. (2 marks)<br>(g) Find the point whose image under M is (7, 10). (2 marks)<br>(h) What does det M = 1 tell you? (1 mark)</p>",
+"h": [
+"R followed by Q is the product QR, with R on the right.",
+"M⁻¹ = (1/det M) × rows (d, −b) and (−c, a)."
+],
+"c": [
+{
+"l": "(a) R",
+"t": "m",
+"f": [
+"a (row 1, column 1)",
+"b (row 1, column 2)",
+"c (row 2, column 1)",
+"d (row 2, column 2)"
+],
+"a": [
+"-1",
+"0",
+"0",
+"1"
+],
+"m": [
+"B1"
+],
+"sk": "st"
+},
+{
+"l": "(b) Q",
+"t": "m",
+"f": [
+"a (row 1, column 1)",
+"b (row 1, column 2)",
+"c (row 2, column 1)",
+"d (row 2, column 2)"
+],
+"a": [
+"0",
+"-1",
+"1",
+"0"
+],
+"m": [
+"B1"
+],
+"sk": "st"
+},
+{
+"l": "(c) QR",
+"t": "m",
+"f": [
+"a (row 1, column 1)",
+"b (row 1, column 2)",
+"c (row 2, column 1)",
+"d (row 2, column 2)"
+],
+"a": [
+"0",
+"-1",
+"-1",
+"0"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(d) Description",
+"t": "c",
+"ch": [
+"Reflection in the line y = −x",
+"Reflection in the line y = x",
+"Rotation of 90° clockwise",
+"Rotation of 180°"
+],
+"a": 0,
+"m": [
+"M1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(e) Image of (1, 0)",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"0",
+"-1"
+],
+"m": [
+"B1"
+],
+"sk": "co"
+},
+{
+"l": "(f) M⁻¹",
+"t": "m",
+"f": [
+"a (row 1, column 1)",
+"b (row 1, column 2)",
+"c (row 2, column 1)",
+"d (row 2, column 2)"
+],
+"a": [
+"3",
+"-2",
+"-4",
+"3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(g) Point",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"1",
+"2"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(h) det M = 1 means",
+"t": "c",
+"ch": [
+"Areas are unchanged",
+"The shape is reflected",
+"M has no inverse"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "st"
+}
+],
+"sol": "(a) Rows (−1, 0), (0, 1). (b) Rows (0, −1), (1, 0). (c) QR has rows (0, −1), (−1, 0). (d) (x, y) goes to (−y, −x): reflection in y = −x. (e) (0, −1). (f) det M = 9 − 8 = 1, so M⁻¹ has rows (3, −2), (−4, 3). (g) (21 − 20, −28 + 30) = (1, 2). (h) The area scale factor is 1."
+}
+]
+}

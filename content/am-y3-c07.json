@@ -1,0 +1,474 @@
+{
+"id": "am-y3-c07",
+"subject": "am",
+"year": 3,
+"ch": 7,
+"title": "Applications of Integration: Areas and Volumes",
+"prefix": "AV",
+"lo": "Find areas under and between curves, distances and totals from rates, and volumes of solids of revolution",
+"book": "https://claude.ai/artifact/SuMhN1G5gMCob7xWcwXCK1",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ar": "Areas under curves",
+"bt": "Areas between curves",
+"vo": "Volumes of revolution",
+"rt": "Distance and rates of change"
+},
+"ideas": {
+"ar": [
+"The integral counts area below the axis as negative. For total area, split at the x-intercepts and add the sizes.",
+"§7.1, Worked Examples 1 and 2"
+],
+"bt": [
+"Find where the curves meet; area = ∫(upper − lower) dx between those points.",
+"§7.2, Worked Examples 3 and 4"
+],
+"vo": [
+"About the x-axis: V = π∫y² dx. About the y-axis: V = π∫x² dy.",
+"§7.4, Worked Examples 7 to 11"
+],
+"rt": [
+"Displacement = ∫v dt; distance adds the sizes of the parts between stops. A total from a rate is the integral of the rate.",
+"§7.3, Worked Examples 5 and 6"
+]
+},
+"q": [
+{
+"id": "AV-P1-001",
+"p": "P1",
+"sk": "ar",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the area under y = 2x from x = 0 to x = 3.</p>",
+"o": [
+[
+"9",
+""
+],
+[
+"6",
+"[x²] from 0 to 3 = 9."
+],
+[
+"18",
+"Integrate 2x to x², not 2x²."
+],
+[
+"3",
+"Integrate, don't just subtract the limits."
+]
+],
+"k": 0,
+"h": "Area = ∫2x dx.",
+"sol": "[x²] from 0 to 3 = 9."
+},
+{
+"id": "AV-P1-002",
+"p": "P1",
+"sk": "vo",
+"d": 2,
+"dok": 1,
+"stem": "<p>Which formula gives the volume when the region under y = f(x) is rotated about the x-axis?</p>",
+"o": [
+[
+"V = π∫y² dx",
+""
+],
+[
+"V = ∫πy dx",
+"Each slice is a disc of area πy²."
+],
+[
+"V = 2π∫y dx",
+"Use discs: πy² for each slice."
+],
+[
+"V = π∫x² dy",
+"That rotates about the y-axis."
+]
+],
+"k": 0,
+"h": "Each thin slice is a disc of radius y.",
+"sol": "V = π∫y² dx."
+},
+{
+"id": "AV-P1-003",
+"p": "P1",
+"sk": "ar",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the net area (the integral) of y = x − 2 from x = 0 to x = 4.</p>",
+"o": [
+[
+"0",
+""
+],
+[
+"4",
+"That is the total area. The parts above and below cancel in the integral."
+],
+[
+"8",
+"Subtract [x²/2 − 2x] at 0 from its value at 4."
+],
+[
+"−2",
+"[x²/2 − 2x] from 0 to 4 = 8 − 8."
+]
+],
+"k": 0,
+"h": "The part below the axis gives a negative integral.",
+"sol": "[x²/2 − 2x] from 0 to 4 = 0."
+},
+{
+"id": "AV-P1-004",
+"p": "P1",
+"sk": "vo",
+"d": 3,
+"dok": 2,
+"stem": "<p>The region under y = x from x = 0 to x = 3 is rotated about the x-axis. Find the volume.</p>",
+"o": [
+[
+"9π",
+""
+],
+[
+"27π",
+"π∫x² dx = π[x³/3] = 9π."
+],
+[
+"3π",
+"Square y before integrating."
+],
+[
+"9π/2",
+"π∫y dx is not the formula."
+]
+],
+"k": 0,
+"h": "V = π∫x² dx from 0 to 3.",
+"sol": "π × 27/3 = 9π (a cone)."
+},
+{
+"id": "AV-P1-005",
+"p": "P1",
+"sk": "bt",
+"d": 4,
+"dok": 3,
+"stem": "<p>Find the area enclosed between y = x² and y = x.</p>",
+"o": [
+[
+"1/6",
+""
+],
+[
+"1/2",
+"Subtract the area under y = x², 1/3."
+],
+[
+"1/3",
+"That is the area under y = x² alone."
+],
+[
+"5/6",
+"Subtract, don't add."
+]
+],
+"k": 0,
+"h": "They meet at x = 0 and 1; y = x is on top.",
+"sol": "∫(x − x²) dx from 0 to 1 = 1/2 − 1/3 = 1/6."
+},
+{
+"id": "AV-P1-006",
+"p": "P1",
+"sk": "vo",
+"d": 4,
+"dok": 3,
+"stem": "<p>The region under y = √x from x = 0 to x = 2 is rotated about the x-axis. Find the volume.</p>",
+"o": [
+[
+"2π",
+""
+],
+[
+"4π",
+"π∫x dx from 0 to 2 = π × 4/2."
+],
+[
+"π",
+"Use the upper limit 2: x²/2 = 2."
+],
+[
+"8π/3",
+"Square y = √x to get x, then integrate."
+]
+],
+"k": 0,
+"h": "y² = x.",
+"sol": "π[x²/2] from 0 to 2 = 2π."
+},
+{
+"id": "AV-P2A-001",
+"p": "A",
+"sk": "ar",
+"d": 3,
+"dok": 2,
+"stem": "<p>y = x² − 2x, from x = 0 to x = 3.</p><p>(a) Where does the curve cross the x-axis? (1 mark)<br>(b) Find the value of the integral from 0 to 3. (2 marks)<br>(c) Find the total area between the curve and the x-axis from 0 to 3. (3 marks)</p>",
+"h": [
+"x(x − 2) = 0.",
+"Find the area from 0 to 2 and from 2 to 3 separately, and add their sizes."
+],
+"c": [
+{
+"l": "(a) x-values",
+"t": "m",
+"f": [
+"smaller",
+"larger"
+],
+"a": [
+"0",
+"2"
+],
+"m": [
+"B1"
+],
+"sk": "ar"
+},
+{
+"l": "(b) Integral",
+"t": "v",
+"a": "0",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ar"
+},
+{
+"l": "(c) Total area",
+"t": "v",
+"a": "8/3",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "ar"
+}
+],
+"sol": "(a) 0 and 2. (b) [x³/3 − x²] from 0 to 3 = 9 − 9 = 0. (c) 0 to 2: −4/3; 2 to 3: 4/3. Total = 4/3 + 4/3 = 8/3."
+},
+{
+"id": "AV-P2A-002",
+"p": "A",
+"sk": "bt",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Find the x-coordinates where y = x² meets y = x + 2. (2 marks)<br>(b) Find the area enclosed between them. (4 marks)</p>",
+"h": [
+"x² − x − 2 = 0.",
+"Area = ∫(x + 2 − x²) dx from −1 to 2."
+],
+"c": [
+{
+"l": "(a) x-values",
+"t": "m",
+"f": [
+"smaller",
+"larger"
+],
+"a": [
+"-1",
+"2"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "bt"
+},
+{
+"l": "(b) Area",
+"t": "v",
+"a": "9/2",
+"m": [
+"M1",
+"M1",
+"A1",
+"A1"
+],
+"sk": "bt"
+}
+],
+"sol": "(a) (x − 2)(x + 1) = 0: x = −1, 2. (b) [x²/2 + 2x − x³/3] from −1 to 2 = 10/3 − (−7/6) = 9/2."
+},
+{
+"id": "AV-P2A-003",
+"p": "A",
+"sk": "vo",
+"d": 3,
+"dok": 2,
+"stem": "<p>The region under y = x² + 1 from x = 0 to x = 1 is rotated through 360° about the x-axis.</p><p>(a) Expand y². (2 marks)<br>(b) Find the volume as a multiple of π. (2 marks)<br>(c) Give the volume correct to 2 decimal places. (1 mark)<br>(d) Rotating y = (r/h)x from 0 to h about the x-axis gives which solid? (1 mark)</p>",
+"h": [
+"(x² + 1)² = x⁴ + 2x² + 1.",
+"V = π[x⁵/5 + 2x³/3 + x] from 0 to 1."
+],
+"c": [
+{
+"l": "(a) y² =",
+"t": "e",
+"a": "x^4+2x^2+1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "vo",
+"keys": [
+"x",
+"^",
+"+"
+]
+},
+{
+"l": "(b) Volume",
+"t": "v",
+"a": "28π/15",
+"m": [
+"M1",
+"A1"
+],
+"sk": "vo",
+"keys": [
+"π",
+"/"
+]
+},
+{
+"l": "(c) Volume",
+"t": "r",
+"lo": 5.86,
+"hi": 5.87,
+"m": [
+"B1"
+],
+"sk": "vo",
+"ex": "5.86"
+},
+{
+"l": "(d) Solid",
+"t": "c",
+"ch": [
+"A cone with volume ⅓πr²h",
+"A cylinder",
+"A sphere"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "vo"
+}
+],
+"sol": "(a) x⁴ + 2x² + 1. (b) π(1/5 + 2/3 + 1) = 28π/15. (c) 5.86. (d) A cone: π∫(r/h)²x² dx = ⅓πr²h."
+},
+{
+"id": "AV-P2B-001",
+"p": "B",
+"sk": "rt",
+"d": 4,
+"dok": 3,
+"stem": "<p>A particle moves with velocity v = 3t² − 12t + 9 m/s.</p><p>(a) When is it at rest? (2 marks)<br>(b) Find its displacement in the first 3 seconds. (2 marks)<br>(c) Find the distance it travels in the first 3 seconds. (2 marks)</p><p>A town's population grows at dP/dt = 150e^(0.02t) people a year, where t is in years.</p><p>(d) Find the increase in population over the first 10 years, to the nearest whole number. (3 marks)</p><p>The region between y = x², the y-axis and the line y = 9 is rotated about the y-axis.</p><p>(e) Which formula gives the volume? (1 mark)<br>(f) Find the volume as a multiple of π. (3 marks)</p>",
+"h": [
+"s = t³ − 6t² + 9t; it turns at t = 1.",
+"(f) x² = y, so V = π∫y dy from 0 to 9."
+],
+"c": [
+{
+"l": "(a) Times (s)",
+"t": "m",
+"f": [
+"first",
+"second"
+],
+"a": [
+"1",
+"3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "rt"
+},
+{
+"l": "(b) Displacement (m)",
+"t": "v",
+"a": "0",
+"m": [
+"M1",
+"A1"
+],
+"sk": "rt"
+},
+{
+"l": "(c) Distance (m)",
+"t": "v",
+"a": "8",
+"m": [
+"M1",
+"A1"
+],
+"sk": "rt"
+},
+{
+"l": "(d) Increase",
+"t": "r",
+"lo": 1660,
+"hi": 1661.5,
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "rt",
+"ex": "7,500(e^0.2 − 1) ≈ 1,661"
+},
+{
+"l": "(e) Formula",
+"t": "c",
+"ch": [
+"V = π∫x² dy",
+"V = π∫y² dx",
+"V = 2π∫y dx"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "vo"
+},
+{
+"l": "(f) Volume",
+"t": "v",
+"a": "81π/2",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "vo",
+"keys": [
+"π",
+"/"
+]
+}
+],
+"sol": "(a) 3(t − 1)(t − 3) = 0: t = 1, 3. (b) s(3) − s(0) = 27 − 54 + 27 = 0. (c) s(1) = 4, so 4 out and 4 back: 8 m. (d) [7,500e^(0.02t)] from 0 to 10 = 7,500(e^0.2 − 1) = 1,661. (e) π∫x² dy. (f) π[y²/2] from 0 to 9 = 81π/2."
+}
+]
+}

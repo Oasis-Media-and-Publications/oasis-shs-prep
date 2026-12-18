@@ -1,0 +1,464 @@
+{
+"id": "am-y2-c02",
+"subject": "am",
+"year": 2,
+"ch": 2,
+"title": "Binomial Expansion and Approximation",
+"prefix": "BE",
+"lo": "Expand (1 + x)ⁿ for positive integer n and use the expansion to approximate numbers",
+"book": "https://claude.ai/artifact/CZsAV6AkTYFq8mRkBuhEwc",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ex": "Expanding (1 + x)ⁿ",
+"co": "Coefficients and finding n",
+"ap": "Approximation"
+},
+"ideas": {
+"ex": [
+"(1 + x)ⁿ = 1 + ⁿC₁x + ⁿC₂x² + … + xⁿ. For (1 + ax)ⁿ, replace x by ax in every term, including its power.",
+"§2.1, Worked Examples 1 and 2"
+],
+"co": [
+"The term in xʳ of (a + bx)ⁿ is ⁿCᵣ aⁿ⁻ʳ bʳ xʳ. To find n, set the coefficient equal to the given value and solve.",
+"§2.1, Worked Examples 3 and 4"
+],
+"ap": [
+"Write the number as 1 + x with x small, expand, and add terms until they no longer change the decimal place you need.",
+"§2.2, Worked Examples 5 to 8; §2.3, Worked Examples 9 to 11"
+]
+},
+"q": [
+{
+"id": "BE-P1-001",
+"p": "P1",
+"sk": "ex",
+"d": 2,
+"dok": 1,
+"stem": "<p>How many terms are there in the expansion of (1 + x)⁷?</p>",
+"o": [
+[
+"8",
+""
+],
+[
+"7",
+"There is one more term than the power."
+],
+[
+"6",
+"Count the terms from x⁰ to x⁷."
+],
+[
+"14",
+"Each power of x from 0 to 7 appears once."
+]
+],
+"k": 0,
+"h": "The powers of x run from 0 to 7.",
+"sol": "Powers x⁰, x¹, …, x⁷ give 8 terms."
+},
+{
+"id": "BE-P1-002",
+"p": "P1",
+"sk": "co",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the coefficient of x² in the expansion of (1 + x)⁶.</p>",
+"o": [
+[
+"15",
+""
+],
+[
+"6",
+"6 is the coefficient of x."
+],
+[
+"20",
+"20 is the coefficient of x³."
+],
+[
+"30",
+"⁶C₂ = 6 × 5 ÷ 2."
+]
+],
+"k": 0,
+"h": "The coefficient of xʳ in (1 + x)ⁿ is ⁿCᵣ.",
+"sol": "⁶C₂ = 15."
+},
+{
+"id": "BE-P1-003",
+"p": "P1",
+"sk": "co",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the coefficient of x³ in the expansion of (1 − 2x)⁵.</p>",
+"o": [
+[
+"−80",
+""
+],
+[
+"80",
+"(−2)³ is negative."
+],
+[
+"−10",
+"Multiply ⁵C₃ by (−2)³, not by −1."
+],
+[
+"−40",
+"(−2)³ = −8, not −4."
+]
+],
+"k": 0,
+"h": "The x³ term is ⁵C₃(−2x)³.",
+"sol": "⁵C₃(−2)³ = 10 × (−8) = −80."
+},
+{
+"id": "BE-P1-004",
+"p": "P1",
+"sk": "ap",
+"d": 3,
+"dok": 2,
+"stem": "<p>Use the binomial expansion to evaluate (1.01)⁴ correct to 4 decimal places.</p>",
+"o": [
+[
+"1.0406",
+""
+],
+[
+"1.0400",
+"You used only two terms. Include the x² term, 6(0.01)² = 0.0006."
+],
+[
+"1.0410",
+"The x² term is 6 × 0.0001 = 0.0006."
+],
+[
+"1.4000",
+"Each term uses x = 0.01, not 0.1."
+]
+],
+"k": 0,
+"h": "Write 1.01 as 1 + 0.01 and expand (1 + x)⁴.",
+"sol": "1 + 4(0.01) + 6(0.01)² + 4(0.01)³ + … = 1 + 0.04 + 0.0006 + 0.000004 = 1.0406."
+},
+{
+"id": "BE-P1-005",
+"p": "P1",
+"sk": "co",
+"d": 4,
+"dok": 3,
+"stem": "<p>The coefficient of x² in the expansion of (1 + x)ⁿ is 45. Find n.</p>",
+"o": [
+[
+"10",
+""
+],
+[
+"9",
+"⁹C₂ = 36."
+],
+[
+"45",
+"45 is the coefficient, not n."
+],
+[
+"90",
+"Solve n(n − 1)/2 = 45."
+]
+],
+"k": 0,
+"h": "ⁿC₂ = n(n − 1)/2.",
+"sol": "n(n − 1)/2 = 45 gives n² − n − 90 = 0, (n − 10)(n + 9) = 0, so n = 10."
+},
+{
+"id": "BE-P1-006",
+"p": "P1",
+"sk": "ap",
+"d": 4,
+"dok": 3,
+"stem": "<p>A taxi bought for GH₵ 80,000 loses 5% of its value each year. Use the first three terms of the expansion of (1 − 0.05)³ to estimate its value after 3 years.</p>",
+"o": [
+[
+"GH₵ 68,600",
+""
+],
+[
+"GH₵ 68,000",
+"You used only two terms. Add 3(0.05)² = 0.0075."
+],
+[
+"GH₵ 72,000",
+"Three years of 5% is more than 10%."
+],
+[
+"GH₵ 92,600",
+"The value goes down, so use 1 − 0.05."
+]
+],
+"k": 0,
+"h": "(1 − 0.05)³ ≈ 1 − 3(0.05) + 3(0.05)².",
+"sol": "1 − 0.15 + 0.0075 = 0.8575, and 80,000 × 0.8575 = GH₵ 68,600."
+},
+{
+"id": "BE-P2A-001",
+"p": "A",
+"sk": "ex",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Find the first four terms of the expansion of (1 + 3x)⁵ in ascending powers of x. (3 marks)<br>(b) State the value of x you would use to find (1.03)⁵. (1 mark)<br>(c) Hence evaluate (1.03)⁵ correct to 4 decimal places. (2 marks)</p>",
+"h": [
+"The terms are ⁵Cᵣ(3x)ʳ for r = 0, 1, 2, 3.",
+"1 + 3x = 1.03 when 3x = 0.03."
+],
+"c": [
+{
+"l": "(a) Coefficients",
+"t": "m",
+"f": [
+"x",
+"x²",
+"x³"
+],
+"a": [
+"15",
+"90",
+"270"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "ex"
+},
+{
+"l": "(b) x",
+"t": "v",
+"a": "0.01",
+"m": [
+"B1"
+],
+"sk": "ap"
+},
+{
+"l": "(c) (1.03)⁵",
+"t": "v",
+"a": "1.1593",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+}
+],
+"sol": "(a) 1 + 5(3x) + 10(3x)² + 10(3x)³ = 1 + 15x + 90x² + 270x³. (b) 3x = 0.03, so x = 0.01. (c) 1 + 0.15 + 0.009 + 0.00027 = 1.15927 ≈ 1.1593."
+},
+{
+"id": "BE-P2A-002",
+"p": "A",
+"sk": "co",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Find the coefficient of x³ in the expansion of (2 + x)⁶. (2 marks)<br>(b) The coefficient of x² in the expansion of (1 + kx)⁵ is 40, where k &gt; 0. Find k. (2 marks)<br>(c) Hence find the coefficient of x³ in the expansion of (1 + kx)⁵. (2 marks)</p>",
+"h": [
+"The x³ term of (2 + x)⁶ is ⁶C₃ × 2³ × x³.",
+"The x² term of (1 + kx)⁵ is ⁵C₂k²x² = 10k²x²."
+],
+"c": [
+{
+"l": "(a) Coefficient of x³",
+"t": "v",
+"a": "160",
+"m": [
+"M1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(b) k",
+"t": "v",
+"a": "2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(c) Coefficient of x³",
+"t": "v",
+"a": "80",
+"m": [
+"M1",
+"A1"
+],
+"sk": "co",
+"ft": "10*(#1)^3"
+}
+],
+"sol": "(a) ⁶C₃ × 2³ = 20 × 8 = 160. (b) 10k² = 40, k² = 4, k = 2. (c) ⁵C₃k³ = 10 × 8 = 80."
+},
+{
+"id": "BE-P2A-003",
+"p": "A",
+"sk": "ap",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Write 0.98 in the form 1 − x. State x. (1 mark)<br>(b) Find the coefficients of x, x² and x³ in the expansion of (1 − x)⁶. (2 marks)<br>(c) Hence evaluate (0.98)⁶ correct to 4 decimal places. (2 marks)<br>(d) Are four terms enough for 4 decimal places? (1 mark)</p>",
+"h": [
+"(1 − x)⁶ = 1 − 6x + 15x² − 20x³ + …",
+"Put x = 0.02 and add the terms carefully, keeping track of signs."
+],
+"c": [
+{
+"l": "(a) x",
+"t": "v",
+"a": "0.02",
+"m": [
+"B1"
+],
+"sk": "ap"
+},
+{
+"l": "(b) Coefficients",
+"t": "m",
+"f": [
+"x",
+"x²",
+"x³"
+],
+"a": [
+"-6",
+"15",
+"-20"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "ex"
+},
+{
+"l": "(c) (0.98)⁶",
+"t": "v",
+"a": "0.8858",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(d) Enough terms?",
+"t": "c",
+"ch": [
+"Yes: the next term is about 0.0000024, too small to change the 4th decimal place",
+"No: the next term changes the 2nd decimal place",
+"No: all six terms are always needed"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "ap"
+}
+],
+"sol": "(a) x = 0.02. (b) −6, 15, −20. (c) 1 − 0.12 + 0.006 − 0.00016 = 0.88584 ≈ 0.8858. (d) Yes. The x⁴ term is 15(0.02)⁴ = 0.0000024."
+},
+{
+"id": "BE-P2B-001",
+"p": "B",
+"sk": "ap",
+"d": 4,
+"dok": 3,
+"stem": "<p>(a) Find the first four terms of the expansion of (1 + x/2)⁸ in ascending powers of x. (4 marks)<br>(b) Use your expansion to evaluate (1.005)⁸ correct to 5 decimal places. State the value of x you use. (3 marks)<br>(c) A susu group invests GH₵ 5,000 at 2% interest a month, compounded monthly. Use the first three terms of the expansion of (1 + 0.02)¹² to estimate the amount after 12 months. (3 marks)<br>(d) Find the exact amount after 12 months, to the nearest pesewa. (1 mark)<br>(e) Find the percentage error in your estimate, correct to 2 decimal places. (2 marks)</p>",
+"h": [
+"The x² term is ⁸C₂(x/2)² = 28x²/4.",
+"(1.02)¹² ≈ 1 + 12(0.02) + 66(0.02)²."
+],
+"c": [
+{
+"l": "(a) Coefficients",
+"t": "m",
+"f": [
+"x",
+"x²",
+"x³"
+],
+"a": [
+"4",
+"7",
+"7"
+],
+"m": [
+"M1",
+"A1",
+"A1",
+"A1"
+],
+"sk": "ex"
+},
+{
+"l": "(b) x",
+"t": "v",
+"a": "0.01",
+"m": [
+"B1"
+],
+"sk": "ap"
+},
+{
+"l": "(b) (1.005)⁸",
+"t": "v",
+"a": "1.04071",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(c) Estimated amount (GH₵)",
+"t": "v",
+"a": "6332",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(d) Exact amount (GH₵)",
+"t": "r",
+"lo": 6341.15,
+"hi": 6341.25,
+"m": [
+"B1"
+],
+"sk": "ap"
+},
+{
+"l": "(e) Percentage error",
+"t": "r",
+"lo": 0.14,
+"hi": 0.15,
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+}
+],
+"sol": "(a) 1 + 8(x/2) + 28(x/2)² + 56(x/2)³ = 1 + 4x + 7x² + 7x³. (b) x/2 = 0.005, so x = 0.01: 1 + 0.04 + 0.0007 + 0.000007 = 1.040707 ≈ 1.04071. (c) 1 + 0.24 + 66(0.0004) = 1.2664, and 5,000 × 1.2664 = GH₵ 6,332. (d) 5,000 × 1.02¹² = GH₵ 6,341.21. (e) (6,341.21 − 6,332)/6,341.21 × 100 = 0.15%. The estimate is low because the terms left out are all positive."
+}
+]
+}

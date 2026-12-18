@@ -1,0 +1,556 @@
+{
+"id": "am-y2-c09",
+"subject": "am",
+"year": 2,
+"ch": 9,
+"title": "Correlation",
+"prefix": "CO",
+"lo": "Describe correlation, calculate Pearson's and Spearman's coefficients, and find the regression line",
+"book": "https://claude.ai/artifact/P8WgsuWcyLMXEbV9XMSVtg",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ty": "Types of correlation",
+"pr": "Pearson's correlation coefficient",
+"rg": "The regression line",
+"sp": "Spearman's rank correlation"
+},
+"ideas": {
+"ty": [
+"Positive: both rise together. Negative: one rises as the other falls. Correlation alone never proves that one causes the other.",
+"§9.1, Worked Example 1; Correlation is not causation"
+],
+"pr": [
+"Sxy = Σxy − ΣxΣy/n, Sxx = Σx² − (Σx)²/n, Syy likewise. r = Sxy/√(Sxx Syy), between −1 and 1.",
+"§9.2, Worked Examples 2 and 3"
+],
+"rg": [
+"The regression line of y on x is y = a + bx with b = Sxy/Sxx and a = ȳ − b x̄. It passes through (x̄, ȳ). Only predict inside the range of the data.",
+"§9.3, Worked Examples 4 and 5"
+],
+"sp": [
+"Rank both sets, find each difference d, then rₛ = 1 − 6Σd²/(n(n² − 1)).",
+"§9.4, Worked Examples 6 and 7"
+]
+},
+"q": [
+{
+"id": "CO-P1-001",
+"p": "P1",
+"sk": "ty",
+"d": 2,
+"dok": 1,
+"stem": "<p>What type of correlation would you expect between the age of a car and its value?</p>",
+"o": [
+[
+"Negative",
+""
+],
+[
+"Positive",
+"As the age goes up, the value goes down."
+],
+[
+"None",
+"There is a clear link: older cars are usually worth less."
+],
+[
+"Perfect positive",
+"The value falls as age rises."
+]
+],
+"k": 0,
+"h": "As one goes up, what happens to the other?",
+"sol": "Older cars are usually worth less, so the correlation is negative."
+},
+{
+"id": "CO-P1-002",
+"p": "P1",
+"sk": "sp",
+"d": 2,
+"dok": 1,
+"stem": "<p>For 5 pairs of ranks, Σd² = 0. Find Spearman's rank correlation coefficient.</p>",
+"o": [
+[
+"1",
+""
+],
+[
+"0",
+"rₛ = 1 − 0 = 1."
+],
+[
+"−1",
+"−1 means the ranks are exactly reversed."
+],
+[
+"5",
+"rₛ always lies between −1 and 1."
+]
+],
+"k": 0,
+"h": "rₛ = 1 − 6Σd²/(n(n² − 1)).",
+"sol": "Σd² = 0 means the ranks agree exactly, so rₛ = 1."
+},
+{
+"id": "CO-P1-003",
+"p": "P1",
+"sk": "pr",
+"d": 3,
+"dok": 2,
+"stem": "<p>Which describes a correlation coefficient of r = −0.95?</p>",
+"o": [
+[
+"Strong negative correlation",
+""
+],
+[
+"Weak negative correlation",
+"−0.95 is close to −1, so it is strong."
+],
+[
+"Strong positive correlation",
+"The sign shows the direction: negative."
+],
+[
+"No correlation",
+"r near 0 means no correlation."
+]
+],
+"k": 0,
+"h": "The sign gives the direction and the size gives the strength.",
+"sol": "r is close to −1, so the correlation is strong and negative."
+},
+{
+"id": "CO-P1-004",
+"p": "P1",
+"sk": "rg",
+"d": 3,
+"dok": 2,
+"stem": "<p>The regression line of y on x is y = 3 + 2x, and x̄ = 5. Find ȳ.</p>",
+"o": [
+[
+"13",
+""
+],
+[
+"10",
+"Add the intercept 3."
+],
+[
+"5",
+"5 is x̄."
+],
+[
+"3",
+"3 is the intercept."
+]
+],
+"k": 0,
+"h": "The regression line passes through (x̄, ȳ).",
+"sol": "ȳ = 3 + 2(5) = 13."
+},
+{
+"id": "CO-P1-005",
+"p": "P1",
+"sk": "sp",
+"d": 4,
+"dok": 3,
+"stem": "<p>For 6 pairs of ranks, Σd² = 14. Find Spearman's rank correlation coefficient.</p>",
+"o": [
+[
+"0.6",
+""
+],
+[
+"0.4",
+"That is 6Σd²/(n(n² − 1)). Subtract it from 1."
+],
+[
+"0.92",
+"Use n(n² − 1) = 6 × 35 = 210."
+],
+[
+"−0.6",
+"The ranks mostly agree, so rₛ is positive."
+]
+],
+"k": 0,
+"h": "n(n² − 1) = 6 × 35 = 210.",
+"sol": "rₛ = 1 − 6(14)/210 = 1 − 0.4 = 0.6."
+},
+{
+"id": "CO-P1-006",
+"p": "P1",
+"sk": "pr",
+"d": 4,
+"dok": 3,
+"stem": "<p>For 5 pairs, Σx = 10, Σy = 20, Σxy = 48, Σx² = 30 and Σy² = 90. Find Pearson's correlation coefficient r.</p>",
+"o": [
+[
+"0.8",
+""
+],
+[
+"0.08",
+"Sxy = 48 − (10)(20)/5 = 8, not 0.8."
+],
+[
+"0.64",
+"0.64 is r². Take the square root of Sxx Syy, not of the answer."
+],
+[
+"1.25",
+"r can never be more than 1."
+]
+],
+"k": 0,
+"h": "r = Sxy/√(Sxx Syy).",
+"sol": "Sxy = 48 − 40 = 8, Sxx = 30 − 20 = 10, Syy = 90 − 80 = 10, so r = 8/10 = 0.8."
+},
+{
+"id": "CO-P2A-001",
+"p": "A",
+"sk": "rg",
+"d": 3,
+"dok": 2,
+"stem": "<p>The table shows x and y for five shops.</p><div class=\"tbl\"><table class=\"ct\"><tr><th>x</th><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td></tr><tr><th>y</th><td>5</td><td>9</td><td>10</td><td>14</td><td>17</td></tr></table></div><p>(a) Find x̄ and ȳ. (1 mark)<br>(b) Find Sxy and Sxx, given Σxy = 388 and Σx² = 220. (2 marks)<br>(c) Find the regression line of y on x, y = a + bx. (2 marks)<br>(d) Estimate y when x = 7. (1 mark)</p>",
+"h": [
+"Sxy = Σxy − (Σx)(Σy)/n and Sxx = Σx² − (Σx)²/n.",
+"b = Sxy/Sxx and a = ȳ − b x̄."
+],
+"c": [
+{
+"l": "(a) Means",
+"t": "m",
+"f": [
+"x̄",
+"ȳ"
+],
+"a": [
+"6",
+"11"
+],
+"m": [
+"B1"
+],
+"sk": "rg"
+},
+{
+"l": "(b) Values",
+"t": "m",
+"f": [
+"Sxy",
+"Sxx"
+],
+"a": [
+"58",
+"40"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "rg"
+},
+{
+"l": "(c) Line",
+"t": "m",
+"f": [
+"b",
+"a"
+],
+"a": [
+"1.45",
+"2.3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "rg"
+},
+{
+"l": "(d) Estimate",
+"t": "v",
+"a": "12.45",
+"m": [
+"B1"
+],
+"sk": "rg",
+"ft": "#2.1+7*#2.0"
+}
+],
+"sol": "(a) x̄ = 30/5 = 6, ȳ = 55/5 = 11. (b) Sxy = 388 − 330 = 58, Sxx = 220 − 180 = 40. (c) b = 58/40 = 1.45, a = 11 − 1.45(6) = 2.3, so y = 2.3 + 1.45x. (d) 2.3 + 1.45(7) = 12.45."
+},
+{
+"id": "CO-P2A-002",
+"p": "A",
+"sk": "sp",
+"d": 3,
+"dok": 2,
+"stem": "<p>Two judges ranked six dancers at a school cultural festival.</p><div class=\"tbl\"><table class=\"ct\"><tr><th>Dancer</th><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td></tr><tr><th>Judge 1</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th>Judge 2</th><td>2</td><td>1</td><td>4</td><td>3</td><td>6</td><td>5</td></tr></table></div><p>(a) Find Σd². (2 marks)<br>(b) Find Spearman's rank correlation coefficient, correct to 2 decimal places. (2 marks)<br>(c) Interpret your answer. (1 mark)<br>(d) Why is Spearman's coefficient suitable here? (1 mark)</p>",
+"h": [
+"Every difference d is 1 or −1.",
+"rₛ = 1 − 6Σd²/(n(n² − 1)) with n = 6."
+],
+"c": [
+{
+"l": "(a) Σd²",
+"t": "v",
+"a": "6",
+"m": [
+"M1",
+"A1"
+],
+"sk": "sp"
+},
+{
+"l": "(b) rₛ",
+"t": "r",
+"lo": 0.825,
+"hi": 0.835,
+"m": [
+"M1",
+"A1"
+],
+"sk": "sp",
+"ex": "0.83"
+},
+{
+"l": "(c) Interpretation",
+"t": "c",
+"ch": [
+"The judges agree strongly",
+"The judges strongly disagree",
+"There is no agreement"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "sp"
+},
+{
+"l": "(d) Reason",
+"t": "c",
+"ch": [
+"The data are ranks, not measurements",
+"Spearman's coefficient is always larger",
+"There are more than five pairs"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "sp"
+}
+],
+"sol": "(a) d = −1, 1, −1, 1, −1, 1, so Σd² = 6. (b) rₛ = 1 − 36/210 = 0.83. (c) Strong positive agreement. (d) The judges give ranks, so a rank coefficient is the natural choice."
+},
+{
+"id": "CO-P2A-003",
+"p": "A",
+"sk": "ty",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) State the likely type of correlation for each pair. (3 marks)<br>(b) For a set of data, Sxy = −9, Sxx = 10 and Syy = 10. Find r. (2 marks)<br>(c) Towns with more churches have more crimes. What does this show? (1 mark)</p>",
+"h": [
+"Ask: as one goes up, does the other go up, go down, or neither?",
+"r = Sxy/√(Sxx Syy)."
+],
+"c": [
+{
+"l": "(a) Rainfall and maize yield",
+"t": "c",
+"ch": [
+"Positive",
+"Negative",
+"None"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "ty"
+},
+{
+"l": "(a) Height above sea level and air temperature",
+"t": "c",
+"ch": [
+"Positive",
+"Negative",
+"None"
+],
+"a": 1,
+"m": [
+"B1"
+],
+"sk": "ty"
+},
+{
+"l": "(a) Shoe size and mathematics mark",
+"t": "c",
+"ch": [
+"Positive",
+"Negative",
+"None"
+],
+"a": 2,
+"m": [
+"B1"
+],
+"sk": "ty"
+},
+{
+"l": "(b) r",
+"t": "v",
+"a": "-0.9",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr"
+},
+{
+"l": "(c) Conclusion",
+"t": "c",
+"ch": [
+"Correlation is not causation: both grow with the size of the town",
+"Churches cause crime",
+"The data must be wrong"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "ty"
+}
+],
+"sol": "(a) Positive; negative; none. (b) r = −9/√100 = −0.9. (c) Both numbers rise with population, so the link does not show that one causes the other."
+},
+{
+"id": "CO-P2B-001",
+"p": "B",
+"sk": "rg",
+"d": 4,
+"dok": 3,
+"stem": "<p>Six students recorded the hours of extra classes they attended each week (x) and their quiz scores (y).</p><div class=\"tbl\"><table class=\"ct\"><tr><th>x</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th>y</th><td>4</td><td>6</td><td>7</td><td>10</td><td>11</td><td>13</td></tr></table></div><p>(a) Describe the scatter diagram. (1 mark)<br>(b) Find Σxy and Σx². (2 marks)<br>(c) Given Σy² = 491, find Sxy, Sxx and Syy. (3 marks)<br>(d) Find r, correct to 3 decimal places. (2 marks)<br>(e) Find the regression line of y on x. (2 marks)<br>(f) Estimate the score of a student who attends 4.5 hours. (2 marks)<br>(g) Why is it unwise to estimate the score for 20 hours? (1 mark)</p>",
+"h": [
+"Σx = 21 and Σy = 51.",
+"b = Sxy/Sxx, a = ȳ − b x̄ with x̄ = 3.5, ȳ = 8.5."
+],
+"c": [
+{
+"l": "(a) Scatter diagram",
+"t": "c",
+"ch": [
+"The points lie close to a line sloping upwards",
+"The points lie close to a line sloping downwards",
+"The points show no pattern"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "ty"
+},
+{
+"l": "(b) Totals",
+"t": "m",
+"f": [
+"Σxy",
+"Σx²"
+],
+"a": [
+"210",
+"91"
+],
+"m": [
+"B1",
+"B1"
+],
+"sk": "pr"
+},
+{
+"l": "(c) Values",
+"t": "m",
+"f": [
+"Sxy",
+"Sxx",
+"Syy"
+],
+"a": [
+"31.5",
+"17.5",
+"57.5"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "pr"
+},
+{
+"l": "(d) r",
+"t": "r",
+"lo": 0.99,
+"hi": 0.995,
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr",
+"ex": "0.993"
+},
+{
+"l": "(e) Line",
+"t": "m",
+"f": [
+"b",
+"a"
+],
+"a": [
+"1.8",
+"2.2"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "rg"
+},
+{
+"l": "(f) Estimate",
+"t": "v",
+"a": "10.3",
+"m": [
+"M1",
+"A1"
+],
+"sk": "rg",
+"ft": "#4.1+4.5*#4.0"
+},
+{
+"l": "(g) Reason",
+"t": "c",
+"ch": [
+"20 hours is far outside the data, so it is extrapolation",
+"The correlation is too weak",
+"The line has a negative gradient"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "rg"
+}
+],
+"sol": "(a) Strong positive. (b) Σxy = 4 + 12 + 21 + 40 + 55 + 78 = 210; Σx² = 91. (c) Sxy = 210 − 21(51)/6 = 31.5; Sxx = 91 − 73.5 = 17.5; Syy = 491 − 433.5 = 57.5. (d) r = 31.5/√(17.5 × 57.5) = 0.993. (e) b = 1.8, a = 8.5 − 1.8(3.5) = 2.2: y = 2.2 + 1.8x. (f) 2.2 + 8.1 = 10.3. (g) The data only cover 1 to 6 hours."
+}
+]
+}

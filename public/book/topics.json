@@ -1,0 +1,3349 @@
+{
+ "subject": "Additional Mathematics",
+ "version": "2026-12-18",
+ "note": "Shared topic map for the online textbook and the question bank. Key = chapter id (book y1-c02 = bank am-y1-c02). Sections are book section numbers; bankSkills map bank skill keys to book sections via the bank ideas references.",
+ "chapters": [
+  {
+   "id": "y1-c01",
+   "bankId": "am-y1-c01",
+   "year": 1,
+   "chapter": 1,
+   "title": "Binary Operations",
+   "strand": "Modelling with Algebra",
+   "outcome": "1.1.1.LO.1: Solve problems involving properties of binary operations",
+   "outcomeCode": "1.1.1.LO.1",
+   "sections": [
+    {
+     "n": "1.1",
+     "title": "What is a binary operation?"
+    },
+    {
+     "n": "1.2",
+     "title": "Cayley tables"
+    },
+    {
+     "n": "1.3",
+     "title": "Properties of binary operations"
+    },
+    {
+     "n": "1.4",
+     "title": "Identity and inverse elements"
+    },
+    {
+     "n": "1.5",
+     "title": "Binary operations in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ev",
+     "name": "Evaluating operations",
+     "sections": [
+      "1.1"
+     ],
+     "questions": [
+      "BO-P1-001"
+     ]
+    },
+    {
+     "key": "ct",
+     "name": "Cayley tables",
+     "sections": [
+      "1.2"
+     ],
+     "questions": [
+      "BO-P2A-002",
+      "BO-P2B-002"
+     ]
+    },
+    {
+     "key": "pr",
+     "name": "Properties (closure, commutative, associative, distributive)",
+     "sections": [
+      "1.3"
+     ],
+     "questions": [
+      "BO-P1-004",
+      "BO-P1-005",
+      "BO-P2A-003",
+      "BO-P2B-001"
+     ]
+    },
+    {
+     "key": "id",
+     "name": "Identity and inverse",
+     "sections": [
+      "1.4"
+     ],
+     "questions": [
+      "BO-P1-002",
+      "BO-P1-003",
+      "BO-P2A-001"
+     ]
+    },
+    {
+     "key": "so",
+     "name": "Solving equations",
+     "sections": [
+      "1.1",
+      "1.4"
+     ],
+     "questions": [
+      "BO-P1-006"
+     ]
+    }
+   ],
+   "bankQuestions": 11,
+   "firstQuestion": "BO-P1-001",
+   "bookDoc": "https://claude.ai/artifact/XJ6YAh5ia5it8Jaxp442gf"
+  },
+  {
+   "id": "y1-c02",
+   "bankId": "am-y1-c02",
+   "year": 1,
+   "chapter": 2,
+   "title": "Sets",
+   "strand": "Modelling with Algebra",
+   "outcome": "1.1.1.LO.2: Model and solve real-life problems on sets",
+   "outcomeCode": "1.1.1.LO.2",
+   "sections": [
+    {
+     "n": "2.1",
+     "title": "Sets, notation and types of sets"
+    },
+    {
+     "n": "2.2",
+     "title": "Operations on sets"
+    },
+    {
+     "n": "2.3",
+     "title": "Venn diagrams with two sets"
+    },
+    {
+     "n": "2.4",
+     "title": "Venn diagrams with three sets"
+    },
+    {
+     "n": "2.5",
+     "title": "Sets in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "no",
+     "name": "Notation, subsets and types of sets",
+     "sections": [
+      "2.1"
+     ],
+     "questions": [
+      "ST-P1-001",
+      "ST-P1-002"
+     ]
+    },
+    {
+     "key": "op",
+     "name": "Operations on sets",
+     "sections": [
+      "2.2"
+     ],
+     "questions": [
+      "ST-P1-003",
+      "ST-P1-004",
+      "ST-P2A-002"
+     ]
+    },
+    {
+     "key": "v2",
+     "name": "Venn diagrams with two sets",
+     "sections": [
+      "2.3"
+     ],
+     "questions": [
+      "ST-P1-005",
+      "ST-P2A-001"
+     ]
+    },
+    {
+     "key": "v3",
+     "name": "Venn diagrams with three sets",
+     "sections": [
+      "2.4"
+     ],
+     "questions": [
+      "ST-P1-006",
+      "ST-P2A-003",
+      "ST-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "ST-P1-001",
+   "bookDoc": "https://claude.ai/artifact/7T8LjuSvRLVVKUc9mck88B"
+  },
+  {
+   "id": "y1-c03",
+   "bankId": "am-y1-c03",
+   "year": 1,
+   "chapter": 3,
+   "title": "Binomial Theorem",
+   "strand": "Modelling with Algebra",
+   "outcome": "1.1.1.LO.3: Expand binomials with positive integral indices and simplify coefficients",
+   "outcomeCode": "1.1.1.LO.3",
+   "sections": [
+    {
+     "n": "3.1",
+     "title": "Expanding small powers and Pascal's triangle"
+    },
+    {
+     "n": "3.2",
+     "title": "Factorials and combinations"
+    },
+    {
+     "n": "3.3",
+     "title": "The binomial theorem"
+    },
+    {
+     "n": "3.4",
+     "title": "Particular terms, coefficients and approximations"
+    },
+    {
+     "n": "3.5",
+     "title": "The binomial theorem in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "pa",
+     "name": "Pascal's triangle and small powers",
+     "sections": [
+      "3.1"
+     ],
+     "questions": [
+      "BT-P1-002"
+     ]
+    },
+    {
+     "key": "nc",
+     "name": "Factorials and combinations",
+     "sections": [
+      "3.2"
+     ],
+     "questions": [
+      "BT-P1-001"
+     ]
+    },
+    {
+     "key": "ex",
+     "name": "Full expansions",
+     "sections": [
+      "3.3"
+     ],
+     "questions": [
+      "BT-P1-005",
+      "BT-P2A-001"
+     ]
+    },
+    {
+     "key": "pt",
+     "name": "Particular terms and coefficients",
+     "sections": [
+      "3.4"
+     ],
+     "questions": [
+      "BT-P1-003",
+      "BT-P1-004",
+      "BT-P2A-002",
+      "BT-P2B-001"
+     ]
+    },
+    {
+     "key": "ap",
+     "name": "Approximations",
+     "sections": [
+      "3.4"
+     ],
+     "questions": [
+      "BT-P1-006"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "BT-P1-001",
+   "bookDoc": "https://claude.ai/artifact/8m1xDn7KrFVoyjyivkViky"
+  },
+  {
+   "id": "y1-c04",
+   "bankId": "am-y1-c04",
+   "year": 1,
+   "chapter": 4,
+   "title": "Surds",
+   "strand": "Modelling with Algebra",
+   "outcome": "1.1.1.LO.4: Perform basic operations on surds",
+   "outcomeCode": "1.1.1.LO.4",
+   "sections": [
+    {
+     "n": "4.1",
+     "title": "What is a surd?"
+    },
+    {
+     "n": "4.2",
+     "title": "Adding, subtracting and multiplying surds"
+    },
+    {
+     "n": "4.3",
+     "title": "Rationalising the denominator"
+    },
+    {
+     "n": "4.4",
+     "title": "Surds in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "si",
+     "name": "Simplifying surds",
+     "sections": [
+      "4.1"
+     ],
+     "questions": [
+      "SU-P1-001"
+     ]
+    },
+    {
+     "key": "as",
+     "name": "Adding, subtracting and multiplying surds",
+     "sections": [
+      "4.2"
+     ],
+     "questions": [
+      "SU-P1-002",
+      "SU-P1-003",
+      "SU-P1-006",
+      "SU-P2A-002"
+     ]
+    },
+    {
+     "key": "ra",
+     "name": "Rationalising the denominator",
+     "sections": [
+      "4.3"
+     ],
+     "questions": [
+      "SU-P1-004",
+      "SU-P1-005",
+      "SU-P2A-001",
+      "SU-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "SU-P1-001",
+   "bookDoc": "https://claude.ai/artifact/VKEQopYoxVLzPAorMvnH3L"
+  },
+  {
+   "id": "y1-c05",
+   "bankId": "am-y1-c05",
+   "year": 1,
+   "chapter": 5,
+   "title": "Indices and Logarithms",
+   "strand": "Modelling with Algebra",
+   "outcome": "1.1.1.LO.4: Solve simple indicial and logarithmic equations",
+   "outcomeCode": "1.1.1.LO.4",
+   "sections": [
+    {
+     "n": "5.1",
+     "title": "Laws of indices"
+    },
+    {
+     "n": "5.2",
+     "title": "Indicial equations"
+    },
+    {
+     "n": "5.3",
+     "title": "Logarithms"
+    },
+    {
+     "n": "5.4",
+     "title": "Logarithmic equations"
+    },
+    {
+     "n": "5.5",
+     "title": "Indices and logarithms in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "li",
+     "name": "Laws of indices",
+     "sections": [
+      "5.1"
+     ],
+     "questions": [
+      "IL-P1-001",
+      "IL-P1-002"
+     ]
+    },
+    {
+     "key": "ie",
+     "name": "Indicial equations",
+     "sections": [
+      "5.2"
+     ],
+     "questions": [
+      "IL-P1-003",
+      "IL-P2A-001"
+     ]
+    },
+    {
+     "key": "lg",
+     "name": "Laws of logarithms",
+     "sections": [
+      "5.3"
+     ],
+     "questions": [
+      "IL-P1-004",
+      "IL-P1-005",
+      "IL-P2A-002"
+     ]
+    },
+    {
+     "key": "le",
+     "name": "Logarithmic equations",
+     "sections": [
+      "5.4"
+     ],
+     "questions": [
+      "IL-P1-006",
+      "IL-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "IL-P1-001",
+   "bookDoc": "https://claude.ai/artifact/JLKwwvYkBxwj91Md4xjCed"
+  },
+  {
+   "id": "y1-c06",
+   "bankId": "am-y1-c06",
+   "year": 1,
+   "chapter": 6,
+   "title": "Sequences",
+   "strand": "Modelling with Algebra",
+   "outcome": "Sub-strand 2, outcome 1: Analyse patterns and predict terms of sequences",
+   "outcomeCode": "Sub-strand 2, outcome 1",
+   "sections": [
+    {
+     "n": "6.1",
+     "title": "Sequences and the nth term"
+    },
+    {
+     "n": "6.2",
+     "title": "Arithmetic progressions"
+    },
+    {
+     "n": "6.3",
+     "title": "Geometric progressions"
+    },
+    {
+     "n": "6.4",
+     "title": "Sequences in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "nt",
+     "name": "Patterns and the nth term",
+     "sections": [
+      "6.1"
+     ],
+     "questions": [
+      "SQ-P1-001",
+      "SQ-P1-002"
+     ]
+    },
+    {
+     "key": "ap",
+     "name": "Arithmetic progressions",
+     "sections": [
+      "6.2"
+     ],
+     "questions": [
+      "SQ-P1-003",
+      "SQ-P1-004",
+      "SQ-P2A-001"
+     ]
+    },
+    {
+     "key": "gp",
+     "name": "Geometric progressions",
+     "sections": [
+      "6.3"
+     ],
+     "questions": [
+      "SQ-P1-005",
+      "SQ-P1-006",
+      "SQ-P2A-002",
+      "SQ-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "SQ-P1-001",
+   "bookDoc": "https://claude.ai/artifact/DftRW7VVL8CWu1knvYFWXv"
+  },
+  {
+   "id": "y1-c07",
+   "bankId": "am-y1-c07",
+   "year": 1,
+   "chapter": 7,
+   "title": "Relations and Functions",
+   "strand": "Modelling with Algebra",
+   "outcome": "Sub-strand 2, outcomes 2 and 3: Relations, domain and range; one-to-one, onto, inverse and composite functions",
+   "outcomeCode": "Sub-strand 2, outcomes 2 and 3",
+   "sections": [
+    {
+     "n": "7.1",
+     "title": "Relations and functions"
+    },
+    {
+     "n": "7.2",
+     "title": "Domain, codomain and range"
+    },
+    {
+     "n": "7.3",
+     "title": "One-to-one and onto functions"
+    },
+    {
+     "n": "7.4",
+     "title": "Composite and inverse functions"
+    },
+    {
+     "n": "7.5",
+     "title": "Functions in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "rf",
+     "name": "Relations and functions",
+     "sections": [
+      "7.1"
+     ],
+     "questions": [
+      "RF-P1-001"
+     ]
+    },
+    {
+     "key": "dr",
+     "name": "Domain and range",
+     "sections": [
+      "7.2"
+     ],
+     "questions": [
+      "RF-P1-002",
+      "RF-P1-003",
+      "RF-P2A-002"
+     ]
+    },
+    {
+     "key": "oo",
+     "name": "One-to-one and onto functions",
+     "sections": [
+      "7.3"
+     ],
+     "questions": [
+      "RF-P1-006"
+     ]
+    },
+    {
+     "key": "ci",
+     "name": "Composite and inverse functions",
+     "sections": [
+      "7.4"
+     ],
+     "questions": [
+      "RF-P1-004",
+      "RF-P1-005",
+      "RF-P2A-001",
+      "RF-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "RF-P1-001",
+   "bookDoc": "https://claude.ai/artifact/PMEuEfDHg2CfPP9p15spS7"
+  },
+  {
+   "id": "y1-c08",
+   "bankId": "am-y1-c08",
+   "year": 1,
+   "chapter": 8,
+   "title": "Linear and Quadratic Graphs",
+   "strand": "Modelling with Algebra",
+   "outcome": "Sub-strand 2, outcomes 4 and 5: Linear and quadratic graphs; three equations in three unknowns",
+   "outcomeCode": "Sub-strand 2, outcomes 4 and 5",
+   "sections": [
+    {
+     "n": "8.1",
+     "title": "Linear functions"
+    },
+    {
+     "n": "8.2",
+     "title": "Quadratic functions"
+    },
+    {
+     "n": "8.3",
+     "title": "Three linear equations in three unknowns"
+    },
+    {
+     "n": "8.4",
+     "title": "Graphs in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "lf",
+     "name": "Linear functions",
+     "sections": [
+      "8.1"
+     ],
+     "questions": [
+      "LQ-P1-001",
+      "LQ-P1-002"
+     ]
+    },
+    {
+     "key": "qf",
+     "name": "Quadratic functions",
+     "sections": [
+      "8.2"
+     ],
+     "questions": [
+      "LQ-P1-003",
+      "LQ-P1-004",
+      "LQ-P1-005",
+      "LQ-P2A-001",
+      "LQ-P2B-001"
+     ]
+    },
+    {
+     "key": "te",
+     "name": "Three equations in three unknowns",
+     "sections": [
+      "8.3"
+     ],
+     "questions": [
+      "LQ-P1-006",
+      "LQ-P2A-002"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "LQ-P1-001",
+   "bookDoc": "https://claude.ai/artifact/DafirmqHjUjaVfqadEx2na"
+  },
+  {
+   "id": "y1-c09",
+   "bankId": "am-y1-c09",
+   "year": 1,
+   "chapter": 9,
+   "title": "Polynomials",
+   "strand": "Modelling with Algebra",
+   "outcome": "Sub-strand 2, outcome 6: Manipulate and graph polynomial functions",
+   "outcomeCode": "Sub-strand 2, outcome 6",
+   "sections": [
+    {
+     "n": "9.1",
+     "title": "Quadratic equations and their roots"
+    },
+    {
+     "n": "9.2",
+     "title": "Dividing polynomials: the remainder and factor theorems"
+    },
+    {
+     "n": "9.3",
+     "title": "Graphs of cubic functions"
+    },
+    {
+     "n": "9.4",
+     "title": "Real-life applications"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "qr",
+     "name": "Roots of quadratic equations",
+     "sections": [
+      "9.1"
+     ],
+     "questions": [
+      "PO-P1-001",
+      "PO-P1-002",
+      "PO-P1-006",
+      "PO-P2A-002"
+     ]
+    },
+    {
+     "key": "rt",
+     "name": "Remainder and factor theorems",
+     "sections": [
+      "9.2"
+     ],
+     "questions": [
+      "PO-P1-003",
+      "PO-P1-004",
+      "PO-P2A-001"
+     ]
+    },
+    {
+     "key": "cg",
+     "name": "Cubic graphs and applications",
+     "sections": [
+      "9.3",
+      "9.4"
+     ],
+     "questions": [
+      "PO-P1-005",
+      "PO-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "PO-P1-001",
+   "bookDoc": "https://claude.ai/artifact/Y3QMPS9gXpDWz4Wqtr4CuP"
+  },
+  {
+   "id": "y1-c10",
+   "bankId": "am-y1-c10",
+   "year": 1,
+   "chapter": 10,
+   "title": "Rational Functions and Partial Fractions",
+   "strand": "Modelling with Algebra",
+   "outcome": "Sub-strand 2: Work with rational functions (domain, zeros) and resolve them into partial fractions",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "10.1",
+     "title": "Rational functions"
+    },
+    {
+     "n": "10.2",
+     "title": "Partial fractions"
+    },
+    {
+     "n": "10.3",
+     "title": "Applications"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "rn",
+     "name": "Rational functions",
+     "sections": [
+      "10.1"
+     ],
+     "questions": [
+      "RP-P1-001",
+      "RP-P1-002",
+      "RP-P1-005"
+     ]
+    },
+    {
+     "key": "pf",
+     "name": "Partial fractions",
+     "sections": [
+      "10.2"
+     ],
+     "questions": [
+      "RP-P1-003",
+      "RP-P1-004",
+      "RP-P2A-001",
+      "RP-P2A-002"
+     ]
+    },
+    {
+     "key": "ap",
+     "name": "Applications",
+     "sections": [
+      "10.3"
+     ],
+     "questions": [
+      "RP-P1-006",
+      "RP-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "RP-P1-001",
+   "bookDoc": "https://claude.ai/artifact/XB9QCYgrwdA63at1ZBMyGS"
+  },
+  {
+   "id": "y1-c11",
+   "bankId": "am-y1-c11",
+   "year": 1,
+   "chapter": 11,
+   "title": "Matrices",
+   "strand": "Modelling with Algebra",
+   "outcome": "Work with matrices: types, operations and 2 × 2 determinants",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "11.1",
+     "title": "Types of matrices"
+    },
+    {
+     "n": "11.2",
+     "title": "Operations on matrices"
+    },
+    {
+     "n": "11.3",
+     "title": "The determinant of a 2 × 2 matrix"
+    },
+    {
+     "n": "11.4",
+     "title": "Applications: secret codes"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ty",
+     "name": "Types and order of matrices",
+     "sections": [
+      "11.1"
+     ],
+     "questions": [
+      "MX-P1-001"
+     ]
+    },
+    {
+     "key": "op",
+     "name": "Operations on matrices",
+     "sections": [
+      "11.2"
+     ],
+     "questions": [
+      "MX-P1-002",
+      "MX-P1-004",
+      "MX-P2A-001"
+     ]
+    },
+    {
+     "key": "de",
+     "name": "Determinants and inverses",
+     "sections": [
+      "11.3"
+     ],
+     "questions": [
+      "MX-P1-003",
+      "MX-P1-005",
+      "MX-P1-006",
+      "MX-P2A-002"
+     ]
+    },
+    {
+     "key": "co",
+     "name": "Coding and applications",
+     "sections": [
+      "11.2",
+      "11.4"
+     ],
+     "questions": [
+      "MX-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "MX-P1-001",
+   "bookDoc": "https://claude.ai/artifact/A8QSvEjg1ZCvxXKbcYGa87"
+  },
+  {
+   "id": "y1-c12",
+   "bankId": "am-y1-c12",
+   "year": 1,
+   "chapter": 12,
+   "title": "Straight Lines",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Use coordinates to find distances, midpoints, points of division, equations of lines, and the relationships between lines",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "12.1",
+     "title": "Distance, midpoint and dividing a line"
+    },
+    {
+     "n": "12.2",
+     "title": "Gradient and the equation of a line"
+    },
+    {
+     "n": "12.3",
+     "title": "Distance from a point to a line, and the angle between two lines"
+    },
+    {
+     "n": "12.4",
+     "title": "Real-life applications"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "dm",
+     "name": "Distance, midpoint and division of a line",
+     "sections": [
+      "12.1"
+     ],
+     "questions": [
+      "SL-P1-001",
+      "SL-P1-002",
+      "SL-P1-005"
+     ]
+    },
+    {
+     "key": "eq",
+     "name": "Gradient and equations of lines",
+     "sections": [
+      "12.2"
+     ],
+     "questions": [
+      "SL-P1-003",
+      "SL-P1-004",
+      "SL-P2A-001"
+     ]
+    },
+    {
+     "key": "pd",
+     "name": "Perpendicular distance and angles between lines",
+     "sections": [
+      "12.3",
+      "12.4"
+     ],
+     "questions": [
+      "SL-P1-006",
+      "SL-P2A-002",
+      "SL-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "SL-P1-001",
+   "bookDoc": "https://claude.ai/artifact/MdfHARqEqept2LUQRHsU4f"
+  },
+  {
+   "id": "y1-c13",
+   "bankId": "am-y1-c13",
+   "year": 1,
+   "chapter": 13,
+   "title": "Vectors",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Use types of vectors and the triangle, parallelogram and polygon laws to add vectors and solve problems",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "13.1",
+     "title": "Scalars and vectors"
+    },
+    {
+     "n": "13.2",
+     "title": "Adding and subtracting vectors"
+    },
+    {
+     "n": "13.3",
+     "title": "Real-life applications"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "sv",
+     "name": "Magnitude, direction and unit vectors",
+     "sections": [
+      "13.1"
+     ],
+     "questions": [
+      "VE-P1-001",
+      "VE-P1-003",
+      "VE-P1-005",
+      "VE-P2A-002"
+     ]
+    },
+    {
+     "key": "ad",
+     "name": "Adding and subtracting vectors",
+     "sections": [
+      "13.2"
+     ],
+     "questions": [
+      "VE-P1-002",
+      "VE-P1-004",
+      "VE-P1-006",
+      "VE-P2A-001"
+     ]
+    },
+    {
+     "key": "ap",
+     "name": "Vectors in real life",
+     "sections": [
+      "13.3"
+     ],
+     "questions": [
+      "VE-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "VE-P1-001",
+   "bookDoc": "https://claude.ai/artifact/6xLRLsPBjJFtESa9wDfMYz"
+  },
+  {
+   "id": "y1-c14",
+   "bankId": "am-y1-c14",
+   "year": 1,
+   "chapter": 14,
+   "title": "Trigonometric Functions",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Use radians, special and quadrantal angles, and trigonometric ratios to solve problems, including angles of elevation and depression",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "14.1",
+     "title": "Radians"
+    },
+    {
+     "n": "14.2",
+     "title": "Special angles, angles of any size, and graphs"
+    },
+    {
+     "n": "14.3",
+     "title": "Angles of elevation and depression"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ra",
+     "name": "Radians, arcs and sectors",
+     "sections": [
+      "14.1"
+     ],
+     "questions": [
+      "TR-P1-001",
+      "TR-P1-002",
+      "TR-P2A-002"
+     ]
+    },
+    {
+     "key": "sa",
+     "name": "Special angles, any angle and equations",
+     "sections": [
+      "14.2"
+     ],
+     "questions": [
+      "TR-P1-003",
+      "TR-P1-004",
+      "TR-P1-005",
+      "TR-P2A-001"
+     ]
+    },
+    {
+     "key": "el",
+     "name": "Angles of elevation and depression",
+     "sections": [
+      "14.3"
+     ],
+     "questions": [
+      "TR-P1-006",
+      "TR-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "TR-P1-001",
+   "bookDoc": "https://claude.ai/artifact/7uE9kBid3et7TcurzZbqBo"
+  },
+  {
+   "id": "y1-c15",
+   "bankId": "am-y1-c15",
+   "year": 1,
+   "chapter": 15,
+   "title": "Limits and Continuity",
+   "strand": "Calculus",
+   "outcome": "Find limits of functions, including one-sided limits, use the properties of limits, and test functions for continuity",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "15.1",
+     "title": "The idea of a limit"
+    },
+    {
+     "n": "15.2",
+     "title": "Properties and techniques"
+    },
+    {
+     "n": "15.3",
+     "title": "One-sided limits and continuity"
+    },
+    {
+     "n": "15.4",
+     "title": "Real-life applications: speed at an instant"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "lp",
+     "name": "Finding limits",
+     "sections": [
+      "15.1",
+      "15.2"
+     ],
+     "questions": [
+      "LC-P1-001",
+      "LC-P1-002",
+      "LC-P1-003",
+      "LC-P1-006",
+      "LC-P2A-001"
+     ]
+    },
+    {
+     "key": "oc",
+     "name": "One-sided limits and continuity",
+     "sections": [
+      "15.3"
+     ],
+     "questions": [
+      "LC-P1-004",
+      "LC-P1-005",
+      "LC-P2A-002"
+     ]
+    },
+    {
+     "key": "ap",
+     "name": "Speed at an instant",
+     "sections": [
+      "15.4"
+     ],
+     "questions": [
+      "LC-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "LC-P1-001",
+   "bookDoc": "https://claude.ai/artifact/J9utNY4tFWfBJHXrjKNjex"
+  },
+  {
+   "id": "y1-c16",
+   "bankId": "am-y1-c16",
+   "year": 1,
+   "chapter": 16,
+   "title": "Differentiation",
+   "strand": "Calculus",
+   "outcome": "Differentiate from first principles and with the power rule, and apply derivatives to tangents, normals and rates of change",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "16.1",
+     "title": "Differentiation from first principles"
+    },
+    {
+     "n": "16.2",
+     "title": "The power rule"
+    },
+    {
+     "n": "16.3",
+     "title": "Tangents and normals"
+    },
+    {
+     "n": "16.4",
+     "title": "Rates of change and stationary points"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "fp",
+     "name": "First principles",
+     "sections": [
+      "16.1"
+     ],
+     "questions": [
+      "DF-P1-003",
+      "DF-P2A-001"
+     ]
+    },
+    {
+     "key": "pr",
+     "name": "The power rule",
+     "sections": [
+      "16.2"
+     ],
+     "questions": [
+      "DF-P1-001",
+      "DF-P1-002"
+     ]
+    },
+    {
+     "key": "tn",
+     "name": "Tangents and normals",
+     "sections": [
+      "16.3"
+     ],
+     "questions": [
+      "DF-P1-004",
+      "DF-P2A-002"
+     ]
+    },
+    {
+     "key": "rs",
+     "name": "Rates of change and stationary points",
+     "sections": [
+      "16.4"
+     ],
+     "questions": [
+      "DF-P1-005",
+      "DF-P1-006",
+      "DF-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "DF-P1-001",
+   "bookDoc": "https://claude.ai/artifact/MLZK9mRBtQh8FTvKoS4giC"
+  },
+  {
+   "id": "y1-c17",
+   "bankId": "am-y1-c17",
+   "year": 1,
+   "chapter": 17,
+   "title": "Statistics",
+   "strand": "Handling Data",
+   "outcome": "Represent data and find measures of central tendency and dispersion for ungrouped and grouped data",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "17.1",
+     "title": "Ungrouped data"
+    },
+    {
+     "n": "17.2",
+     "title": "Grouped data"
+    },
+    {
+     "n": "17.3",
+     "title": "Real-life applications: comparing data"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ct",
+     "name": "Mean, median and mode",
+     "sections": [
+      "17.1"
+     ],
+     "questions": [
+      "SA-P1-001",
+      "SA-P1-002"
+     ]
+    },
+    {
+     "key": "dp",
+     "name": "Variance and standard deviation",
+     "sections": [
+      "17.1",
+      "17.3"
+     ],
+     "questions": [
+      "SA-P1-003",
+      "SA-P1-004",
+      "SA-P2A-001",
+      "SA-P2B-001"
+     ]
+    },
+    {
+     "key": "gr",
+     "name": "Grouped data",
+     "sections": [
+      "17.2"
+     ],
+     "questions": [
+      "SA-P1-005",
+      "SA-P1-006",
+      "SA-P2A-002"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "SA-P1-001",
+   "bookDoc": "https://claude.ai/artifact/Je4r5EMrpbqwHqpt5Fn1in"
+  },
+  {
+   "id": "y1-c18",
+   "bankId": "am-y1-c18",
+   "year": 1,
+   "chapter": 18,
+   "title": "Permutations, Combinations and Probability",
+   "strand": "Handling Data",
+   "outcome": "Use the counting principle, permutations and combinations, and apply them to find probabilities of events",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "18.1",
+     "title": "The counting principle"
+    },
+    {
+     "n": "18.2",
+     "title": "Permutations"
+    },
+    {
+     "n": "18.3",
+     "title": "Combinations"
+    },
+    {
+     "n": "18.4",
+     "title": "Probability"
+    },
+    {
+     "n": "18.5",
+     "title": "Real-life applications"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "cn",
+     "name": "The counting principle",
+     "sections": [
+      "18.1"
+     ],
+     "questions": [
+      "PP-P1-001"
+     ]
+    },
+    {
+     "key": "pc",
+     "name": "Permutations and combinations",
+     "sections": [
+      "18.2",
+      "18.3"
+     ],
+     "questions": [
+      "PP-P1-002",
+      "PP-P1-003",
+      "PP-P1-004",
+      "PP-P2A-001",
+      "PP-P2B-001"
+     ]
+    },
+    {
+     "key": "pb",
+     "name": "Probability",
+     "sections": [
+      "18.4",
+      "18.5"
+     ],
+     "questions": [
+      "PP-P1-005",
+      "PP-P1-006",
+      "PP-P2A-002"
+     ]
+    }
+   ],
+   "bankQuestions": 9,
+   "firstQuestion": "PP-P1-001",
+   "bookDoc": "https://claude.ai/artifact/2LEGurFJQQYN1NTD6WN8cx"
+  },
+  {
+   "id": "y2-c01",
+   "bankId": "am-y2-c01",
+   "year": 2,
+   "chapter": 1,
+   "title": "Sets, De Morgan's Laws and Three-Set Problems",
+   "strand": "Modelling with Algebra",
+   "outcome": "Investigate De Morgan's laws on sets algebraically and graphically, and formulate and solve real-life problems involving up to three sets",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "1.1",
+     "title": "The laws of set algebra"
+    },
+    {
+     "n": "1.2",
+     "title": "Simplifying set expressions and proving identities"
+    },
+    {
+     "n": "1.3",
+     "title": "Problems with three sets"
+    },
+    {
+     "n": "1.4",
+     "title": "Sets in industry, commerce and sports"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "dm",
+     "name": "De Morgan's laws",
+     "sections": [
+      "1.1"
+     ],
+     "questions": [
+      "S2-P1-001",
+      "S2-P1-004",
+      "S2-P2A-001"
+     ]
+    },
+    {
+     "key": "si",
+     "name": "Simplifying set expressions",
+     "sections": [
+      "1.2"
+     ],
+     "questions": [
+      "S2-P1-002",
+      "S2-P1-003",
+      "S2-P2A-002"
+     ]
+    },
+    {
+     "key": "t3",
+     "name": "Three-set problems",
+     "sections": [
+      "1.3"
+     ],
+     "questions": [
+      "S2-P1-005",
+      "S2-P1-006",
+      "S2-P2A-003",
+      "S2-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "S2-P1-001",
+   "bookDoc": "https://claude.ai/artifact/WdtcRiF9WNrex3XbKNe5za"
+  },
+  {
+   "id": "y2-c02",
+   "bankId": "am-y2-c02",
+   "year": 2,
+   "chapter": 2,
+   "title": "Binomial Expansion and Approximation",
+   "strand": "Modelling with Algebra",
+   "outcome": "Binomial Expansion and Approximation (Year 2, Section 1, Week 2)",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "2.1",
+     "title": "Expanding (1 + x)ⁿ and (1 − x)ⁿ"
+    },
+    {
+     "n": "2.2",
+     "title": "Using expansions to approximate numbers"
+    },
+    {
+     "n": "2.3",
+     "title": "Binomial approximations in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ex",
+     "name": "Expanding (1 + x)ⁿ",
+     "sections": [
+      "2.1"
+     ],
+     "questions": [
+      "BE-P1-001",
+      "BE-P2A-001"
+     ]
+    },
+    {
+     "key": "co",
+     "name": "Coefficients and finding n",
+     "sections": [
+      "2.1"
+     ],
+     "questions": [
+      "BE-P1-002",
+      "BE-P1-003",
+      "BE-P1-005",
+      "BE-P2A-002"
+     ]
+    },
+    {
+     "key": "ap",
+     "name": "Approximation",
+     "sections": [
+      "2.2",
+      "2.3"
+     ],
+     "questions": [
+      "BE-P1-004",
+      "BE-P1-006",
+      "BE-P2A-003",
+      "BE-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "BE-P1-001",
+   "bookDoc": "https://claude.ai/artifact/CZsAV6AkTYFq8mRkBuhEwc"
+  },
+  {
+   "id": "y2-c03",
+   "bankId": "am-y2-c03",
+   "year": 2,
+   "chapter": 3,
+   "title": "Series",
+   "strand": "Modelling with Algebra",
+   "outcome": "Model sequences recursively and explicitly, relate the two forms, and solve real-life problems with linear and exponential sequences and series",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "3.1",
+     "title": "Sums of arithmetic progressions"
+    },
+    {
+     "n": "3.2",
+     "title": "Sums of geometric progressions"
+    },
+    {
+     "n": "3.3",
+     "title": "Convergence and divergence"
+    },
+    {
+     "n": "3.4",
+     "title": "Recursive and explicit formulas"
+    },
+    {
+     "n": "3.5",
+     "title": "Arithmetic and geometric means"
+    },
+    {
+     "n": "3.6",
+     "title": "Series in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ap",
+     "name": "Sums of arithmetic series",
+     "sections": [
+      "3.1"
+     ],
+     "questions": [
+      "SE-P1-001",
+      "SE-P1-006",
+      "SE-P2A-001",
+      "SE-P2B-001"
+     ]
+    },
+    {
+     "key": "gp",
+     "name": "Sums of geometric series",
+     "sections": [
+      "3.2"
+     ],
+     "questions": [
+      "SE-P1-002",
+      "SE-P2A-002"
+     ]
+    },
+    {
+     "key": "inf",
+     "name": "Sums to infinity",
+     "sections": [
+      "3.3"
+     ],
+     "questions": [
+      "SE-P1-003",
+      "SE-P1-005"
+     ]
+    },
+    {
+     "key": "mn",
+     "name": "Means and recursive formulas",
+     "sections": [
+      "3.4",
+      "3.5"
+     ],
+     "questions": [
+      "SE-P1-004",
+      "SE-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "SE-P1-001",
+   "bookDoc": "https://claude.ai/artifact/GrYSJiC1UZ6TomfPmPkgF5"
+  },
+  {
+   "id": "y2-c04",
+   "bankId": "am-y2-c04",
+   "year": 2,
+   "chapter": 4,
+   "title": "Inequalities",
+   "strand": "Modelling with Algebra",
+   "outcome": "Formulate and derive strategies to solve quadratic inequalities. Graph systems of inequalities, identify the feasible region, and apply it to real-life situations",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "4.1",
+     "title": "Systems of linear inequalities"
+    },
+    {
+     "n": "4.2",
+     "title": "Finding a maximum or minimum (linear programming)"
+    },
+    {
+     "n": "4.3",
+     "title": "Quadratic inequalities"
+    },
+    {
+     "n": "4.4",
+     "title": "Inequalities in real life"
+    },
+    {
+     "n": "4.5",
+     "title": "Partial fractions: quadratic factors and improper fractions"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "lp",
+     "name": "Linear programming",
+     "sections": [
+      "4.1",
+      "4.2"
+     ],
+     "questions": [
+      "IQ-P1-002",
+      "IQ-P1-004",
+      "IQ-P2B-001"
+     ]
+    },
+    {
+     "key": "qi",
+     "name": "Quadratic inequalities",
+     "sections": [
+      "4.3",
+      "4.4"
+     ],
+     "questions": [
+      "IQ-P1-001",
+      "IQ-P1-003",
+      "IQ-P1-005",
+      "IQ-P2A-001",
+      "IQ-P2A-002"
+     ]
+    },
+    {
+     "key": "pf",
+     "name": "Partial fractions",
+     "sections": [
+      "4.5"
+     ],
+     "questions": [
+      "IQ-P1-006",
+      "IQ-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "IQ-P1-001",
+   "bookDoc": "https://claude.ai/artifact/SaZZsngFiPN9PmLjVEzUho"
+  },
+  {
+   "id": "y2-c05",
+   "bankId": "am-y2-c05",
+   "year": 2,
+   "chapter": 5,
+   "title": "Polynomials",
+   "strand": "Modelling with Algebra",
+   "outcome": "Apply conventional and personal strategies to find factors and zeroes of polynomial functions of degree higher than 2, and sketch their graphs by hand or with technology",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "5.1",
+     "title": "Factors and zeros"
+    },
+    {
+     "n": "5.2",
+     "title": "Sketching polynomial graphs"
+    },
+    {
+     "n": "5.3",
+     "title": "How many roots? Complex roots and quadratic factors"
+    },
+    {
+     "n": "5.4",
+     "title": "Polynomials in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "fz",
+     "name": "Factors, zeros and remainders",
+     "sections": [
+      "5.1",
+      "5.4"
+     ],
+     "questions": [
+      "PY-P1-001",
+      "PY-P1-002",
+      "PY-P2A-001",
+      "PY-P2B-001"
+     ]
+    },
+    {
+     "key": "gr",
+     "name": "Graphs and counting roots",
+     "sections": [
+      "5.2"
+     ],
+     "questions": [
+      "PY-P1-003",
+      "PY-P2A-003"
+     ]
+    },
+    {
+     "key": "cx",
+     "name": "Complex roots and quadratic factors",
+     "sections": [
+      "5.3"
+     ],
+     "questions": [
+      "PY-P1-004",
+      "PY-P1-005",
+      "PY-P1-006",
+      "PY-P2A-002"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "PY-P1-001",
+   "bookDoc": "https://claude.ai/artifact/TmBHN123SnLQu3DrqjDwVi"
+  },
+  {
+   "id": "y2-c06",
+   "bankId": "am-y2-c06",
+   "year": 2,
+   "chapter": 6,
+   "title": "Circles and Loci",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Deduce the equation of a circle and find its centre and radius. Determine the equation of a locus under a given condition",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "6.1",
+     "title": "The equation of a circle"
+    },
+    {
+     "n": "6.2",
+     "title": "The circle through three points"
+    },
+    {
+     "n": "6.3",
+     "title": "Tangents, normals and intersections"
+    },
+    {
+     "n": "6.4",
+     "title": "Loci"
+    },
+    {
+     "n": "6.5",
+     "title": "Circles and loci in real life"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "eq",
+     "name": "Equations of circles",
+     "sections": [
+      "6.1",
+      "6.2"
+     ],
+     "questions": [
+      "CL-P1-001",
+      "CL-P1-002",
+      "CL-P1-003",
+      "CL-P2A-001"
+     ]
+    },
+    {
+     "key": "tn",
+     "name": "Tangents and normals",
+     "sections": [
+      "6.3"
+     ],
+     "questions": [
+      "CL-P1-004",
+      "CL-P1-006",
+      "CL-P2A-002",
+      "CL-P2B-001"
+     ]
+    },
+    {
+     "key": "lo",
+     "name": "Loci",
+     "sections": [
+      "6.4"
+     ],
+     "questions": [
+      "CL-P1-005",
+      "CL-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "CL-P1-001",
+   "bookDoc": "https://claude.ai/artifact/SHY4whMmjzj5NRRuPNertV"
+  },
+  {
+   "id": "y2-c07",
+   "bankId": "am-y2-c07",
+   "year": 2,
+   "chapter": 7,
+   "title": "Vectors",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Section 5 (week 8): vectors, the ratio theorem, the dot product, projection, sine and cosine rules",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "7.1",
+     "title": "Position vectors and the ratio theorem"
+    },
+    {
+     "n": "7.2",
+     "title": "The dot (scalar) product"
+    },
+    {
+     "n": "7.3",
+     "title": "Projection and resolving vectors"
+    },
+    {
+     "n": "7.4",
+     "title": "The sine and cosine rules with vectors"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "rt",
+     "name": "Position vectors and the ratio theorem",
+     "sections": [
+      "7.1"
+     ],
+     "questions": [
+      "V2-P1-002",
+      "V2-P1-005",
+      "V2-P2A-002"
+     ]
+    },
+    {
+     "key": "dp",
+     "name": "The dot product",
+     "sections": [
+      "7.2"
+     ],
+     "questions": [
+      "V2-P1-001",
+      "V2-P1-003",
+      "V2-P2A-001"
+     ]
+    },
+    {
+     "key": "pr",
+     "name": "Projection and resolving",
+     "sections": [
+      "7.3"
+     ],
+     "questions": [
+      "V2-P1-004",
+      "V2-P2A-003"
+     ]
+    },
+    {
+     "key": "sc",
+     "name": "Sine and cosine rules",
+     "sections": [
+      "7.4"
+     ],
+     "questions": [
+      "V2-P1-006",
+      "V2-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "V2-P1-001",
+   "bookDoc": "https://claude.ai/artifact/4vEtV5Euu1iXbGBSZzXUag"
+  },
+  {
+   "id": "y2-c08",
+   "bankId": "am-y2-c08",
+   "year": 2,
+   "chapter": 8,
+   "title": "Matrices",
+   "strand": "Modelling with Algebra",
+   "outcome": "Section 6 (weeks 9 to 10): determinants and inverses of 3×3 matrices, solving systems of linear equations",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "8.1",
+     "title": "The determinant of a 3×3 matrix"
+    },
+    {
+     "n": "8.2",
+     "title": "The inverse of a 3×3 matrix"
+    },
+    {
+     "n": "8.3",
+     "title": "Solving three equations in three unknowns"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "dt",
+     "name": "3×3 determinants",
+     "sections": [
+      "8.1"
+     ],
+     "questions": [
+      "M2-P1-001",
+      "M2-P1-002",
+      "M2-P1-003",
+      "M2-P1-005",
+      "M2-P2A-001"
+     ]
+    },
+    {
+     "key": "iv",
+     "name": "Inverse of a 3×3 matrix",
+     "sections": [
+      "8.2"
+     ],
+     "questions": [
+      "M2-P1-004",
+      "M2-P2A-002"
+     ]
+    },
+    {
+     "key": "sy",
+     "name": "Solving three equations",
+     "sections": [
+      "8.3"
+     ],
+     "questions": [
+      "M2-P1-006",
+      "M2-P2A-003",
+      "M2-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "M2-P1-001",
+   "bookDoc": "https://claude.ai/artifact/NZXjdiHUo7KtkMVbecUmMY"
+  },
+  {
+   "id": "y2-c09",
+   "bankId": "am-y2-c09",
+   "year": 2,
+   "chapter": 9,
+   "title": "Correlation",
+   "strand": "Handling Data",
+   "outcome": "Section 7 (weeks 11 to 12): bivariate data, scatter diagrams, correlation coefficients, line of best fit",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "9.1",
+     "title": "Scatter diagrams and types of correlation"
+    },
+    {
+     "n": "9.2",
+     "title": "Pearson's product-moment correlation coefficient"
+    },
+    {
+     "n": "9.3",
+     "title": "The line of best fit and the regression line"
+    },
+    {
+     "n": "9.4",
+     "title": "Spearman's rank correlation coefficient"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ty",
+     "name": "Types of correlation",
+     "sections": [
+      "9.1"
+     ],
+     "questions": [
+      "CO-P1-001",
+      "CO-P2A-003"
+     ]
+    },
+    {
+     "key": "pr",
+     "name": "Pearson's correlation coefficient",
+     "sections": [
+      "9.2"
+     ],
+     "questions": [
+      "CO-P1-003",
+      "CO-P1-006"
+     ]
+    },
+    {
+     "key": "rg",
+     "name": "The regression line",
+     "sections": [
+      "9.3"
+     ],
+     "questions": [
+      "CO-P1-004",
+      "CO-P2A-001",
+      "CO-P2B-001"
+     ]
+    },
+    {
+     "key": "sp",
+     "name": "Spearman's rank correlation",
+     "sections": [
+      "9.4"
+     ],
+     "questions": [
+      "CO-P1-002",
+      "CO-P1-005",
+      "CO-P2A-002"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "CO-P1-001",
+   "bookDoc": "https://claude.ai/artifact/P8WgsuWcyLMXEbV9XMSVtg"
+  },
+  {
+   "id": "y2-c10",
+   "bankId": "am-y2-c10",
+   "year": 2,
+   "chapter": 10,
+   "title": "Logarithmic Models",
+   "strand": "Modelling with Algebra",
+   "outcome": "Section 8 (week 13): exponential and logarithmic equations, modelling with exponential and logarithmic functions",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "10.1",
+     "title": "Exponential and logarithmic equations"
+    },
+    {
+     "n": "10.2",
+     "title": "Exponential growth and decay"
+    },
+    {
+     "n": "10.3",
+     "title": "Logarithmic scales"
+    },
+    {
+     "n": "10.4",
+     "title": "Reducing laws to straight-line form"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "eq",
+     "name": "Exponential and log equations",
+     "sections": [
+      "10.1"
+     ],
+     "questions": [
+      "LM-P1-001",
+      "LM-P1-003",
+      "LM-P2A-001"
+     ]
+    },
+    {
+     "key": "gd",
+     "name": "Growth and decay",
+     "sections": [
+      "10.2"
+     ],
+     "questions": [
+      "LM-P1-004",
+      "LM-P2A-002"
+     ]
+    },
+    {
+     "key": "sc",
+     "name": "Logarithmic scales",
+     "sections": [
+      "10.3"
+     ],
+     "questions": [
+      "LM-P1-002",
+      "LM-P1-005",
+      "LM-P2A-003"
+     ]
+    },
+    {
+     "key": "ln",
+     "name": "Reducing laws to straight lines",
+     "sections": [
+      "10.4"
+     ],
+     "questions": [
+      "LM-P1-006",
+      "LM-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "LM-P1-001",
+   "bookDoc": "https://claude.ai/artifact/VJn4q3Qij45Zg7MJEZJpQE"
+  },
+  {
+   "id": "y2-c11",
+   "bankId": "am-y2-c11",
+   "year": 2,
+   "chapter": 11,
+   "title": "Trigonometry",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Section 9 (weeks 14 to 15): trigonometric identities, compound angles, trigonometric equations, sine and cosine rules",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "11.1",
+     "title": "The fundamental identities"
+    },
+    {
+     "n": "11.2",
+     "title": "Compound and double angle formulae"
+    },
+    {
+     "n": "11.3",
+     "title": "Solving trigonometric equations"
+    },
+    {
+     "n": "11.4",
+     "title": "The sine and cosine rules in use"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "id",
+     "name": "Identities",
+     "sections": [
+      "11.1"
+     ],
+     "questions": [
+      "T2-P1-001",
+      "T2-P1-006"
+     ]
+    },
+    {
+     "key": "cd",
+     "name": "Compound and double angles",
+     "sections": [
+      "11.2"
+     ],
+     "questions": [
+      "T2-P1-002",
+      "T2-P1-003",
+      "T2-P1-005",
+      "T2-P2A-002"
+     ]
+    },
+    {
+     "key": "eq",
+     "name": "Trigonometric equations",
+     "sections": [
+      "11.3"
+     ],
+     "questions": [
+      "T2-P1-004",
+      "T2-P2A-001"
+     ]
+    },
+    {
+     "key": "sr",
+     "name": "Sine and cosine rules",
+     "sections": [
+      "11.4"
+     ],
+     "questions": [
+      "T2-P2A-003",
+      "T2-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "T2-P1-001",
+   "bookDoc": "https://claude.ai/artifact/8VzvQN7pYxwc8UcBH7AMgL"
+  },
+  {
+   "id": "y2-c12",
+   "bankId": "am-y2-c12",
+   "year": 2,
+   "chapter": 12,
+   "title": "Differentiation",
+   "strand": "Calculus",
+   "outcome": "Section 10 (weeks 16 to 18): chain, product and quotient rules; derivatives of trigonometric, exponential and logarithmic functions; implicit differentiation",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "12.1",
+     "title": "The chain rule"
+    },
+    {
+     "n": "12.2",
+     "title": "The product and quotient rules"
+    },
+    {
+     "n": "12.3",
+     "title": "Trigonometric, exponential and logarithmic functions"
+    },
+    {
+     "n": "12.4",
+     "title": "Implicit differentiation and second derivatives"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ch",
+     "name": "The chain rule",
+     "sections": [
+      "12.1"
+     ],
+     "questions": [
+      "D2-P1-001",
+      "D2-P2A-001"
+     ]
+    },
+    {
+     "key": "pq",
+     "name": "Product and quotient rules",
+     "sections": [
+      "12.2"
+     ],
+     "questions": [
+      "D2-P1-004",
+      "D2-P2A-002"
+     ]
+    },
+    {
+     "key": "te",
+     "name": "Trigonometric, exponential and log functions",
+     "sections": [
+      "12.3"
+     ],
+     "questions": [
+      "D2-P1-002",
+      "D2-P1-003",
+      "D2-P2A-003"
+     ]
+    },
+    {
+     "key": "im",
+     "name": "Implicit and second derivatives",
+     "sections": [
+      "12.4"
+     ],
+     "questions": [
+      "D2-P1-005",
+      "D2-P1-006",
+      "D2-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "D2-P1-001",
+   "bookDoc": "https://claude.ai/artifact/TmusVvZSz9sogBpHnL19qm"
+  },
+  {
+   "id": "y2-c13",
+   "bankId": "am-y2-c13",
+   "year": 2,
+   "chapter": 13,
+   "title": "Integration",
+   "strand": "Calculus",
+   "outcome": "Section 11 (weeks 19 to 20): indefinite and definite integrals, areas under curves, simple applications",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "13.1",
+     "title": "Integration as the reverse of differentiation"
+    },
+    {
+     "n": "13.2",
+     "title": "Standard integrals"
+    },
+    {
+     "n": "13.3",
+     "title": "Definite integrals and areas"
+    },
+    {
+     "n": "13.4",
+     "title": "Applications: motion and rates of change"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ad",
+     "name": "Integration as reverse differentiation",
+     "sections": [
+      "13.1"
+     ],
+     "questions": [
+      "IN-P1-001",
+      "IN-P2A-001"
+     ]
+    },
+    {
+     "key": "st",
+     "name": "Standard integrals",
+     "sections": [
+      "13.2"
+     ],
+     "questions": [
+      "IN-P1-002",
+      "IN-P1-004"
+     ]
+    },
+    {
+     "key": "ar",
+     "name": "Definite integrals and areas",
+     "sections": [
+      "13.3"
+     ],
+     "questions": [
+      "IN-P1-003",
+      "IN-P1-005",
+      "IN-P2A-002",
+      "IN-P2B-001"
+     ]
+    },
+    {
+     "key": "mo",
+     "name": "Motion and rates of change",
+     "sections": [
+      "13.4"
+     ],
+     "questions": [
+      "IN-P1-006",
+      "IN-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "IN-P1-001",
+   "bookDoc": "https://claude.ai/artifact/Qu8WsMERiTRtbB7fps6Zwt"
+  },
+  {
+   "id": "y2-c14",
+   "bankId": "am-y2-c14",
+   "year": 2,
+   "chapter": 14,
+   "title": "Applications of Differentiation",
+   "strand": "Calculus",
+   "outcome": "Section 12 (weeks 21 to 22): stationary points, curve sketching, maximum and minimum problems, rates of change",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "14.1",
+     "title": "Stationary points and curve sketching"
+    },
+    {
+     "n": "14.2",
+     "title": "Optimisation: maximum and minimum problems"
+    },
+    {
+     "n": "14.3",
+     "title": "Rates of change and small changes"
+    },
+    {
+     "n": "14.4",
+     "title": "Motion in a straight line"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "sp",
+     "name": "Stationary points",
+     "sections": [
+      "14.1"
+     ],
+     "questions": [
+      "AD-P1-001",
+      "AD-P1-003",
+      "AD-P2A-001"
+     ]
+    },
+    {
+     "key": "op",
+     "name": "Optimisation",
+     "sections": [
+      "14.2"
+     ],
+     "questions": [
+      "AD-P1-005",
+      "AD-P2A-002",
+      "AD-P2B-001"
+     ]
+    },
+    {
+     "key": "rc",
+     "name": "Rates and small changes",
+     "sections": [
+      "14.3"
+     ],
+     "questions": [
+      "AD-P1-004",
+      "AD-P1-006"
+     ]
+    },
+    {
+     "key": "mo",
+     "name": "Motion in a straight line",
+     "sections": [
+      "14.4"
+     ],
+     "questions": [
+      "AD-P1-002",
+      "AD-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "AD-P1-001",
+   "bookDoc": "https://claude.ai/artifact/GHLPcHZ6odHupNffsPxrnj"
+  },
+  {
+   "id": "y2-c15",
+   "bankId": "am-y2-c15",
+   "year": 2,
+   "chapter": 15,
+   "title": "Probability",
+   "strand": "Handling Data",
+   "outcome": "Section 13 (week 23): laws of probability, conditional probability, probability distributions",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "15.1",
+     "title": "The laws of probability"
+    },
+    {
+     "n": "15.2",
+     "title": "Conditional probability"
+    },
+    {
+     "n": "15.3",
+     "title": "Discrete random variables and expectation"
+    },
+    {
+     "n": "15.4",
+     "title": "The binomial distribution"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "lw",
+     "name": "Laws of probability",
+     "sections": [
+      "15.1"
+     ],
+     "questions": [
+      "PR-P1-001",
+      "PR-P2A-001"
+     ]
+    },
+    {
+     "key": "cp",
+     "name": "Conditional probability",
+     "sections": [
+      "15.2"
+     ],
+     "questions": [
+      "PR-P1-003",
+      "PR-P1-005",
+      "PR-P2A-002"
+     ]
+    },
+    {
+     "key": "ex",
+     "name": "Expectation",
+     "sections": [
+      "15.3"
+     ],
+     "questions": [
+      "PR-P1-002",
+      "PR-P1-006",
+      "PR-P2A-003"
+     ]
+    },
+    {
+     "key": "bi",
+     "name": "The binomial distribution",
+     "sections": [
+      "15.4"
+     ],
+     "questions": [
+      "PR-P1-004",
+      "PR-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "PR-P1-001",
+   "bookDoc": "https://claude.ai/artifact/BwaXAwQ4fpkBZWPwoULzvH"
+  },
+  {
+   "id": "y2-c16",
+   "bankId": "am-y2-c16",
+   "year": 2,
+   "chapter": 16,
+   "title": "Permutations and Combinations",
+   "strand": "Handling Data",
+   "outcome": "Section 14 (week 24): permutations and combinations with restrictions, circular arrangements",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "16.1",
+     "title": "Arrangements with repeated items and restrictions"
+    },
+    {
+     "n": "16.2",
+     "title": "Circular arrangements"
+    },
+    {
+     "n": "16.3",
+     "title": "Combinations with restrictions"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ar",
+     "name": "Arrangements and restrictions",
+     "sections": [
+      "16.1"
+     ],
+     "questions": [
+      "PC-P1-001",
+      "PC-P1-003",
+      "PC-P1-006",
+      "PC-P2A-001"
+     ]
+    },
+    {
+     "key": "ci",
+     "name": "Circular arrangements",
+     "sections": [
+      "16.2"
+     ],
+     "questions": [
+      "PC-P1-002",
+      "PC-P1-005",
+      "PC-P2A-002"
+     ]
+    },
+    {
+     "key": "co",
+     "name": "Combinations with restrictions",
+     "sections": [
+      "16.3"
+     ],
+     "questions": [
+      "PC-P1-004",
+      "PC-P2A-003",
+      "PC-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "PC-P1-001",
+   "bookDoc": "https://claude.ai/artifact/CBHyX5wYbbRwsqP4qbC6jc"
+  },
+  {
+   "id": "y3-c01",
+   "bankId": "am-y3-c01",
+   "year": 3,
+   "chapter": 1,
+   "title": "Logic and Truth Tables",
+   "strand": "",
+   "outcome": "Year 3, Section 1: Logic (weeks 1 to 2)",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "1.1",
+     "title": "Propositions"
+    },
+    {
+     "n": "1.2",
+     "title": "Connectives and truth tables"
+    },
+    {
+     "n": "1.3",
+     "title": "Converse, inverse and contrapositive"
+    },
+    {
+     "n": "1.4",
+     "title": "Valid and invalid arguments"
+    },
+    {
+     "n": "1.5",
+     "title": "Logic in real life: switches and circuits"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "pr",
+     "name": "Propositions and negation",
+     "sections": [
+      "1.1"
+     ],
+     "questions": [
+      "LG-P1-001",
+      "LG-P1-002"
+     ]
+    },
+    {
+     "key": "tt",
+     "name": "Connectives and truth tables",
+     "sections": [
+      "1.2",
+      "1.5"
+     ],
+     "questions": [
+      "LG-P1-003",
+      "LG-P1-005",
+      "LG-P2A-001",
+      "LG-P2A-003"
+     ]
+    },
+    {
+     "key": "cc",
+     "name": "Converse, inverse and contrapositive",
+     "sections": [
+      "1.3"
+     ],
+     "questions": [
+      "LG-P1-004",
+      "LG-P2A-002"
+     ]
+    },
+    {
+     "key": "ar",
+     "name": "Valid and invalid arguments",
+     "sections": [
+      "1.4"
+     ],
+     "questions": [
+      "LG-P1-006",
+      "LG-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "LG-P1-001",
+   "bookDoc": "https://claude.ai/artifact/9Gf3Z9epX7tYnNTnyyGXSQ"
+  },
+  {
+   "id": "y3-c02",
+   "bankId": "am-y3-c02",
+   "year": 3,
+   "chapter": 2,
+   "title": "Linear Transformations",
+   "strand": "Modelling with Algebra",
+   "outcome": "Apply linear transformations in finding images of points and object points, finding reflection and rotation of points and plane figures",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "2.1",
+     "title": "Transformations as matrices"
+    },
+    {
+     "n": "2.2",
+     "title": "The image of a line"
+    },
+    {
+     "n": "2.3",
+     "title": "Reflections, rotations and enlargements"
+    },
+    {
+     "n": "2.4",
+     "title": "Combining and undoing transformations"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "mt",
+     "name": "Matrices of transformations",
+     "sections": [
+      "2.1"
+     ],
+     "questions": [
+      "LT-P1-001",
+      "LT-P2A-001"
+     ]
+    },
+    {
+     "key": "im",
+     "name": "Images of lines",
+     "sections": [
+      "2.2"
+     ],
+     "questions": [
+      "LT-P1-006",
+      "LT-P2A-002"
+     ]
+    },
+    {
+     "key": "st",
+     "name": "Reflections, rotations and enlargements",
+     "sections": [
+      "2.3"
+     ],
+     "questions": [
+      "LT-P1-002",
+      "LT-P1-003",
+      "LT-P1-004",
+      "LT-P2A-003"
+     ]
+    },
+    {
+     "key": "co",
+     "name": "Combining and inverting",
+     "sections": [
+      "2.4"
+     ],
+     "questions": [
+      "LT-P1-005",
+      "LT-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "LT-P1-001",
+   "bookDoc": "https://claude.ai/artifact/8eviCmbyf7vGeYHrqgqSh4"
+  },
+  {
+   "id": "y3-c03",
+   "bankId": "am-y3-c03",
+   "year": 3,
+   "chapter": 3,
+   "title": "Quadratic Graphs and the Parabola as a Locus",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Construct a parabola of a given quadratic equation and explain its key features; sketch a parabola and use it to deduce its equation",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "3.1",
+     "title": "The graph of a quadratic function"
+    },
+    {
+     "n": "3.2",
+     "title": "The parabola as a locus"
+    },
+    {
+     "n": "3.3",
+     "title": "Finding the equation from the focus and directrix"
+    },
+    {
+     "n": "3.4",
+     "title": "From a quadratic graph to its focus"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "qg",
+     "name": "Quadratic graphs",
+     "sections": [
+      "3.1"
+     ],
+     "questions": [
+      "QG-P1-001",
+      "QG-P1-002",
+      "QG-P1-005",
+      "QG-P2A-001",
+      "QG-P2B-001"
+     ]
+    },
+    {
+     "key": "lc",
+     "name": "The parabola as a locus",
+     "sections": [
+      "3.2",
+      "3.3"
+     ],
+     "questions": [
+      "QG-P1-003",
+      "QG-P1-006",
+      "QG-P2A-002"
+     ]
+    },
+    {
+     "key": "fd",
+     "name": "Focus and directrix of a quadratic",
+     "sections": [
+      "3.4"
+     ],
+     "questions": [
+      "QG-P1-004",
+      "QG-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "QG-P1-001",
+   "bookDoc": "https://claude.ai/artifact/GyfJMabLAfqHsMPpG2NHFK"
+  },
+  {
+   "id": "y3-c04",
+   "bankId": "am-y3-c04",
+   "year": 3,
+   "chapter": 4,
+   "title": "Parabola: Focus, Directrix, Tangents and Normals",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Sketch a parabola given the directrix and focus; deduce the equations of the tangent and normal to a parabola",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "4.1",
+     "title": "Orientation, focus and directrix"
+    },
+    {
+     "n": "4.2",
+     "title": "Sketching a parabola from its focus and directrix"
+    },
+    {
+     "n": "4.3",
+     "title": "Tangents and normals"
+    },
+    {
+     "n": "4.4",
+     "title": "Where a line meets a parabola"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "or",
+     "name": "Orientation, focus and directrix",
+     "sections": [
+      "4.1",
+      "4.2"
+     ],
+     "questions": [
+      "PB-P1-001",
+      "PB-P1-002",
+      "PB-P1-004",
+      "PB-P2A-001"
+     ]
+    },
+    {
+     "key": "tn",
+     "name": "Tangents and normals",
+     "sections": [
+      "4.3"
+     ],
+     "questions": [
+      "PB-P1-003",
+      "PB-P1-006",
+      "PB-P2A-002",
+      "PB-P2B-001"
+     ]
+    },
+    {
+     "key": "ln",
+     "name": "Lines meeting a parabola",
+     "sections": [
+      "4.4"
+     ],
+     "questions": [
+      "PB-P1-005",
+      "PB-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "PB-P1-001",
+   "bookDoc": "https://claude.ai/artifact/85DNtiPvuZhJ1tdCMHTKfa"
+  },
+  {
+   "id": "y3-c05",
+   "bankId": "am-y3-c05",
+   "year": 3,
+   "chapter": 5,
+   "title": "Trigonometric Graphs and Harmonic Form",
+   "strand": "Geometric Reasoning and Measurement",
+   "outcome": "Draw and analyse basic trigonometric graphs using values of the unit circle, maximum values and minimum values; apply compound angles to verify harmonic identities and solve related problems",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "5.1",
+     "title": "The basic graphs"
+    },
+    {
+     "n": "5.2",
+     "title": "Stretching and moving the graphs"
+    },
+    {
+     "n": "5.3",
+     "title": "Compound angles: a reminder"
+    },
+    {
+     "n": "5.4",
+     "title": "The harmonic form"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "gr",
+     "name": "Amplitude, period and range",
+     "sections": [
+      "5.1",
+      "5.2"
+     ],
+     "questions": [
+      "TG-P1-001",
+      "TG-P1-002",
+      "TG-P1-003",
+      "TG-P1-005",
+      "TG-P2A-001"
+     ]
+    },
+    {
+     "key": "hf",
+     "name": "Harmonic form",
+     "sections": [
+      "5.4"
+     ],
+     "questions": [
+      "TG-P1-004",
+      "TG-P1-006",
+      "TG-P2A-002"
+     ]
+    },
+    {
+     "key": "eq",
+     "name": "Equations in harmonic form",
+     "sections": [
+      "5.4"
+     ],
+     "questions": [
+      "TG-P2A-003",
+      "TG-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "TG-P1-001",
+   "bookDoc": "https://claude.ai/artifact/Hfc1YYfhNHKUaC79k1EwTn"
+  },
+  {
+   "id": "y3-c06",
+   "bankId": "am-y3-c06",
+   "year": 3,
+   "chapter": 6,
+   "title": "Integration Techniques",
+   "strand": "Calculus",
+   "outcome": "Identify and apply the integration rules to evaluate integrals",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "6.1",
+     "title": "The rules of integration"
+    },
+    {
+     "n": "6.2",
+     "title": "Integration by substitution"
+    },
+    {
+     "n": "6.3",
+     "title": "Exponential and logarithmic functions"
+    },
+    {
+     "n": "6.4",
+     "title": "The trapezium rule"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ru",
+     "name": "Rules of integration",
+     "sections": [
+      "6.1"
+     ],
+     "questions": [
+      "IT-P1-001"
+     ]
+    },
+    {
+     "key": "su",
+     "name": "Integration by substitution",
+     "sections": [
+      "6.2"
+     ],
+     "questions": [
+      "IT-P1-003",
+      "IT-P1-005",
+      "IT-P2A-001"
+     ]
+    },
+    {
+     "key": "el",
+     "name": "Exponential and logarithmic integrals",
+     "sections": [
+      "6.3"
+     ],
+     "questions": [
+      "IT-P1-002",
+      "IT-P1-004",
+      "IT-P2A-002",
+      "IT-P2B-001"
+     ]
+    },
+    {
+     "key": "tr",
+     "name": "The trapezium rule",
+     "sections": [
+      "6.4"
+     ],
+     "questions": [
+      "IT-P1-006",
+      "IT-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "IT-P1-001",
+   "bookDoc": "https://claude.ai/artifact/Wswb3H5C4VUM9TQt6vHPNx"
+  },
+  {
+   "id": "y3-c07",
+   "bankId": "am-y3-c07",
+   "year": 3,
+   "chapter": 7,
+   "title": "Applications of Integration: Areas and Volumes",
+   "strand": "Calculus",
+   "outcome": "Determine distance, area under a curve and volumes of solids formed by revolution",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "7.1",
+     "title": "Area under a curve: net and total area"
+    },
+    {
+     "n": "7.2",
+     "title": "Area between two curves"
+    },
+    {
+     "n": "7.3",
+     "title": "Distance and rates of change"
+    },
+    {
+     "n": "7.4",
+     "title": "Volumes of solids of revolution"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ar",
+     "name": "Areas under curves",
+     "sections": [
+      "7.1"
+     ],
+     "questions": [
+      "AV-P1-001",
+      "AV-P1-003",
+      "AV-P2A-001"
+     ]
+    },
+    {
+     "key": "bt",
+     "name": "Areas between curves",
+     "sections": [
+      "7.2"
+     ],
+     "questions": [
+      "AV-P1-005",
+      "AV-P2A-002"
+     ]
+    },
+    {
+     "key": "vo",
+     "name": "Volumes of revolution",
+     "sections": [
+      "7.4"
+     ],
+     "questions": [
+      "AV-P1-002",
+      "AV-P1-004",
+      "AV-P1-006",
+      "AV-P2A-003"
+     ]
+    },
+    {
+     "key": "rt",
+     "name": "Distance and rates of change",
+     "sections": [
+      "7.3"
+     ],
+     "questions": [
+      "AV-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "AV-P1-001",
+   "bookDoc": "https://claude.ai/artifact/SuMhN1G5gMCob7xWcwXCK1"
+  },
+  {
+   "id": "y3-c08",
+   "bankId": "am-y3-c08",
+   "year": 3,
+   "chapter": 8,
+   "title": "Regression and Statistical Investigation",
+   "strand": "Handling Data",
+   "outcome": "Model and solve problems using regression analysis; conduct research on a given situation, collect, organise and represent the data, and explain the findings",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "8.1",
+     "title": "Correlation and regression"
+    },
+    {
+     "n": "8.2",
+     "title": "The least squares regression line"
+    },
+    {
+     "n": "8.3",
+     "title": "The regression line of x on y"
+    },
+    {
+     "n": "8.4",
+     "title": "Carrying out a statistical investigation"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "ly",
+     "name": "Regression line of y on x",
+     "sections": [
+      "8.2"
+     ],
+     "questions": [
+      "RG-P1-001",
+      "RG-P1-003",
+      "RG-P2A-001",
+      "RG-P2B-001"
+     ]
+    },
+    {
+     "key": "lx",
+     "name": "Regression line of x on y",
+     "sections": [
+      "8.3"
+     ],
+     "questions": [
+      "RG-P1-004",
+      "RG-P1-005",
+      "RG-P2A-002"
+     ]
+    },
+    {
+     "key": "iv",
+     "name": "Statistical investigation",
+     "sections": [
+      "8.4"
+     ],
+     "questions": [
+      "RG-P1-002",
+      "RG-P1-006",
+      "RG-P2A-003"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "RG-P1-001",
+   "bookDoc": "https://claude.ai/artifact/4Hgi44TwV3TmVevNLVTZM2"
+  },
+  {
+   "id": "y3-c09",
+   "bankId": "am-y3-c09",
+   "year": 3,
+   "chapter": 9,
+   "title": "Conditional and Binomial Probability",
+   "strand": "Handling Data",
+   "outcome": "Conditional and Binomial Probability (Year 3, Section 8: Probability (weeks 19 to 20))",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "9.1",
+     "title": "Dependent and independent events"
+    },
+    {
+     "n": "9.2",
+     "title": "Conditional probability"
+    },
+    {
+     "n": "9.3",
+     "title": "Tree diagrams and reversing a condition"
+    },
+    {
+     "n": "9.4",
+     "title": "The binomial distribution"
+    },
+    {
+     "n": "9.5",
+     "title": "Modelling with conditional and binomial probability"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "de",
+     "name": "Dependent and independent events",
+     "sections": [
+      "9.1"
+     ],
+     "questions": [
+      "CB-P1-001",
+      "CB-P1-004"
+     ]
+    },
+    {
+     "key": "cp",
+     "name": "Conditional probability",
+     "sections": [
+      "9.2"
+     ],
+     "questions": [
+      "CB-P1-003",
+      "CB-P2A-001"
+     ]
+    },
+    {
+     "key": "tr",
+     "name": "Tree diagrams and reversing a condition",
+     "sections": [
+      "9.3"
+     ],
+     "questions": [
+      "CB-P1-005",
+      "CB-P2A-002"
+     ]
+    },
+    {
+     "key": "bi",
+     "name": "Binomial distribution",
+     "sections": [
+      "9.4"
+     ],
+     "questions": [
+      "CB-P1-002",
+      "CB-P1-006",
+      "CB-P2A-003",
+      "CB-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "CB-P1-001",
+   "bookDoc": "https://claude.ai/artifact/CnpJRFgerjpdEwLnQGX95e"
+  },
+  {
+   "id": "y3-c10",
+   "bankId": "am-y3-c10",
+   "year": 3,
+   "chapter": 10,
+   "title": "Permutations and Combinations in Context",
+   "strand": "Handling Data",
+   "outcome": "Permutations and Combinations in Context (Year 3, Section 8: Probability (week 21))",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "10.1",
+     "title": "Permutation or combination?"
+    },
+    {
+     "n": "10.2",
+     "title": "Problems with conditions"
+    },
+    {
+     "n": "10.3",
+     "title": "Counting and probability"
+    },
+    {
+     "n": "10.4",
+     "title": "Permutations and combinations at work"
+    }
+   ],
+   "bankSkills": [
+    {
+     "key": "pc",
+     "name": "Permutation or combination?",
+     "sections": [
+      "10.1"
+     ],
+     "questions": [
+      "PX-P1-001",
+      "PX-P1-002",
+      "PX-P2A-002"
+     ]
+    },
+    {
+     "key": "cn",
+     "name": "Counting with conditions",
+     "sections": [
+      "10.2"
+     ],
+     "questions": [
+      "PX-P1-003",
+      "PX-P1-005",
+      "PX-P2A-001"
+     ]
+    },
+    {
+     "key": "pp",
+     "name": "Counting and probability",
+     "sections": [
+      "10.3"
+     ],
+     "questions": [
+      "PX-P1-004",
+      "PX-P1-006",
+      "PX-P2A-003",
+      "PX-P2B-001"
+     ]
+    }
+   ],
+   "bankQuestions": 10,
+   "firstQuestion": "PX-P1-001",
+   "bookDoc": "https://claude.ai/artifact/9jXnoq8Cmm66TYuehAKhMK"
+  },
+  {
+   "id": "y3-c11",
+   "bankId": "am-y3-c11",
+   "year": 3,
+   "chapter": 11,
+   "title": "WASSCE Revision and Practice Paper",
+   "strand": "All strands",
+   "outcome": "All four strands from Years 1 to 3",
+   "outcomeCode": null,
+   "sections": [
+    {
+     "n": "11.1",
+     "title": "Revision checklist"
+    },
+    {
+     "n": "11.2",
+     "title": "Understanding DoK levels"
+    },
+    {
+     "n": "11.3",
+     "title": "Practice Paper 1 (objective)"
+    },
+    {
+     "n": "11.4",
+     "title": "Practice Paper 2 (theory)"
+    }
+   ],
+   "bankSkills": [],
+   "bankQuestions": 0,
+   "firstQuestion": null,
+   "bookDoc": "https://claude.ai/artifact/MqJWuf5rNYyk6AHb4xdBzE"
+  }
+ ]
+}

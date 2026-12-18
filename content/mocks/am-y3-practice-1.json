@@ -1,0 +1,1245 @@
+{
+ "id": "am-y3-practice-1",
+ "subject": "am",
+ "title": "Free sample mock",
+ "free": true,
+ "source": "SHS Additional Mathematics Year 3, Chapter 11",
+ "p1": [
+  {
+   "id": "PP1-P1-01",
+   "n": 1,
+   "dok": 1,
+   "strand": "Modelling with Algebra",
+   "stem": "The operation * is defined on the real numbers by a * b = a + b − 2ab. Find 3 * 2.",
+   "o": [
+    "−7",
+    "7",
+    "17",
+    "−1"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-02",
+   "n": 2,
+   "dok": 2,
+   "strand": "Modelling with Algebra",
+   "stem": "The operation * is defined by a * b = a + b + 3. Find the identity element.",
+   "o": [
+    "3",
+    "0",
+    "−3",
+    "1"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-03",
+   "n": 3,
+   "dok": 1,
+   "strand": "Modelling with Algebra",
+   "stem": "Simplify √48 − √12.",
+   "o": [
+    "6",
+    "2√3",
+    "6√3",
+    "√36"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-04",
+   "n": 4,
+   "dok": 1,
+   "strand": "Modelling with Algebra",
+   "stem": "Evaluate log₂ 32.",
+   "o": [
+    "4",
+    "6",
+    "16",
+    "5"
+   ],
+   "k": 3
+  },
+  {
+   "id": "PP1-P1-05",
+   "n": 5,
+   "dok": 2,
+   "strand": "Modelling with Algebra",
+   "stem": "Solve 2ˣ⁺¹ = 16ˣ⁻¹.",
+   "o": [
+    "5/3",
+    "1",
+    "3/5",
+    "2"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-06",
+   "n": 6,
+   "dok": 2,
+   "strand": "Modelling with Algebra",
+   "stem": "Find the coefficient of x³ in the expansion of (1 + 2x)⁵.",
+   "o": [
+    "40",
+    "80",
+    "10",
+    "160"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-07",
+   "n": 7,
+   "dok": 2,
+   "strand": "Modelling with Algebra",
+   "stem": "Find the nth term of the sequence 3, 6, 12, 24, …",
+   "o": [
+    "3n",
+    "3 × 2ⁿ",
+    "3 × 2ⁿ⁻¹",
+    "2 × 3ⁿ⁻¹"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-08",
+   "n": 8,
+   "dok": 1,
+   "strand": "Modelling with Algebra",
+   "stem": "f(x) = 2x − 1 and g(x) = x². Find f(g(3)).",
+   "o": [
+    "25",
+    "11",
+    "35",
+    "17"
+   ],
+   "k": 3
+  },
+  {
+   "id": "PP1-P1-09",
+   "n": 9,
+   "dok": 3,
+   "strand": "Modelling with Algebra",
+   "stem": "When x³ − 2x² + kx − 4 is divided by (x − 2), the remainder is 6. Find k.",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-10",
+   "n": 10,
+   "dok": 3,
+   "strand": "Modelling with Algebra",
+   "stem": "In a class of 40 students, 25 study Physics, 20 study Chemistry and 3 study neither. How many study both?",
+   "o": [
+    "5",
+    "8",
+    "12",
+    "3"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-11",
+   "n": 11,
+   "dok": 2,
+   "strand": "Modelling with Algebra",
+   "stem": "Find the sum to infinity of 8 + 4 + 2 + …",
+   "o": [
+    "14",
+    "16",
+    "32",
+    "The series diverges"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-12",
+   "n": 12,
+   "dok": 3,
+   "strand": "Modelling with Algebra",
+   "stem": "Evaluate the determinant of the matrix with rows (1, 2, 0), (3, 1, 2) and (0, 1, 1).",
+   "o": [
+    "−7",
+    "7",
+    "−5",
+    "5"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-13",
+   "n": 13,
+   "dok": 3,
+   "strand": "Modelling with Algebra",
+   "stem": "For what values of k is the matrix with rows (k, 2) and (3, k − 1) singular?",
+   "o": [
+    "−3 or 2",
+    "2 or 3",
+    "3 or −2",
+    "6 or −1"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-14",
+   "n": 14,
+   "dok": 1,
+   "strand": "Modelling with Algebra",
+   "stem": "Which is the negation of “All the students passed”?",
+   "o": [
+    "No student passed",
+    "Some students did not pass",
+    "All the students failed",
+    "Some students passed"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-15",
+   "n": 15,
+   "dok": 3,
+   "strand": "Modelling with Algebra",
+   "stem": "Find the image of the point (2, −1) under a rotation of 90° anticlockwise about the origin.",
+   "o": [
+    "(1, 2)",
+    "(−1, −2)",
+    "(2, 1)",
+    "(−2, 1)"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-16",
+   "n": 16,
+   "dok": 2,
+   "strand": "Modelling with Algebra",
+   "stem": "p and q are both true. What is the truth value of (p ∧ q) ⇒ ¬p?",
+   "o": [
+    "True",
+    "False",
+    "It cannot be decided",
+    "Both true and false"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-17",
+   "n": 17,
+   "dok": 1,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "Find the gradient of the line through (1, 2) and (4, 11).",
+   "o": [
+    "1/3",
+    "−3",
+    "9",
+    "3"
+   ],
+   "k": 3
+  },
+  {
+   "id": "PP1-P1-18",
+   "n": 18,
+   "dok": 2,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "Find the equation of the line through (0, 1) perpendicular to y = 2x + 5.",
+   "o": [
+    "y = 2x + 1",
+    "y = −½x + 1",
+    "y = ½x + 1",
+    "y = −2x + 1"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-19",
+   "n": 19,
+   "dok": 2,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "Find the centre and radius of the circle x² + y² − 6x + 4y − 3 = 0.",
+   "o": [
+    "(3, −2), 4",
+    "(−3, 2), 4",
+    "(3, −2), 16",
+    "(−3, 2), √3"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-20",
+   "n": 20,
+   "dok": 1,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "a = 3i − 4j. Find |a|.",
+   "o": [
+    "1",
+    "5",
+    "7",
+    "25"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-21",
+   "n": 21,
+   "dok": 2,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "a = 2i + 3j and b = 4i − j. Find a · b.",
+   "o": [
+    "11",
+    "8",
+    "5",
+    "−5"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-22",
+   "n": 22,
+   "dok": 2,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "Find the focus of the parabola y² = 12x.",
+   "o": [
+    "(0, 3)",
+    "(12, 0)",
+    "(−3, 0)",
+    "(3, 0)"
+   ],
+   "k": 3
+  },
+  {
+   "id": "PP1-P1-23",
+   "n": 23,
+   "dok": 3,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "A(1, 2) and B(7, 5). P divides AB internally in the ratio 2 : 1. Find P.",
+   "o": [
+    "(5, 4)",
+    "(3, 3)",
+    "(4, 3.5)",
+    "(13, 8)"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-24",
+   "n": 24,
+   "dok": 3,
+   "strand": "Geometric Reasoning and Measurement",
+   "stem": "Find the exact value of sin 75°.",
+   "o": [
+    "(√6 − √2)/4",
+    "(√3 + 1)/2",
+    "(√6 + √2)/4",
+    "(√2 + 1)/2"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-25",
+   "n": 25,
+   "dok": 1,
+   "strand": "Calculus",
+   "stem": "Differentiate 3x⁴ − 2x with respect to x.",
+   "o": [
+    "3x³ − 2",
+    "12x⁴ − 2",
+    "12x³",
+    "12x³ − 2"
+   ],
+   "k": 3
+  },
+  {
+   "id": "PP1-P1-26",
+   "n": 26,
+   "dok": 2,
+   "strand": "Calculus",
+   "stem": "Evaluate the limit of (x² − 4)/(x − 2) as x tends to 2.",
+   "o": [
+    "0",
+    "2",
+    "4",
+    "It does not exist"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-27",
+   "n": 27,
+   "dok": 2,
+   "strand": "Calculus",
+   "stem": "Find the gradient of the tangent to y = x³ − 3x at x = 2.",
+   "o": [
+    "9",
+    "2",
+    "6",
+    "12"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-28",
+   "n": 28,
+   "dok": 1,
+   "strand": "Calculus",
+   "stem": "Find ∫(6x² + 2) dx.",
+   "o": [
+    "12x + c",
+    "2x³ + 2x + c",
+    "6x³ + 2x + c",
+    "3x³ + 2x + c"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-29",
+   "n": 29,
+   "dok": 2,
+   "strand": "Calculus",
+   "stem": "Evaluate the integral of 3x² from x = 0 to x = 2.",
+   "o": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-30",
+   "n": 30,
+   "dok": 2,
+   "strand": "Calculus",
+   "stem": "Use the trapezium rule with 2 strips to estimate the integral of x² from x = 0 to x = 2.",
+   "o": [
+    "2.67",
+    "3",
+    "4",
+    "6"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-31",
+   "n": 31,
+   "dok": 3,
+   "strand": "Calculus",
+   "stem": "Find the minimum value of y = x² − 6x + 13.",
+   "o": [
+    "3",
+    "4",
+    "13",
+    "−4"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-32",
+   "n": 32,
+   "dok": 3,
+   "strand": "Calculus",
+   "stem": "Find the area enclosed by y = x² and y = 2x.",
+   "o": [
+    "4/3",
+    "8/3",
+    "4",
+    "2/3"
+   ],
+   "k": 0
+  },
+  {
+   "id": "PP1-P1-33",
+   "n": 33,
+   "dok": 1,
+   "strand": "Handling Data",
+   "stem": "Find the median of 3, 7, 2, 9, 5, 8.",
+   "o": [
+    "5",
+    "5.5",
+    "7",
+    "6"
+   ],
+   "k": 3
+  },
+  {
+   "id": "PP1-P1-34",
+   "n": 34,
+   "dok": 1,
+   "strand": "Handling Data",
+   "stem": "Evaluate ⁶C₂.",
+   "o": [
+    "12",
+    "15",
+    "30",
+    "36"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-35",
+   "n": 35,
+   "dok": 1,
+   "strand": "Handling Data",
+   "stem": "Which of these is bivariate data?",
+   "o": [
+    "The heights of 30 students",
+    "The shoe sizes of 30 students",
+    "The favourite colours of 30 students",
+    "The heights and weights of 30 students"
+   ],
+   "k": 3
+  },
+  {
+   "id": "PP1-P1-36",
+   "n": 36,
+   "dok": 2,
+   "strand": "Handling Data",
+   "stem": "In how many ways can the letters of TAMALE be arranged?",
+   "o": [
+    "720",
+    "360",
+    "120",
+    "180"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-37",
+   "n": 37,
+   "dok": 2,
+   "strand": "Handling Data",
+   "stem": "A and B are independent, with P(A) = 0.4 and P(B) = 0.5. Find P(A ∪ B).",
+   "o": [
+    "0.9",
+    "0.2",
+    "0.7",
+    "0.1"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-38",
+   "n": 38,
+   "dok": 3,
+   "strand": "Handling Data",
+   "stem": "The regression line of y on x is y = 2 + 3x, and x̄ = 4. Find ȳ.",
+   "o": [
+    "12",
+    "10",
+    "14",
+    "3"
+   ],
+   "k": 2
+  },
+  {
+   "id": "PP1-P1-39",
+   "n": 39,
+   "dok": 3,
+   "strand": "Handling Data",
+   "stem": "X ~ B(4, 0.5). Find P(X = 2).",
+   "o": [
+    "1/4",
+    "3/8",
+    "1/2",
+    "1/16"
+   ],
+   "k": 1
+  },
+  {
+   "id": "PP1-P1-40",
+   "n": 40,
+   "dok": 3,
+   "strand": "Handling Data",
+   "stem": "A committee of 3 is chosen at random from 4 men and 3 women. Find the probability that it has exactly 2 women.",
+   "o": [
+    "3/35",
+    "4/35",
+    "18/35",
+    "12/35"
+   ],
+   "k": 3
+  }
+ ],
+ "p2": [
+  {
+   "id": "PP1-P2-A1",
+   "sec": "A",
+   "n": "A1",
+   "marks": 6,
+   "stem": "The operation * is defined on the real numbers by a * b = a + b + ab. (a) Show that * is commutative. (b) Find the identity element. (c) Find the inverse of 2.",
+   "scheme": [
+    {
+     "l": "(a) b * a = b + a + ba = a + b + ab = a * b",
+     "m": [
+      "B2"
+     ]
+    },
+    {
+     "l": "(b) a + e + ae = a, so e(1 + a) = 0 and e = 0",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "(c) 2 + y + 2y = 0",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "y = −2/3",
+     "m": [
+      "A1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-A2",
+   "sec": "A",
+   "n": "A2",
+   "marks": 6,
+   "stem": "Use Pascal’s triangle to expand (2 − x)⁴. Hence find the value of 1.98⁴ correct to 4 decimal places.",
+   "scheme": [
+    {
+     "l": "(2 − x)⁴ = 16 − 32x + 24x² − 8x³ + x⁴",
+     "m": [
+      "M1",
+      "A2"
+     ]
+    },
+    {
+     "l": "With x = 0.02",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "16 − 0.64 + 0.0096 − 0.000064 + …",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "= 15.3695",
+     "m": [
+      "A1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-A3",
+   "sec": "A",
+   "n": "A3",
+   "marks": 6,
+   "stem": "A trader saves GH₵200 in the first month and increases the amount by GH₵50 each month. Find (a) the amount saved in the 12th month, (b) the total saved in 12 months, (c) the arithmetic mean of the amounts saved in the 1st and 12th months.",
+   "scheme": [
+    {
+     "l": "(a) 200 + 11 × 50 = GH₵750",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "(b) 12/2 × (200 + 750) = GH₵5700",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "(c) (200 + 750)/2 = GH₵475",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-A4",
+   "sec": "A",
+   "n": "A4",
+   "marks": 6,
+   "stem": "a = 3i + 4j and b = i + 2j. Find (a) a · b, (b) |b|, (c) the projection of a on b, in surd form.",
+   "scheme": [
+    {
+     "l": "(a) 3 + 8 = 11",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(b) √5",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(c) a · b / |b| = 11/√5",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "= 11√5/5",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-A5",
+   "sec": "A",
+   "n": "A5",
+   "marks": 6,
+   "stem": "In triangle ABC, angle B = 90°, AB = 5 cm and AC = 13 cm. Find (a) BC, (b) sin A, (c) tan C, (d) angle A to 1 decimal place.",
+   "scheme": [
+    {
+     "l": "(a) BC = √(169 − 25) = 12 cm",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "(b) sin A = 12/13",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(c) tan C = 5/12",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(d) A = 67.4°",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-A6",
+   "sec": "A",
+   "n": "A6",
+   "marks": 6,
+   "stem": "Differentiate with respect to x: (a) y = (2x + 1)(x² − 3), (b) y = x²/(x + 1).",
+   "scheme": [
+    {
+     "l": "(a) 2(x² − 3) + (2x + 1)(2x)",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "= 6x² + 2x − 6",
+     "m": [
+      "A2"
+     ]
+    },
+    {
+     "l": "(b) [2x(x + 1) − x²]/(x + 1)²",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "= (x² + 2x)/(x + 1)²",
+     "m": [
+      "A2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-A7",
+   "sec": "A",
+   "n": "A7",
+   "marks": 6,
+   "stem": "The marks of 8 students are 12, 15, 9, 20, 14, 18, 11, 16. Find (a) the range, (b) the median, (c) the interquartile range.",
+   "scheme": [
+    {
+     "l": "Ordered: 9, 11, 12, 14, 15, 16, 18, 20",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(a) 20 − 9 = 11",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(b) (14 + 15)/2 = 14.5",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(c) Q₁ = 11.5, Q₃ = 17",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "IQR = 5.5",
+     "m": [
+      "A1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-A8",
+   "sec": "A",
+   "n": "A8",
+   "marks": 6,
+   "stem": "(a) Solve ⁿC₂ = 28. (b) Evaluate ⁸P₃ ÷ ⁸C₃ and explain your answer.",
+   "scheme": [
+    {
+     "l": "(a) n(n − 1)/2 = 28, n² − n − 56 = 0",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "n = 8 (reject n = −7)",
+     "m": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "l": "(b) 336 ÷ 56 = 6",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "this is 3!, the number of orders of each group of 3",
+     "m": [
+      "B1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-B1",
+   "sec": "B",
+   "n": "B1",
+   "marks": 13,
+   "stem": "(a) Solve log₃(x + 1) + log₃(x − 1) = 1. (b) Solve 3²ˣ − 4 × 3ˣ + 3 = 0. (c) The population of a town is modelled by P = 2000 × 1.05ᵗ, where t is the time in years. After how many whole years does the population first exceed 3000?",
+   "scheme": [
+    {
+     "l": "(a) log₃[(x + 1)(x − 1)] = 1",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "x² − 1 = 3",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "x = 2 (reject x = −2)",
+     "m": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "l": "(b) Let u = 3ˣ: u² − 4u + 3 = 0",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "u = 1 or 3",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "x = 0 or 1",
+     "m": [
+      "A2"
+     ]
+    },
+    {
+     "l": "(c) 1.05ᵗ &gt; 1.5",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "t &gt; log 1.5 / log 1.05",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "= 8.31",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "so after 9 years",
+     "m": [
+      "A2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-B2",
+   "sec": "B",
+   "n": "B2",
+   "marks": 13,
+   "stem": "A tailor makes x shirts and y dresses each week. A shirt uses 2 m of fabric and a dress 3 m, and 60 m of fabric is available. A shirt takes 1 hour and a dress 2 hours, and 36 hours are available. The profit is GH₵30 on a shirt and GH₵50 on a dress. (a) Write down the inequalities. (b) Draw the feasible region and find its vertices. (c) Find the number of shirts and dresses that gives the greatest profit, and state that profit.",
+   "scheme": [
+    {
+     "l": "(a) 2x + 3y ≤ 60, x + 2y ≤ 36, x ≥ 0, y ≥ 0",
+     "m": [
+      "B3"
+     ]
+    },
+    {
+     "l": "(b) Correct graph",
+     "m": [
+      "B2"
+     ]
+    },
+    {
+     "l": "vertices (0, 0), (30, 0), (12, 12), (0, 18)",
+     "m": [
+      "M1",
+      "A2"
+     ]
+    },
+    {
+     "l": "(c) Profit 30x + 50y: 900 at (30, 0), 960 at (12, 12), 900 at (0, 18)",
+     "m": [
+      "M1",
+      "A2"
+     ]
+    },
+    {
+     "l": "Greatest profit GH₵960 from 12 shirts and 12 dresses",
+     "m": [
+      "A2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-B3",
+   "sec": "B",
+   "n": "B3",
+   "marks": 13,
+   "stem": "p: “It rains.” q: “The match is played.” (a) Write p ⇒ ¬q in words. (b) Construct a truth table for (p ⇒ q) ∧ (q ⇒ p) and compare it with p ⇔ q. (c) Use a truth table to show that p ⇒ q is equivalent to ¬q ⇒ ¬p. (d) The organisers say: “If the match is played, then it does not rain.” One day it rains and the match is played. Was the statement true that day? Explain.",
+   "scheme": [
+    {
+     "l": "(a) “If it rains, then the match is not played.”",
+     "m": [
+      "B2"
+     ]
+    },
+    {
+     "l": "(b) Table with columns p, q, p ⇒ q, q ⇒ p and their conjunction: T, F, F, T",
+     "m": [
+      "M1",
+      "A3"
+     ]
+    },
+    {
+     "l": "The column is the same as p ⇔ q",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(c) Columns for p ⇒ q and ¬q ⇒ ¬p both read T, F, T, T",
+     "m": [
+      "M1",
+      "A3"
+     ]
+    },
+    {
+     "l": "(d) q is true and ¬p is false, so q ⇒ ¬p is false: the statement was false that day",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-B4",
+   "sec": "B",
+   "n": "B4",
+   "marks": 13,
+   "stem": "A circle has centre (2, −1) and passes through the point P(5, 3). (a) Find its radius and its equation in the form x² + y² + 2gx + 2fy + c = 0. (b) Find the equation of the tangent at P. (c) Find the equation of the normal at P, and show that it passes through the centre.",
+   "scheme": [
+    {
+     "l": "(a) r = √(3² + 4²) = 5",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "(x − 2)² + (y + 1)² = 25",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "x² + y² − 4x + 2y − 20 = 0",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "(b) Gradient of radius 4/3",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "tangent gradient −3/4",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "y − 3 = −3/4(x − 5)",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "3x + 4y = 27",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "(c) y − 3 = 4/3(x − 5)",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "4x − 3y = 11",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "At (2, −1): 8 + 3 = 11",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "so it passes through the centre",
+     "m": [
+      "B1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-B5",
+   "sec": "B",
+   "n": "B5",
+   "marks": 13,
+   "stem": "(a) Find the points where y = 4x − x² meets y = x. (b) Find the area enclosed by the two graphs. (c) The region between y = 4x − x² and the x-axis is rotated through 360° about the x-axis. Find the volume of the solid formed, in terms of π.",
+   "scheme": [
+    {
+     "l": "(a) 4x − x² = x gives x(3 − x) = 0",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "points (0, 0) and (3, 3)",
+     "m": [
+      "A2"
+     ]
+    },
+    {
+     "l": "(b) ∫₀³ (3x − x²) dx",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "= [3x²/2 − x³/3]₀³",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "= 27/2 − 9 = 9/2",
+     "m": [
+      "A2"
+     ]
+    },
+    {
+     "l": "(c) V = π∫₀⁴ (4x − x²)² dx",
+     "m": [
+      "M1"
+     ]
+    },
+    {
+     "l": "= π∫₀⁴ (16x² − 8x³ + x⁴) dx",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "= π[16x³/3 − 2x⁴ + x⁵/5]₀⁴",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "= 512π/15",
+     "m": [
+      "A2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-B6",
+   "sec": "B",
+   "n": "B6",
+   "marks": 13,
+   "stem": "A shop recorded its weekly advertising spend, x (in hundreds of cedis), and its sales, y (in thousands of cedis).<table class=\"mx data\"><tr><td>x</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><td>y</td><td>3</td><td>4</td><td>6</td><td>7</td><td>9</td><td>10</td></tr></table><p>(a) Draw a scatter diagram. (b) Describe the correlation. (c) Find the least squares regression line of y on x. (d) Estimate the sales when GH₵700 is spent on advertising, and comment on how reliable the estimate is.</p>",
+   "scheme": [
+    {
+     "l": "(a) Correct scatter diagram",
+     "m": [
+      "B2"
+     ]
+    },
+    {
+     "l": "(b) Strong positive correlation",
+     "m": [
+      "B1"
+     ]
+    },
+    {
+     "l": "(c) Σx = 21, Σy = 39, Σx² = 91, Σxy = 162",
+     "m": [
+      "B2"
+     ]
+    },
+    {
+     "l": "Sxy = 162 − 21 × 39/6 = 25.5, Sxx = 91 − 21²/6 = 17.5",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "b = 1.457",
+     "m": [
+      "A1"
+     ]
+    },
+    {
+     "l": "a = 6.5 − 1.457 × 3.5 = 1.4",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "y = 1.4 + 1.457x. (d) x = 7: y ≈ 11.6, about GH₵11 600",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "This is outside the data range (extrapolation), so it is less reliable",
+     "m": [
+      "B1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PP1-P2-B7",
+   "sec": "B",
+   "n": "B7",
+   "marks": 13,
+   "stem": "A quiz team of 4 is chosen from 5 science students and 4 arts students. (a) How many different teams are possible? (b) How many teams have at least 2 science students? (c) Once a team is chosen, in how many ways can a captain and a scribe be appointed from it? (d) A team is chosen at random. Find the probability that it has exactly 2 science students.",
+   "scheme": [
+    {
+     "l": "(a) ⁹C₄ = 126",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "(b) 126 − ⁴C₄ − ⁵C₁ × ⁴C₃ = 126 − 1 − 20 = 105",
+     "m": [
+      "M2",
+      "A2"
+     ]
+    },
+    {
+     "l": "(c) ⁴P₂ = 12",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "(d) ⁵C₂ × ⁴C₂ = 60",
+     "m": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "l": "probability 60/126 = 10/21",
+     "m": [
+      "M1",
+      "A2"
+     ]
+    }
+   ]
+  }
+ ]
+}

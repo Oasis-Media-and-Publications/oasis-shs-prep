@@ -1,0 +1,38 @@
+{
+"id":"am-y1-c08","subject":"am","year":1,"ch":8,"title":"Linear and Quadratic Graphs","prefix":"LQ",
+"lo":"Sub-strand 2, outcomes 4 and 5: Linear and quadratic graphs; three equations in three unknowns",
+"book":"https://claude.ai/artifact/DafirmqHjUjaVfqadEx2na",
+"marks":{"P1":1,"A":6,"B":13},
+"skills":{"lf":"Linear functions","qf":"Quadratic functions","te":"Three equations in three unknowns"},
+"ideas":{
+"lf":["Write the line as y = mx + c: m is the gradient and c is the y-intercept. The x-intercept is where y = 0.","§8.1, Worked Examples 1 and 2"],
+"qf":["For y = ax² + bx + c, the axis of symmetry is x = −b/(2a). Completing the square, y = a(x − p)² + q, gives the vertex (p, q). The roots are where y = 0.","§8.2, Worked Examples 3 to 5"],
+"te":["Use one equation to remove the same unknown from the other two, leaving two equations in two unknowns. Solve those, then substitute back to find the third unknown. Check in all three equations.","§8.3, Worked Examples 6 and 7"]},
+"q":[
+{"id":"LQ-P1-001","p":"P1","sk":"lf","d":1,"dok":1,"stem":"<p>Find the gradient of the line 3y − 6x = 9.</p>","o":[["−6","Make y the subject first: divide everything by 3."],["−2","Moving −6x across makes it +6x."],["2",""],["3","3 is the y-intercept."]],"k":2,"h":"Rearrange into y = mx + c.","sol":"3y = 6x + 9, so y = 2x + 3. The gradient is 2."},
+{"id":"LQ-P1-002","p":"P1","sk":"lf","d":2,"dok":1,"stem":"<p>Find the x-intercept of the line 2x + 5y = 10.</p>","o":[["−5","2x = 10 gives x = +5."],["2","That is the y-intercept (put x = 0)."],["5",""],["10","Divide 10 by the coefficient of x, 2."]],"k":2,"h":"The x-intercept is where y = 0.","sol":"Put y = 0: 2x = 10, so x = 5."},
+{"id":"LQ-P1-003","p":"P1","sk":"qf","d":2,"dok":1,"stem":"<p>Find the axis of symmetry of the graph of y = x² − 6x + 5.</p>","o":[["x = −3","x = −b/(2a) = −(−6)/2 = +3."],["x = 3",""],["x = 5","5 is the y-intercept, not the axis."],["x = 6","Divide by 2a = 2."]],"k":1,"h":"Use x = −b/(2a).","sol":"x = −(−6)/(2 × 1) = 3."},
+{"id":"LQ-P1-004","p":"P1","sk":"qf","d":2,"dok":2,"stem":"<p>Find the minimum value of y = x² − 4x + 7.</p>","o":[["−3","(x − 2)² + 3: the minimum is +3."],["2","x = 2 is where the minimum happens, not its value."],["3",""],["7","7 is the y-intercept, not the minimum."]],"k":2,"h":"Complete the square: x² − 4x + 7 = (x − 2)² + ?","sol":"x² − 4x + 7 = (x − 2)² + 3. (x − 2)² ≥ 0, so the minimum value is 3, at x = 2."},
+{"id":"LQ-P1-005","p":"P1","sk":"qf","d":3,"dok":2,"stem":"<p>Solve 2x² − x − 6 = 0.</p>","o":[["x = 2 or x = −3/2",""],["x = −2 or x = 3/2","Check the signs: (2x + 3)(x − 2) = 0."],["x = 2 or x = −3","2x + 3 = 0 gives x = −3/2."],["x = 3 or x = −2","Those are the roots of x² − x − 6 = 0."]],"k":0,"h":"Factorise: 2x² − x − 6 = (2x + 3)(x − 2).","sol":"(2x + 3)(x − 2) = 0, so x = −3/2 or x = 2."},
+{"id":"LQ-P1-006","p":"P1","sk":"te","d":3,"dok":2,"stem":"<p>x + y + z = 6, x − y = 1 and y − z = 1. Find x.</p>","o":[["1","That is z."],["2","That is y."],["3",""],["6","6 is x + y + z."]],"k":2,"h":"Write x and z in terms of y, then substitute into the first equation.","sol":"x = y + 1 and z = y − 1, so (y + 1) + y + (y − 1) = 6, 3y = 6, y = 2. So x = 3 (and z = 1)."},
+{"id":"LQ-P2A-001","p":"A","sk":"qf","d":3,"dok":2,"stem":"<p>The graph of y = x² − 2x − 8 is a parabola.</p><p>(a) Find the y-intercept. (1 mark)<br>(b) Find where the graph crosses the x-axis. (2 marks)<br>(c) Find the coordinates of the vertex. (2 marks)<br>(d) For which values of x is y &lt; 0? (1 mark)</p>","h":["Factorise x² − 2x − 8 for the x-intercepts.","The vertex lies on the axis of symmetry, halfway between the roots."],"c":[
+{"l":"(a) y-intercept","t":"v","a":"-8","m":["B1"],"sk":"qf"},
+{"l":"(b) x-intercepts","t":"m","f":["smaller x","larger x"],"a":["-2","4"],"m":["M1","A1"],"sk":"qf"},
+{"l":"(c) Vertex","t":"m","f":["x","y"],"a":["1","-9"],"m":["M1","A1"],"sk":"qf"},
+{"l":"(d) y < 0 when","t":"c","ch":["−2 < x < 4","x < −2 or x > 4","x < 4"],"a":0,"m":["B1"],"sk":"qf"}],
+"sol":"(a) x = 0 gives y = −8. (b) (x + 2)(x − 4) = 0, so x = −2 or 4. (c) The axis is x = 1; y = 1 − 2 − 8 = −9, so the vertex is (1, −9). (d) The parabola opens upwards, so it is below the x-axis between the roots: −2 < x < 4."},
+{"id":"LQ-P2A-002","p":"A","sk":"te","d":3,"dok":2,"stem":"<p>Solve the simultaneous equations:</p><p>x + y + z = 6<br>2x − y + z = 3<br>x + 2y − z = 2</p><p>(a) Find y. (3 marks)<br>(b) Find x. (2 marks)<br>(c) Find z. (1 mark)</p>","h":["Subtract the first equation from the second to remove z; add the first and third to remove z again.","You get x − 2y = −3 and 2x + 3y = 8."],"c":[
+{"l":"(a) y =","t":"v","a":"2","m":["M1","M1","A1"],"sk":"te"},
+{"l":"(b) x =","t":"v","a":"1","m":["M1","A1"],"sk":"te","ft":"2*#0-3"},
+{"l":"(c) z =","t":"v","a":"3","m":["B1"],"sk":"te","ft":"6-#0-#1"}],
+"sol":"(2) − (1): x − 2y = −3. (1) + (3): 2x + 3y = 8. From the first, x = 2y − 3, so 2(2y − 3) + 3y = 8, 7y = 14, y = 2. Then x = 1 and z = 6 − 1 − 2 = 3. Check: 2 − 2 + 3 = 3 and 1 + 4 − 3 = 2."},
+{"id":"LQ-P2B-001","p":"B","sk":"qf","d":4,"dok":3,"stem":"<p>A ball is kicked straight up. Its height after t seconds is h = 20t − 5t² metres.</p><p>(a) Write h in the form q − 5(t − p)². (3 marks)<br>(b) State the greatest height of the ball. (1 mark)<br>(c) At what times is the ball 15 m high? (3 marks)<br>(d) When does the ball land? (2 marks)<br>(e) Find the equation of the straight line through the top point of the path and the landing point, in the form h = mt + c. (2 marks)<br>(f) State the h-intercept of that line. (1 mark)<br>(g) For which times is the ball at least 15 m high? (1 mark)</p>","h":["20t − 5t² = −5(t² − 4t) = −5[(t − 2)² − 4].","For (e), the line passes through (2, 20) and (4, 0)."],"c":[
+{"l":"(a) Values of p and q","t":"m","f":["p","q"],"a":["2","20"],"m":["M1","M1","A1"],"sk":"qf"},
+{"l":"(b) Greatest height (m)","t":"v","a":"20","m":["B1"],"sk":"qf","ft":"#0.1"},
+{"l":"(c) Times when h = 15 (s)","t":"m","f":["earlier","later"],"a":["1","3"],"m":["M1","M1","A1"],"sk":"qf"},
+{"l":"(d) Lands after (s)","t":"v","a":"4","m":["M1","A1"],"sk":"qf"},
+{"l":"(e) h =","t":"e","a":"-10t+40","m":["M1","A1"],"sk":"lf","keys":["t","+","−","(",")"]},
+{"l":"(f) h-intercept of the line","t":"v","a":"40","m":["B1"],"sk":"lf"},
+{"l":"(g) At least 15 m high when","t":"c","ch":["1 ≤ t ≤ 3","t ≤ 1 or t ≥ 3","0 ≤ t ≤ 4"],"a":0,"m":["B1"],"sk":"qf"}],
+"sol":"(a) 20t − 5t² = −5[(t − 2)² − 4] = 20 − 5(t − 2)², so p = 2 and q = 20. (b) 20 m, at t = 2. (c) 20t − 5t² = 15 gives t² − 4t + 3 = 0, (t − 1)(t − 3) = 0, t = 1 s or 3 s. (d) 5t(4 − t) = 0, so it lands at t = 4 s. (e) Gradient (0 − 20)/(4 − 2) = −10, so h = −10t + 40. (f) 40. (g) 1 ≤ t ≤ 3."}
+]}

@@ -1,0 +1,514 @@
+{
+"id": "am-y2-c06",
+"subject": "am",
+"year": 2,
+"ch": 6,
+"title": "Circles and Loci",
+"prefix": "CL",
+"lo": "Find equations of circles, tangents and normals, and describe loci",
+"book": "https://claude.ai/artifact/SHY4whMmjzj5NRRuPNertV",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"eq": "Equations of circles",
+"tn": "Tangents and normals",
+"lo": "Loci"
+},
+"ideas": {
+"eq": [
+"(x − a)² + (y − b)² = r², or x² + y² + 2gx + 2fy + c = 0 with centre (−g, −f) and r² = g² + f² − c. Through three points: substitute each to get three equations.",
+"§6.1, Worked Examples 1 to 3; §6.2, Worked Example 4"
+],
+"tn": [
+"The tangent at P is perpendicular to the radius to P; the normal at P passes through the centre. A line is a tangent when its distance from the centre equals r.",
+"§6.3, Worked Examples 5 and 6"
+],
+"lo": [
+"Write the condition on P(x, y) as an equation and simplify. Equidistant from two points gives the perpendicular bisector; PA = k × PB gives a circle.",
+"§6.4, Worked Examples 7 and 8"
+]
+},
+"q": [
+{
+"id": "CL-P1-001",
+"p": "P1",
+"sk": "eq",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the equation of the circle with centre (2, −3) and radius 5.</p>",
+"o": [
+[
+"(x − 2)² + (y + 3)² = 25",
+""
+],
+[
+"(x + 2)² + (y − 3)² = 25",
+"The signs inside the brackets are opposite to the centre's coordinates."
+],
+[
+"(x − 2)² + (y + 3)² = 5",
+"The right-hand side is r², not r."
+],
+[
+"(x − 2)² + (y − 3)² = 25",
+"The centre has y = −3, so the bracket is (y + 3)."
+]
+],
+"k": 0,
+"h": "(x − a)² + (y − b)² = r².",
+"sol": "Centre (2, −3), r² = 25: (x − 2)² + (y + 3)² = 25."
+},
+{
+"id": "CL-P1-002",
+"p": "P1",
+"sk": "eq",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the centre and radius of x² + y² − 4x + 6y − 12 = 0.</p>",
+"o": [
+[
+"(2, −3), 5",
+""
+],
+[
+"(−2, 3), 5",
+"The centre is (−g, −f) with 2g = −4 and 2f = 6."
+],
+[
+"(2, −3), √12",
+"r² = g² + f² − c = 4 + 9 + 12."
+],
+[
+"(4, −6), 12",
+"Halve the coefficients of x and y."
+]
+],
+"k": 0,
+"h": "Complete the squares, or use centre (−g, −f) and r² = g² + f² − c.",
+"sol": "g = −2, f = 3, c = −12: centre (2, −3), r = √(4 + 9 + 12) = 5."
+},
+{
+"id": "CL-P1-003",
+"p": "P1",
+"sk": "eq",
+"d": 3,
+"dok": 2,
+"stem": "<p>A(1, 2) and B(7, 10) are the ends of a diameter of a circle. Find its equation.</p>",
+"o": [
+[
+"(x − 4)² + (y − 6)² = 25",
+""
+],
+[
+"(x − 4)² + (y − 6)² = 100",
+"AB = 10 is the diameter, so r = 5."
+],
+[
+"(x − 3)² + (y − 4)² = 25",
+"The centre is the midpoint of AB."
+],
+[
+"(x + 4)² + (y + 6)² = 25",
+"The centre is (4, 6), so the brackets are (x − 4) and (y − 6)."
+]
+],
+"k": 0,
+"h": "Centre = midpoint of AB; radius = half of AB.",
+"sol": "Centre (4, 6); AB = √(36 + 64) = 10, so r = 5."
+},
+{
+"id": "CL-P1-004",
+"p": "P1",
+"sk": "tn",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the gradient of the tangent to x² + y² = 25 at the point (3, 4).</p>",
+"o": [
+[
+"−3/4",
+""
+],
+[
+"4/3",
+"4/3 is the gradient of the radius. The tangent is perpendicular to it."
+],
+[
+"3/4",
+"The tangent's gradient is the negative reciprocal of 4/3."
+],
+[
+"−4/3",
+"Take the reciprocal as well as changing the sign."
+]
+],
+"k": 0,
+"h": "The tangent is perpendicular to the radius.",
+"sol": "The radius has gradient 4/3, so the tangent has gradient −3/4."
+},
+{
+"id": "CL-P1-005",
+"p": "P1",
+"sk": "lo",
+"d": 4,
+"dok": 3,
+"stem": "<p>Find the locus of points equidistant from A(1, 2) and B(5, 4).</p>",
+"o": [
+[
+"2x + y = 9",
+""
+],
+[
+"x + 2y = 9",
+"The bisector has gradient −2, not −1/2."
+],
+[
+"2x − y = 3",
+"That line is parallel to AB, not perpendicular."
+],
+[
+"x − 2y = −3",
+"That is the line through A and B."
+]
+],
+"k": 0,
+"h": "The locus is the perpendicular bisector of AB.",
+"sol": "Midpoint (3, 3); AB has gradient 1/2, so the bisector has gradient −2: y − 3 = −2(x − 3), 2x + y = 9."
+},
+{
+"id": "CL-P1-006",
+"p": "P1",
+"sk": "tn",
+"d": 4,
+"dok": 3,
+"stem": "<p>For which values of c is the line y = x + c a tangent to x² + y² = 8?</p>",
+"o": [
+[
+"c = ±4",
+""
+],
+[
+"c = ±8",
+"The distance from the centre is |c|/√2, which must equal √8."
+],
+[
+"c = ±2√2",
+"2√2 is the radius, not c."
+],
+[
+"c = ±2",
+"Check: |2|/√2 = √2, not √8."
+]
+],
+"k": 0,
+"h": "A tangent is at a distance r from the centre.",
+"sol": "|c|/√2 = √8 gives |c| = 4."
+},
+{
+"id": "CL-P2A-001",
+"p": "A",
+"sk": "eq",
+"d": 3,
+"dok": 2,
+"stem": "<p>A circle passes through (0, 0), (4, 0) and (0, 6). Its equation is x² + y² + 2gx + 2fy + c = 0.</p><p>(a) Find g, f and c. (3 marks)<br>(b) State the centre. (1 mark)<br>(c) Find the radius. (2 marks)</p>",
+"h": [
+"(0, 0) gives c = 0.",
+"(4, 0) gives 16 + 8g = 0; (0, 6) gives 36 + 12f = 0."
+],
+"c": [
+{
+"l": "(a) Values",
+"t": "m",
+"f": [
+"g",
+"f",
+"c"
+],
+"a": [
+"-2",
+"-3",
+"0"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "eq"
+},
+{
+"l": "(b) Centre",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"2",
+"3"
+],
+"m": [
+"B1"
+],
+"sk": "eq"
+},
+{
+"l": "(c) Radius",
+"t": "v",
+"a": "√13",
+"m": [
+"M1",
+"A1"
+],
+"sk": "eq",
+"keys": [
+"√"
+]
+}
+],
+"sol": "(a) c = 0, g = −2, f = −3, so x² + y² − 4x − 6y = 0. (b) (2, 3). (c) r = √(4 + 9 − 0) = √13."
+},
+{
+"id": "CL-P2A-002",
+"p": "A",
+"sk": "tn",
+"d": 3,
+"dok": 2,
+"stem": "<p>The circle x² + y² − 2x + 4y − 20 = 0 passes through P(4, 2).</p><p>(a) Find the gradient of the radius from the centre to P. (1 mark)<br>(b) Find the gradient and y-intercept of the tangent at P. (3 marks)<br>(c) Find the gradient and y-intercept of the normal at P. (2 marks)</p>",
+"h": [
+"The centre is (1, −2).",
+"The normal at P passes through the centre."
+],
+"c": [
+{
+"l": "(a) Gradient of radius",
+"t": "v",
+"a": "4/3",
+"m": [
+"B1"
+],
+"sk": "tn"
+},
+{
+"l": "(b) Tangent",
+"t": "m",
+"f": [
+"gradient",
+"y-intercept"
+],
+"a": [
+"-3/4",
+"5"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "tn"
+},
+{
+"l": "(c) Normal",
+"t": "m",
+"f": [
+"gradient",
+"y-intercept"
+],
+"a": [
+"4/3",
+"-10/3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "tn"
+}
+],
+"sol": "(a) (2 − (−2))/(4 − 1) = 4/3. (b) Gradient −3/4: y − 2 = −3/4(x − 4), y = −3x/4 + 5. (c) Gradient 4/3: y − 2 = 4/3(x − 4), y = 4x/3 − 10/3."
+},
+{
+"id": "CL-P2A-003",
+"p": "A",
+"sk": "lo",
+"d": 3,
+"dok": 2,
+"stem": "<p>P(x, y) moves so that PA = 2PB, where A is (0, 0) and B is (6, 0).</p><p>(a) The locus has equation x² + y² + Dx + Ey + F = 0. Find D, E and F. (3 marks)<br>(b) State the centre of the locus. (1 mark)<br>(c) Find its radius. (2 marks)</p>",
+"h": [
+"PA² = 4PB²: x² + y² = 4[(x − 6)² + y²].",
+"Collect terms and divide by 3."
+],
+"c": [
+{
+"l": "(a) Values",
+"t": "m",
+"f": [
+"D",
+"E",
+"F"
+],
+"a": [
+"-16",
+"0",
+"48"
+],
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "lo"
+},
+{
+"l": "(b) Centre",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"8",
+"0"
+],
+"m": [
+"B1"
+],
+"sk": "lo"
+},
+{
+"l": "(c) Radius",
+"t": "v",
+"a": "4",
+"m": [
+"M1",
+"A1"
+],
+"sk": "lo"
+}
+],
+"sol": "(a) x² + y² = 4x² − 48x + 144 + 4y², so 3x² + 3y² − 48x + 144 = 0 and x² + y² − 16x + 48 = 0. (b) (8, 0). (c) r = √(64 − 48) = 4."
+},
+{
+"id": "CL-P2B-001",
+"p": "B",
+"sk": "tn",
+"d": 4,
+"dok": 3,
+"stem": "<p>A circle has equation x² + y² − 6x − 2y = 0.</p><p>(a) Find its centre and radius. (2 marks)<br>(b) Find the distance from the centre to the line x + 3y = 16, and hence show that the line is a tangent. (2 marks)<br>(c) Find the point of contact. (3 marks)<br>(d) Find the gradient and y-intercept of the normal at the point of contact. (2 marks)<br>(e) The line y = x meets the circle at two points. Find the length of the chord between them. (3 marks)<br>(f) What does c = 0 in the equation tell you? (1 mark)</p>",
+"h": [
+"Distance from (x₁, y₁) to ax + by + c = 0 is |ax₁ + by₁ + c|/√(a² + b²).",
+"Substitute x = 16 − 3y into the circle and solve. You should get a repeated root."
+],
+"c": [
+{
+"l": "(a) Centre",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"3",
+"1"
+],
+"m": [
+"B1"
+],
+"sk": "eq"
+},
+{
+"l": "(a) Radius",
+"t": "v",
+"a": "√10",
+"m": [
+"B1"
+],
+"sk": "eq",
+"keys": [
+"√"
+]
+},
+{
+"l": "(b) Distance",
+"t": "v",
+"a": "√10",
+"m": [
+"M1",
+"A1"
+],
+"sk": "tn",
+"keys": [
+"√",
+"/"
+]
+},
+{
+"l": "(c) Point of contact",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"4",
+"4"
+],
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "tn"
+},
+{
+"l": "(d) Normal",
+"t": "m",
+"f": [
+"gradient",
+"y-intercept"
+],
+"a": [
+"3",
+"-8"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "tn"
+},
+{
+"l": "(e) Chord length",
+"t": "v",
+"a": "4√2",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "eq",
+"keys": [
+"√"
+]
+},
+{
+"l": "(f) c = 0 means",
+"t": "c",
+"ch": [
+"The circle passes through the origin",
+"The centre is the origin",
+"The radius is 0"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "eq"
+}
+],
+"sol": "(a) Centre (3, 1), r = √(9 + 1) = √10. (b) |3 + 3 − 16|/√10 = 10/√10 = √10 = r, so the line is a tangent. (c) (16 − 3y)² + y² − 6(16 − 3y) − 2y = 0 gives 10y² − 80y + 160 = 0, (y − 4)² = 0, y = 4 and x = 4. (d) Through (3, 1) and (4, 4): gradient 3, y = 3x − 8. (e) 2x² − 8x = 0 gives (0, 0) and (4, 4), so the chord is √32 = 4√2. (f) (0, 0) satisfies the equation, so the circle passes through the origin."
+}
+]
+}

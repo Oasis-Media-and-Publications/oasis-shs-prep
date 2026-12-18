@@ -1,0 +1,513 @@
+{
+"id": "am-y2-c07",
+"subject": "am",
+"year": 2,
+"ch": 7,
+"title": "Vectors",
+"prefix": "V2",
+"lo": "Use position vectors, the ratio theorem, the dot product and projections, and apply the sine and cosine rules",
+"book": "https://claude.ai/artifact/4vEtV5Euu1iXbGBSZzXUag",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"rt": "Position vectors and the ratio theorem",
+"dp": "The dot product",
+"pr": "Projection and resolving",
+"sc": "Sine and cosine rules"
+},
+"ideas": {
+"rt": [
+"If P divides AB in the ratio m : n, then p = (na + mb)/(m + n). Points are collinear when one joining vector is a multiple of another and they share a point.",
+"§7.1, Worked Examples 1 to 4"
+],
+"dp": [
+"a · b = a₁b₁ + a₂b₂ = |a||b| cos θ. Perpendicular vectors have a · b = 0.",
+"§7.2, Worked Examples 5 to 8"
+],
+"pr": [
+"Scalar projection of a on b = a · b / |b|. Work done = F · d. Resolve a vector into parts along and across a direction.",
+"§7.3, Worked Examples 9 to 11"
+],
+"sc": [
+"Cosine rule: a² = b² + c² − 2bc cos A. Sine rule: a/sin A = b/sin B. For bearings, draw a sketch and find the angle inside the triangle first.",
+"§7.4, Worked Examples 12 to 14"
+]
+},
+"q": [
+{
+"id": "V2-P1-001",
+"p": "P1",
+"sk": "dp",
+"d": 2,
+"dok": 1,
+"stem": "<p>a = 2i + 3j and b = 4i − j. Find a · b.</p>",
+"o": [
+[
+"5",
+""
+],
+[
+"11",
+"3 × (−1) = −3, so the sum is 8 − 3."
+],
+[
+"−5",
+"2 × 4 = 8, which is positive."
+],
+[
+"8i − 3j",
+"The dot product is a number, not a vector."
+]
+],
+"k": 0,
+"h": "a · b = a₁b₁ + a₂b₂.",
+"sol": "2 × 4 + 3 × (−1) = 8 − 3 = 5."
+},
+{
+"id": "V2-P1-002",
+"p": "P1",
+"sk": "rt",
+"d": 2,
+"dok": 1,
+"stem": "<p>A is (2, −1) and B is (8, 5). Find the position vector of the midpoint of AB.</p>",
+"o": [
+[
+"(5, 2)",
+""
+],
+[
+"(6, 6)",
+"That is the vector AB."
+],
+[
+"(3, 3)",
+"That is half of AB. Add it to A."
+],
+[
+"(10, 4)",
+"Divide the sum by 2."
+]
+],
+"k": 0,
+"h": "Midpoint = (a + b)/2.",
+"sol": "((2 + 8)/2, (−1 + 5)/2) = (5, 2)."
+},
+{
+"id": "V2-P1-003",
+"p": "P1",
+"sk": "dp",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find k if 2i + kj is perpendicular to 3i − 6j.</p>",
+"o": [
+[
+"1",
+""
+],
+[
+"−1",
+"6 − 6k = 0 gives k = 1."
+],
+[
+"4",
+"Perpendicular vectors have a dot product of 0."
+],
+[
+"9",
+"Solve 2(3) + k(−6) = 0."
+]
+],
+"k": 0,
+"h": "Perpendicular means the dot product is 0.",
+"sol": "6 − 6k = 0, so k = 1."
+},
+{
+"id": "V2-P1-004",
+"p": "P1",
+"sk": "pr",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the scalar projection of a = 2i + 6j on b = 3i + 4j.</p>",
+"o": [
+[
+"6",
+""
+],
+[
+"30",
+"Divide a · b by |b| = 5."
+],
+[
+"6/5",
+"Divide by |b|, not by |b|²."
+],
+[
+"30/√40",
+"Divide by |b|, not |a|."
+]
+],
+"k": 0,
+"h": "Scalar projection of a on b = a · b / |b|.",
+"sol": "a · b = 6 + 24 = 30 and |b| = 5, so 30/5 = 6."
+},
+{
+"id": "V2-P1-005",
+"p": "P1",
+"sk": "rt",
+"d": 4,
+"dok": 3,
+"stem": "<p>A is (1, 4) and B is (10, −2). P divides AB internally in the ratio 2 : 1. Find P.</p>",
+"o": [
+[
+"(7, 0)",
+""
+],
+[
+"(4, 2)",
+"That divides AB in the ratio 1 : 2."
+],
+[
+"(19, −8)",
+"That divides AB externally."
+],
+[
+"(5.5, 1)",
+"That is the midpoint."
+]
+],
+"k": 0,
+"h": "P = (1 × a + 2 × b)/3 when AP : PB = 2 : 1.",
+"sol": "P = ((1 + 20)/3, (4 − 4)/3) = (7, 0)."
+},
+{
+"id": "V2-P1-006",
+"p": "P1",
+"sk": "sc",
+"d": 4,
+"dok": 3,
+"stem": "<p>Two sides of a triangle are 5 cm and 8 cm, with an angle of 60° between them. Find the third side.</p>",
+"o": [
+[
+"7 cm",
+""
+],
+[
+"√129 cm",
+"The cosine rule subtracts 2bc cos A."
+],
+[
+"13 cm",
+"The sides do not add like that."
+],
+[
+"√89 cm",
+"Remember the term −2bc cos A = −40."
+]
+],
+"k": 0,
+"h": "a² = b² + c² − 2bc cos A.",
+"sol": "a² = 25 + 64 − 2(5)(8)(0.5) = 49, so a = 7 cm."
+},
+{
+"id": "V2-P2A-001",
+"p": "A",
+"sk": "dp",
+"d": 3,
+"dok": 2,
+"stem": "<p>a = 3i − 4j and b = 6i + 8j.</p><p>(a) Find a · b. (1 mark)<br>(b) Find |a| and |b|. (1 mark)<br>(c) Find the angle between a and b, correct to 1 decimal place. (2 marks)<br>(d) Find the unit vector in the direction of b. (2 marks)</p>",
+"h": [
+"cos θ = a · b / (|a||b|).",
+"Unit vector = b/|b|."
+],
+"c": [
+{
+"l": "(a) a · b",
+"t": "v",
+"a": "-14",
+"m": [
+"B1"
+],
+"sk": "dp"
+},
+{
+"l": "(b) Magnitudes",
+"t": "m",
+"f": [
+"|a|",
+"|b|"
+],
+"a": [
+"5",
+"10"
+],
+"m": [
+"B1"
+],
+"sk": "dp"
+},
+{
+"l": "(c) Angle (degrees)",
+"t": "r",
+"lo": 106.2,
+"hi": 106.3,
+"m": [
+"M1",
+"A1"
+],
+"sk": "dp",
+"ex": "106.3°"
+},
+{
+"l": "(d) Unit vector",
+"t": "m",
+"f": [
+"i",
+"j"
+],
+"a": [
+"3/5",
+"4/5"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "dp"
+}
+],
+"sol": "(a) 18 − 32 = −14. (b) |a| = 5, |b| = 10. (c) cos θ = −14/50 = −0.28, θ = 106.3°. (d) (6i + 8j)/10 = 0.6i + 0.8j."
+},
+{
+"id": "V2-P2A-002",
+"p": "A",
+"sk": "rt",
+"d": 3,
+"dok": 2,
+"stem": "<p>A is (2, 1), B is (5, 7) and C is (9, 15).</p><p>(a) Find AB. (1 mark)<br>(b) Find BC. (1 mark)<br>(c) What do your answers show? (1 mark)<br>(d) Find AB : BC as a fraction AB/BC. (2 marks)<br>(e) Find |AB| in surd form. (1 mark)</p>",
+"h": [
+"AB = b − a.",
+"Compare BC with AB: is one a multiple of the other?"
+],
+"c": [
+{
+"l": "(a) AB",
+"t": "m",
+"f": [
+"i",
+"j"
+],
+"a": [
+"3",
+"6"
+],
+"m": [
+"B1"
+],
+"sk": "rt"
+},
+{
+"l": "(b) BC",
+"t": "m",
+"f": [
+"i",
+"j"
+],
+"a": [
+"4",
+"8"
+],
+"m": [
+"B1"
+],
+"sk": "rt"
+},
+{
+"l": "(c) Conclusion",
+"t": "c",
+"ch": [
+"BC = 4/3 AB, so A, B and C are collinear",
+"AB is perpendicular to BC",
+"AB and BC have the same length"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "rt"
+},
+{
+"l": "(d) AB/BC",
+"t": "v",
+"a": "3/4",
+"m": [
+"M1",
+"A1"
+],
+"sk": "rt"
+},
+{
+"l": "(e) |AB|",
+"t": "v",
+"a": "3√5",
+"m": [
+"B1"
+],
+"sk": "rt",
+"keys": [
+"√"
+]
+}
+],
+"sol": "(a) (3, 6). (b) (4, 8). (c) BC = 4/3 AB, parallel with B in common, so collinear. (d) AB : BC = 3 : 4. (e) √(9 + 36) = √45 = 3√5."
+},
+{
+"id": "V2-P2A-003",
+"p": "A",
+"sk": "pr",
+"d": 3,
+"dok": 2,
+"stem": "<p>A force F = 5i + 12j newtons moves a box through a displacement d = 8i + 6j metres.</p><p>(a) Find the work done, W = F · d. (2 marks)<br>(b) Find |F|. (1 mark)<br>(c) Find the angle between F and d, correct to 1 decimal place. (2 marks)<br>(d) Find the component of F in the direction of d. (1 mark)</p>",
+"h": [
+"|d| = 10.",
+"Component of F along d = F · d / |d|."
+],
+"c": [
+{
+"l": "(a) Work done (J)",
+"t": "v",
+"a": "112",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr"
+},
+{
+"l": "(b) |F| (N)",
+"t": "v",
+"a": "13",
+"m": [
+"B1"
+],
+"sk": "pr"
+},
+{
+"l": "(c) Angle (degrees)",
+"t": "r",
+"lo": 30.4,
+"hi": 30.6,
+"m": [
+"M1",
+"A1"
+],
+"sk": "dp",
+"ex": "30.5°"
+},
+{
+"l": "(d) Component (N)",
+"t": "v",
+"a": "11.2",
+"m": [
+"B1"
+],
+"sk": "pr"
+}
+],
+"sol": "(a) 40 + 72 = 112 J. (b) √(25 + 144) = 13 N. (c) cos θ = 112/(13 × 10) = 0.8615, θ = 30.5°. (d) 112/10 = 11.2 N."
+},
+{
+"id": "V2-P2B-001",
+"p": "B",
+"sk": "sc",
+"d": 4,
+"dok": 3,
+"stem": "<p>A fishing canoe leaves Ada and paddles 10 km on a bearing of 060°. It then paddles 6 km on a bearing of 120°.</p><p>(a) Find the angle at the turning point between the two legs. (2 marks)<br>(b) Find the canoe's distance from Ada. (3 marks)<br>(c) Find the angle at Ada between the first leg and the line back to the canoe, correct to 1 decimal place. (2 marks)<br>(d) Find the bearing of the canoe from Ada. (1 mark)<br>(e) Using vectors, find the northward component of the total displacement. (2 marks)<br>(f) Find the eastward component, correct to 1 decimal place. (2 marks)<br>(g) How long would it take to paddle straight back at 4 km/h? (1 mark)</p>",
+"h": [
+"The direction turns through 60°, so the interior angle is 180° − 60°.",
+"North component of a leg = distance × cos(bearing); east = distance × sin(bearing)."
+],
+"c": [
+{
+"l": "(a) Angle (degrees)",
+"t": "v",
+"a": "120",
+"m": [
+"M1",
+"A1"
+],
+"sk": "sc"
+},
+{
+"l": "(b) Distance (km)",
+"t": "v",
+"a": "14",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "sc"
+},
+{
+"l": "(c) Angle (degrees)",
+"t": "r",
+"lo": 21.7,
+"hi": 21.9,
+"m": [
+"M1",
+"A1"
+],
+"sk": "sc",
+"ex": "21.8°"
+},
+{
+"l": "(d) Bearing (degrees)",
+"t": "r",
+"lo": 81.7,
+"hi": 81.9,
+"m": [
+"A1"
+],
+"sk": "sc",
+"ex": "081.8°"
+},
+{
+"l": "(e) North component (km)",
+"t": "v",
+"a": "2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr"
+},
+{
+"l": "(f) East component (km)",
+"t": "r",
+"lo": 13.8,
+"hi": 13.9,
+"m": [
+"M1",
+"A1"
+],
+"sk": "pr",
+"ex": "8√3 ≈ 13.9"
+},
+{
+"l": "(g) Time (hours)",
+"t": "v",
+"a": "3.5",
+"m": [
+"B1"
+],
+"sk": "sc",
+"ft": "#1/4"
+}
+],
+"sol": "(a) 180° − (120° − 60°) = 120°. (b) d² = 100 + 36 − 2(10)(6)cos 120° = 196, d = 14 km. (c) sin θ = 6 sin 120°/14 = 0.3712, θ = 21.8°. (d) 060° + 21.8° = 081.8°. (e) 10 cos 60° + 6 cos 120° = 5 − 3 = 2 km. (f) 10 sin 60° + 6 sin 120° = 8√3 = 13.9 km. Check: √(13.86² + 2²) = 14. (g) 14 ÷ 4 = 3.5 hours."
+}
+]
+}

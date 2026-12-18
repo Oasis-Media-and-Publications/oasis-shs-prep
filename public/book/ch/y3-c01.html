@@ -1,0 +1,545 @@
+<section id="s0" data-t="Where this chapter fits"><h2>Where this chapter fits</h2><div class="scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Book</td>
+<td>Year 3, Section 1: Logic (weeks 1 to 2)</td>
+</tr>
+<tr>
+<td>NaCCA curriculum</td>
+<td>In the NaCCA Additional Mathematics curriculum, Year 3</td>
+</tr>
+<tr>
+<td>Suggested time</td>
+<td>2 weeks, at the start of Year 3</td>
+</tr>
+</tbody></table></div><p><strong>By the end of this chapter you should be able to:</strong></p><ol>
+<li>decide whether a sentence is a proposition;</li>
+<li>use the connectives not (~), and (∧), or (∨), implies (⇒) and if and only if (⇔);</li>
+<li>build truth tables and recognise a tautology;</li>
+<li>write the converse, inverse and contrapositive of a statement;</li>
+<li>decide whether an argument is valid, using truth tables or Venn diagrams.</li>
+</ol><p><strong>You should already know:</strong> sets, subsets and Venn diagrams (Year 1, Chapter 2, and Year 2, Chapter 1).</p></section>
+<section id="s1" data-t="1.1 Propositions"><h2>1.1 Propositions</h2><p>A <strong>proposition</strong> (or statement) is a sentence that is either true or false, but not both. We use small letters such as p, q and r for propositions.</p><div class="we"><h3>Worked Example 1</h3><p>Which of these are propositions?</p><p>(a) Accra is the capital of Ghana. (b) Close the door. (c) 7 + 5 = 13. (d) Is it raining?</p><div class="steps"><div class="step"><p>(a) is a proposition (true). (c) is a proposition (false). (b) is a command and (d) is a question, so neither is a proposition.</p></div><div class="step"><p>The <strong>negation</strong> of p, written ~p, is "it is not true that p". If p is true, ~p is false, and the other way round.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><div class="we"><h3>Worked Example 2</h3><p>Write the negation of: (a) "Kofi is tall." (b) "All students passed."</p><div class="steps"><div class="step"><p>(a) "Kofi is not tall." (b) "Not all students passed", which means "Some students did not pass." It is <strong>not</strong> "No student passed."</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div></section>
+<section id="s2" data-t="1.2 Connectives and truth tables"><h2>1.2 Connectives and truth tables</h2><p>We join propositions with connectives to make <strong>compound statements</strong>.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Connective</th>
+<th>Symbol</th>
+<th>Read as</th>
+<th>True when</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Conjunction</td>
+<td>p ∧ q</td>
+<td>p and q</td>
+<td>both are true</td>
+</tr>
+<tr>
+<td>Disjunction</td>
+<td>p ∨ q</td>
+<td>p or q</td>
+<td>at least one is true</td>
+</tr>
+<tr>
+<td>Implication</td>
+<td>p ⇒ q</td>
+<td>if p then q</td>
+<td>every case except p true, q false</td>
+</tr>
+<tr>
+<td>Equivalence</td>
+<td>p ⇔ q</td>
+<td>p if and only if q</td>
+<td>p and q have the same truth value</td>
+</tr>
+</tbody></table></div><p>A <strong>truth table</strong> lists every possible combination of truth values. With two propositions there are 2² = 4 rows; with three there are 2³ = 8.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>p</th>
+<th>q</th>
+<th>~p</th>
+<th>p ∧ q</th>
+<th>p ∨ q</th>
+<th>p ⇒ q</th>
+<th>p ⇔ q</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+</tr>
+</tbody></table></div><p>Think of p ⇒ q as a promise: "If you score 80, I will buy you a phone." The promise is broken only when you score 80 (p true) and no phone comes (q false). If you do not score 80, the promise is not broken, whatever happens.</p><div class="we"><h3>Worked Example 3</h3><p>Build the truth table for (p ⇒ q) ∧ (q ⇒ p) and compare it with p ⇔ q.</p><div class="steps"><div class="step"><div class="scroll"><table>
+<thead>
+<tr>
+<th>p</th>
+<th>q</th>
+<th>p ⇒ q</th>
+<th>q ⇒ p</th>
+<th>(p ⇒ q) ∧ (q ⇒ p)</th>
+<th>p ⇔ q</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+</tbody></table></div></div><div class="step"><p>The last two columns are the same, so (p ⇒ q) ∧ (q ⇒ p) is <strong>logically equivalent</strong> to p ⇔ q. We write (p ⇒ q) ∧ (q ⇒ p) ≡ p ⇔ q.</p></div><div class="step"><p>A compound statement that is true in every row is a <strong>tautology</strong>. One that is false in every row is a <strong>contradiction</strong>.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><div class="we"><h3>Worked Example 4</h3><p>Show that p ∨ ~p is a tautology and p ∧ ~p is a contradiction.</p><div class="steps"><div class="step"><div class="scroll"><table>
+<thead>
+<tr>
+<th>p</th>
+<th>~p</th>
+<th>p ∨ ~p</th>
+<th>p ∧ ~p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+</tr>
+</tbody></table></div></div><div class="step"><p>The column for p ∨ ~p is all T, and the column for p ∧ ~p is all F.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><div class="we"><h3>Worked Example 5 (De Morgan's laws)</h3><p>Show that ~(p ∧ q) ≡ ~p ∨ ~q.</p><div class="steps"><div class="step"><div class="scroll"><table>
+<thead>
+<tr>
+<th>p</th>
+<th>q</th>
+<th>p ∧ q</th>
+<th>~(p ∧ q)</th>
+<th>~p</th>
+<th>~q</th>
+<th>~p ∨ ~q</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+</tbody></table></div></div><div class="step"><p>Columns 4 and 7 match. In the same way, ~(p ∨ q) ≡ ~p ∧ ~q. Compare these with the set laws (A ∩ B)′ = A′ ∪ B′ and (A ∪ B)′ = A′ ∩ B′ from Year 2, Chapter 1.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><h3>Exercise 1A</h3><div class="ex" data-key="ex-1a"><div class="q" data-q="y3-c01-ex-1a-1"><div class="qt"><b>1.</b> Which of these are propositions? (a) 2 is a prime number. (b) Please sit down. (c) Kumasi is in the Northern Region. (d) What time is it?</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> (a) Proposition (true). (b) Not a proposition (command). (c) Proposition (false). (d) Not a proposition (question).<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1a-2"><div class="qt"><b>2.</b> p is "It is raining" and q is "The match is cancelled". Write in words: (a) p ∧ q (b) ~p ∨ q (c) p ⇒ q (d) ~q ⇒ ~p.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> (a) It is raining and the match is cancelled. (b) It is not raining or the match is cancelled. (c) If it is raining, then the match is cancelled. (d) If the match is not cancelled, then it is not raining.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1a-3"><div class="qt"><b>3.</b> Build the truth table for ~(p ∨ q) and for ~p ∧ ~q. What do you notice?</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Both columns read F, F, F, T, so ~(p ∨ q) ≡ ~p ∧ ~q (De Morgan).<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1a-4"><div class="qt"><b>4.</b> Show that (p ∧ q) ⇒ p is a tautology.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> p ∧ q reads T, F, F, F, and (p ∧ q) ⇒ p reads T, T, T, T, so it is a tautology.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1a-5"><div class="qt"><b>5.</b> p is true and q is false. Find the truth value of (a) p ⇒ q (b) q ⇒ p (c) ~p ⇔ q.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> (a) F (b) T (c) ~p is F and q is F, so ~p ⇔ q is T.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s3" data-t="1.3 Converse, inverse and contrapositive"><h2>1.3 Converse, inverse and contrapositive</h2><p>From the implication p ⇒ q we can form three related statements.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Form</th>
+<th>Same truth value as p ⇒ q?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Converse</td>
+<td>q ⇒ p</td>
+<td>Not always</td>
+</tr>
+<tr>
+<td>Inverse</td>
+<td>~p ⇒ ~q</td>
+<td>Not always</td>
+</tr>
+<tr>
+<td>Contrapositive</td>
+<td>~q ⇒ ~p</td>
+<td>Always</td>
+</tr>
+</tbody></table></div><div class="we"><h3>Worked Example 6</h3><p>Take the true statement "If a number is divisible by 4, then it is even." Write its converse, inverse and contrapositive, and say whether each is true.</p><div class="steps"><div class="step"><p>Let p be "n is divisible by 4" and q be "n is even".</p></div><div class="step"><ul>
+<li>Converse (q ⇒ p): "If a number is even, then it is divisible by 4." False: 6 is even but not divisible by 4.</li>
+<li>Inverse (~p ⇒ ~q): "If a number is not divisible by 4, then it is not even." False: 6 again.</li>
+<li>Contrapositive (~q ⇒ ~p): "If a number is not even, then it is not divisible by 4." True.</li>
+</ul></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><div class="we"><h3>Worked Example 7</h3><p>Show with a truth table that p ⇒ q ≡ ~q ⇒ ~p.</p><div class="steps"><div class="step"><div class="scroll"><table>
+<thead>
+<tr>
+<th>p</th>
+<th>q</th>
+<th>p ⇒ q</th>
+<th>~q</th>
+<th>~p</th>
+<th>~q ⇒ ~p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+</tbody></table></div></div><div class="step"><p>Columns 3 and 6 match, so a statement and its contrapositive are always equivalent.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div></section>
+<section id="s4" data-t="1.4 Valid and invalid arguments"><h2>1.4 Valid and invalid arguments</h2><p>An <strong>argument</strong> is a set of statements (the <strong>premises</strong>) followed by a <strong>conclusion</strong>. The argument is <strong>valid</strong> if the conclusion must be true whenever all the premises are true. To test this, check that (premise 1 ∧ premise 2 ∧ …) ⇒ conclusion is a tautology.</p><p>Two valid forms are used again and again.</p><div class="scroll"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Premises</th>
+<th>Conclusion</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Modus ponens</td>
+<td>p ⇒ q, p</td>
+<td>q</td>
+</tr>
+<tr>
+<td>Modus tollens</td>
+<td>p ⇒ q, ~q</td>
+<td>~p</td>
+</tr>
+</tbody></table></div><p>Two common mistakes give <strong>invalid</strong> arguments: from p ⇒ q and q, concluding p (affirming the consequent), and from p ⇒ q and ~p, concluding ~q (denying the antecedent).</p><div class="we"><h3>Worked Example 8</h3><p>Is this argument valid? "If it rains, the road is wet. The road is not wet. Therefore it did not rain."</p><div class="steps"><div class="step"><p>With p: "it rains" and q: "the road is wet", the argument is p ⇒ q, ~q, therefore ~p. This is modus tollens, so it is <strong>valid</strong>. Check: ((p ⇒ q) ∧ ~q) ⇒ ~p is true in all four rows.</p></div><div class="step"><div class="scroll"><table>
+<thead>
+<tr>
+<th>p</th>
+<th>q</th>
+<th>p ⇒ q</th>
+<th>~q</th>
+<th>(p ⇒ q) ∧ ~q</th>
+<th>~p</th>
+<th>whole statement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+</tbody></table></div></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><div class="we"><h3>Worked Example 9 (using a Venn diagram)</h3><p>Is this argument valid? "All students in the science class study Additional Mathematics. Esi studies Additional Mathematics. Therefore Esi is in the science class."</p><div class="steps"><div class="step"><p>Draw the set A of students who study Additional Mathematics and the set S of science students. "All science students study Add Maths" means S ⊂ A, so S is drawn inside A.</p></div><div class="step"><p>Esi is in A, but she can be inside S (case 2) or in A outside S (case 1).</p></div><div class="step"><p>The premises do not force her into S, so the argument is <strong>invalid</strong>.</p></div><div class="step"><p>It affirms the consequent.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><figure><img src="fig/y3-c01-0.png" alt="Figure 1.1: S lies inside A, and Esi can be in either position" loading="lazy"><figcaption>Figure 1.1: S lies inside A, and Esi can be in either position</figcaption></figure><h3>Exercise 1B</h3><div class="ex" data-key="ex-1b"><div class="q" data-q="y3-c01-ex-1b-1"><div class="qt"><b>1.</b> Write the converse and contrapositive of "If a triangle is equilateral, then it is isosceles." Which is true?</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Converse: "If a triangle is isosceles, then it is equilateral" (false). Contrapositive: "If a triangle is not isosceles, then it is not equilateral" (true).<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1b-2"><div class="qt"><b>2.</b> Use a truth table to show that p ⇒ q is not equivalent to q ⇒ p.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> In the row p = T, q = F, p ⇒ q is F but q ⇒ p is T, so they are not equivalent.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1b-3"><div class="qt"><b>3.</b> Test for validity: "If Kojo lives in Tamale, he lives in Ghana. Kojo lives in Ghana. Therefore Kojo lives in Tamale."</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Invalid (affirming the consequent): Kojo could live in Accra.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1b-4"><div class="qt"><b>4.</b> Test for validity: "If x &gt; 3, then x² &gt; 9. x² is not greater than 9. Therefore x is not greater than 3."</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Valid (modus tollens).<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1b-5"><div class="qt"><b>5.</b> Use a Venn diagram: "All mangoes in the basket are ripe. This fruit is not a mango. Therefore it is not ripe." Is this valid?</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Invalid (denying the antecedent): the fruit could be a ripe pawpaw.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s5" data-t="1.5 Logic in real life: switches and circuits"><h2>1.5 Logic in real life: switches and circuits</h2><p>Electricians use logic every day. Let p be "switch P is closed" and q be "switch Q is closed".</p><ul>
+<li>Two switches in <strong>series</strong> (one after the other): the lamp is on only when both are closed. This is p ∧ q.</li>
+<li>Two switches in <strong>parallel</strong> (side by side): the lamp is on when at least one is closed. This is p ∨ q.</li>
+</ul><div class="we"><h3>Worked Example 10</h3><p>A shop in Kaneshie has a security light. It comes on when it is dark (p) and either a motion sensor detects someone (q) or the owner presses a manual switch (r). Write a logical expression for "the light is on" and find in how many cases it is on.</p><div class="steps"><div class="step"><p>The light is on when p ∧ (q ∨ r).</p></div><div class="step"><div class="scroll"><table>
+<thead>
+<tr>
+<th>p</th>
+<th>q</th>
+<th>r</th>
+<th>q ∨ r</th>
+<th>p ∧ (q ∨ r)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+</tr>
+</tbody></table></div></div><div class="step"><p>The light is on in 3 of the 8 cases, all of them when it is dark.</p></div><div class="step"><p>Logic is also used in computer programs (if…then statements), in court (a lawyer testing whether a conclusion follows from the evidence) and in everyday promises and rules.</p></div></div><div class="row"><button class="nx">Show next step</button><button class="ghost all">Show all</button><span class="small hintline">Try each step before you reveal it.</span></div></div><h3>Exercise 1C</h3><div class="ex" data-key="ex-1c"><div class="q" data-q="y3-c01-ex-1c-1"><div class="qt"><b>1.</b> A lamp is controlled by switches P and Q in parallel, and this pair is in series with switch R. (a) Write the expression for "the lamp is on". (b) In how many of the 8 cases is the lamp on?</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> (a) r ∧ (p ∨ q) (b) 3 cases.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1c-2"><div class="qt"><b>2.</b> p: "It is a weekday", q: "The shop is open", r: "Ama buys bread". Write in symbols: "If it is a weekday and the shop is open, then Ama buys bread."</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> (p ∧ q) ⇒ r.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1c-3"><div class="qt"><b>3.</b> Ama's mother says, "If you finish your homework, you can watch TV." Ama did not finish her homework but watched TV. Was the statement broken? Explain using a truth table.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> No. p (finished homework) is F and q (watched TV) is T, and F ⇒ T is T, so the statement was not broken.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-ex-1c-4"><div class="qt"><b>4.</b> Show that ~(p ⇒ q) ≡ p ∧ ~q.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Both columns are F, T, F, F (true only when p is T and q is F).<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div><h3>Group activity: Argument cards</h3><p>Work in groups of four. Your teacher gives each group 6 cards, each with a short argument from daily life (for example, "If the tro-tro is full, it leaves the station. It has left. So it was full.").</p><p>Roles (rotate after each card):</p><ul>
+<li><strong>Reader:</strong> reads the argument aloud and picks out the premises and conclusion.</li>
+<li><strong>Symboliser:</strong> chooses letters p, q, r and writes the argument in symbols.</li>
+<li><strong>Table-maker:</strong> builds the truth table or draws a Venn diagram.</li>
+<li><strong>Judge:</strong> decides valid or invalid and names the form (modus ponens, modus tollens, affirming the consequent, denying the antecedent).</li>
+</ul><p>Each group then writes one valid and one invalid argument of its own for another group to test.</p><aside class="callout">
+<p><strong>Teacher's note:</strong> Mix valid and invalid cards (about half each). Students often think an argument is valid because its conclusion is true. Stress that validity is about the form: an argument can have a true conclusion and still be invalid.</p>
+</aside></section>
+<section id="s6" data-t="Chapter summary"><h2>Chapter summary</h2><ul>
+<li>A proposition is a sentence that is either true or false.</li>
+<li>~p is the negation; p ∧ q is true only when both are true; p ∨ q is false only when both are false.</li>
+<li>p ⇒ q is false only when p is true and q is false. p ⇔ q is true when p and q have the same truth value.</li>
+<li>A tautology is always true; a contradiction is always false.</li>
+<li>De Morgan's laws: ~(p ∧ q) ≡ ~p ∨ ~q and ~(p ∨ q) ≡ ~p ∧ ~q.</li>
+<li>A statement is equivalent to its contrapositive (~q ⇒ ~p), but not to its converse (q ⇒ p) or inverse (~p ⇒ ~q).</li>
+<li>An argument is valid when (premises) ⇒ conclusion is a tautology. Modus ponens and modus tollens are valid; affirming the consequent and denying the antecedent are invalid.</li>
+</ul></section>
+<section id="s7" data-t="Review exercise"><h2>Review exercise</h2><div class="ex" data-key="review"><div class="q" data-q="y3-c01-review-1"><div class="qt"><b>1.</b> Build the truth table for p ∨ ~q.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> p ∨ ~q reads T, T, F, T (rows TT, TF, FT, FF).<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-review-2"><div class="qt"><b>2.</b> Write the negation of "All students passed."</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> "Some students did not pass."<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-review-3"><div class="qt"><b>3.</b> p is true, q is false and r is true. Find the truth value of (p ∧ q) ⇒ r.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> p ∧ q is F, and F ⇒ T is T.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-review-4"><div class="qt"><b>4.</b> Write the contrapositive of "If it is a weekday, then the shop is open."</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> "If the shop is not open, then it is not a weekday."<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-review-5"><div class="qt"><b>5.</b> Is (p ⇒ q) ∨ (q ⇒ p) a tautology? Show your working.</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Yes: the column reads T, T, T, T, since in every row at least one of p ⇒ q and q ⇒ p is true.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div><div class="q" data-q="y3-c01-review-6"><div class="qt"><b>6.</b> Test for validity: "If Yaw trains, he wins. Yaw did not train. Therefore he did not win."</div><div class="row"><button class="ghost show">Show answer</button></div><div class="ans" hidden><b>Answer:</b> Invalid (denying the antecedent): Yaw could win without training.<div class="row self"><span class="small">Did you get it?</span><button class="ghost yes">Yes ✓</button><button class="ghost no">Not yet</button></div></div><div class="fb"></div></div></div></section>
+<section id="s8" data-t="WASSCE-style questions"><h2>WASSCE-style questions</h2><ol>
+<li>p: "Ama studies hard", q: "Ama passes WASSCE", r: "Ama gets admission to university". (a) Write in symbols: "If Ama studies hard she passes WASSCE, and if she passes WASSCE she gets admission." (b) Construct a truth table to show that ((p ⇒ q) ∧ (q ⇒ r)) ⇒ (p ⇒ r) is a tautology. (c) Hence decide whether this argument is valid: "If Ama studies hard she passes; if she passes she gets admission. Therefore if Ama studies hard she gets admission."</li>
+<li>p: "x is a prime number" and q: "x is an odd number". (a) Write p ⇒ q in words. (b) Give a counterexample to show that p ⇒ q is false. (c) Write the converse of p ⇒ q and show that it is also false. (d) Write the contrapositive of p ⇒ q. Is it true or false? Explain.</li>
+</ol><details class="wa"><summary>Show worked answers</summary><div><p>1. (a) (p ⇒ q) ∧ (q ⇒ r) (b)</p><table>
+<thead>
+<tr>
+<th>p</th>
+<th>q</th>
+<th>r</th>
+<th>p ⇒ q</th>
+<th>q ⇒ r</th>
+<th>(p ⇒ q) ∧ (q ⇒ r)</th>
+<th>p ⇒ r</th>
+<th>whole</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+</tr>
+</tbody></table><p>The last column is all T, so the statement is a tautology. (c) Valid, because the statement in (b) is a tautology.</p><ol start="2">
+<li>(a) "If x is a prime number, then x is odd." (b) x = 2 is prime but not odd. (c) Converse: "If x is odd, then x is prime." False: 9 is odd but not prime. (d) Contrapositive: "If x is not odd, then x is not prime." False (x = 2), as expected, because it is equivalent to p ⇒ q, which is false.</li>
+</ol></div></details></section>

@@ -1,0 +1,485 @@
+{
+"id": "am-y1-c11",
+"subject": "am",
+"year": 1,
+"ch": 11,
+"title": "Matrices",
+"prefix": "MX",
+"lo": "Work with matrices: types, operations and 2 × 2 determinants",
+"book": "https://claude.ai/artifact/A8QSvEjg1ZCvxXKbcYGa87",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ty": "Types and order of matrices",
+"op": "Operations on matrices",
+"de": "Determinants and inverses",
+"co": "Coding and applications"
+},
+"ideas": {
+"ty": [
+"A matrix with m rows and n columns has order m × n (rows first). Square, row, column, zero, identity and diagonal matrices are named by their shape and entries.",
+"§11.1, Worked Examples 1 and 2"
+],
+"op": [
+"Add or subtract matrices of the same order entry by entry. To multiply AB, take each row of A with each column of B: multiply matching entries and add. AB is usually not equal to BA.",
+"§11.2, Worked Examples 3 to 5"
+],
+"de": [
+"For A = (a b; c d), |A| = ad − bc. If |A| ≠ 0, A⁻¹ = (1/|A|)(d −b; −c a): swap a and d, change the signs of b and c, divide by |A|. If |A| = 0, A is singular and has no inverse.",
+"§11.3, Worked Examples 6 and 7"
+],
+"co": [
+"To code a message, turn letters into numbers in pairs and multiply each pair by the coding matrix K. To decode, multiply by K⁻¹. Matrices also organise data such as sales and prices.",
+"§11.2, Worked Example 5; §11.4, Worked Example 8"
+]
+},
+"q": [
+{
+"id": "MX-P1-001",
+"p": "P1",
+"sk": "ty",
+"d": 1,
+"dok": 1,
+"stem": "<p>A matrix has 2 rows and 3 columns. What is its order?</p>",
+"o": [
+[
+"2 × 3",
+""
+],
+[
+"3 × 2",
+"Rows come first, then columns."
+],
+[
+"5",
+"The order gives rows × columns, not their sum."
+],
+[
+"6",
+"6 is the number of entries, not the order."
+]
+],
+"k": 0,
+"h": "Order = rows × columns.",
+"sol": "2 rows and 3 columns: the order is 2 × 3."
+},
+{
+"id": "MX-P1-002",
+"p": "P1",
+"sk": "op",
+"d": 1,
+"dok": 1,
+"stem": "<p>A = <table class=\"mx\"><tr><td>2</td><td>1</td></tr><tr><td>3</td><td>4</td></tr></table> and B = <table class=\"mx\"><tr><td>1</td><td>0</td></tr><tr><td>-1</td><td>2</td></tr></table>. Find A − 2B.</p>",
+"o": [
+[
+"<table class=\"mx\"><tr><td>0</td><td>1</td></tr><tr><td>5</td><td>0</td></tr></table>",
+""
+],
+[
+"<table class=\"mx\"><tr><td>1</td><td>1</td></tr><tr><td>4</td><td>2</td></tr></table>",
+"That is A − B. Multiply B by 2 first."
+],
+[
+"<table class=\"mx\"><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td></tr></table>",
+"3 − 2(−1) = 3 + 2 = 5."
+],
+[
+"<table class=\"mx\"><tr><td>4</td><td>1</td></tr><tr><td>1</td><td>8</td></tr></table>",
+"That is A + 2B."
+]
+],
+"k": 0,
+"h": "Double every entry of B, then subtract entry by entry.",
+"sol": "2B = <table class=\"mx\"><tr><td>2</td><td>0</td></tr><tr><td>-2</td><td>4</td></tr></table>, so A − 2B = <table class=\"mx\"><tr><td>2 − 2</td><td>1 − 0</td></tr><tr><td>3 + 2</td><td>4 − 4</td></tr></table> = <table class=\"mx\"><tr><td>0</td><td>1</td></tr><tr><td>5</td><td>0</td></tr></table>."
+},
+{
+"id": "MX-P1-003",
+"p": "P1",
+"sk": "de",
+"d": 1,
+"dok": 1,
+"stem": "<p>Find the determinant of <table class=\"mx\"><tr><td>3</td><td>2</td></tr><tr><td>4</td><td>5</td></tr></table>.</p>",
+"o": [
+[
+"−7",
+"ad − bc = 15 − 8, not 8 − 15."
+],
+[
+"7",
+""
+],
+[
+"8",
+"That is only bc."
+],
+[
+"23",
+"Subtract: ad − bc, not ad + bc."
+]
+],
+"k": 1,
+"h": "|A| = ad − bc.",
+"sol": "3 × 5 − 2 × 4 = 15 − 8 = 7."
+},
+{
+"id": "MX-P1-004",
+"p": "P1",
+"sk": "op",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find <table class=\"mx\"><tr><td>1</td><td>2</td></tr><tr><td>3</td><td>4</td></tr></table><table class=\"mx\"><tr><td>2</td></tr><tr><td>1</td></tr></table>.</p>",
+"o": [
+[
+"<table class=\"mx\"><tr><td>4</td></tr><tr><td>10</td></tr></table>",
+""
+],
+[
+"<table class=\"mx\"><tr><td>2</td></tr><tr><td>4</td></tr></table>",
+"Multiply each row by the column and add: 1×2 + 2×1."
+],
+[
+"<table class=\"mx\"><tr><td>5</td></tr><tr><td>11</td></tr></table>",
+"Row 1: 1×2 + 2×1 = 4, not 5."
+],
+[
+"<table class=\"mx\"><tr><td>2</td><td>2</td></tr><tr><td>3</td><td>4</td></tr></table>",
+"The answer is a 2 × 1 column matrix."
+]
+],
+"k": 0,
+"h": "Row 1 times the column, then row 2 times the column.",
+"sol": "Row 1: 1×2 + 2×1 = 4. Row 2: 3×2 + 4×1 = 10. Answer <table class=\"mx\"><tr><td>4</td></tr><tr><td>10</td></tr></table>."
+},
+{
+"id": "MX-P1-005",
+"p": "P1",
+"sk": "de",
+"d": 2,
+"dok": 2,
+"stem": "<p>Find the positive value of x for which <table class=\"mx\"><tr><td>x</td><td>4</td></tr><tr><td>2</td><td>x</td></tr></table> is singular.</p>",
+"o": [
+[
+"2",
+"x² − 8 = 0, so x² = 8, not 4."
+],
+[
+"2√2",
+""
+],
+[
+"4",
+"Check: 4 × 4 − 8 = 8, not 0."
+],
+[
+"8",
+"That is x². Take the square root."
+]
+],
+"k": 1,
+"h": "Singular means the determinant is 0.",
+"sol": "x² − 8 = 0, so x² = 8 and x = √8 = 2√2."
+},
+{
+"id": "MX-P1-006",
+"p": "P1",
+"sk": "de",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the inverse of <table class=\"mx\"><tr><td>3</td><td>1</td></tr><tr><td>5</td><td>2</td></tr></table>.</p>",
+"o": [
+[
+"<table class=\"mx\"><tr><td>2</td><td>-1</td></tr><tr><td>-5</td><td>3</td></tr></table>",
+""
+],
+[
+"<table class=\"mx\"><tr><td>2</td><td>1</td></tr><tr><td>5</td><td>3</td></tr></table>",
+"Change the signs of the off-diagonal entries too."
+],
+[
+"<table class=\"mx\"><tr><td>-2</td><td>1</td></tr><tr><td>5</td><td>-3</td></tr></table>",
+"Change the signs of b and c only, not a and d."
+],
+[
+"<table class=\"mx\"><tr><td>3</td><td>-1</td></tr><tr><td>-5</td><td>2</td></tr></table>",
+"Swap the entries on the leading diagonal: 3 and 2."
+]
+],
+"k": 0,
+"h": "The determinant is 6 − 5 = 1. Swap a and d and change the signs of b and c.",
+"sol": "|A| = 3×2 − 1×5 = 1, so A⁻¹ = <table class=\"mx\"><tr><td>2</td><td>-1</td></tr><tr><td>-5</td><td>3</td></tr></table>."
+},
+{
+"id": "MX-P2A-001",
+"p": "A",
+"sk": "op",
+"d": 3,
+"dok": 2,
+"stem": "<p>A = <table class=\"mx\"><tr><td>2</td><td>-1</td></tr><tr><td>1</td><td>3</td></tr></table> and B = <table class=\"mx\"><tr><td>1</td><td>2</td></tr><tr><td>0</td><td>-1</td></tr></table>.</p><p>(a) Find AB. (2 marks)<br>(b) Find BA. (2 marks)<br>(c) Is AB = BA? (1 mark)<br>(d) Find the determinant of AB. (1 mark)</p>",
+"h": [
+"Entry in row i, column j of AB = row i of A times column j of B.",
+"For (d), use ad − bc on your AB."
+],
+"c": [
+{
+"l": "(a) AB",
+"t": "m",
+"f": [
+"row 1, column 1",
+"row 1, column 2",
+"row 2, column 1",
+"row 2, column 2"
+],
+"a": [
+"2",
+"5",
+"1",
+"-1"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "op"
+},
+{
+"l": "(b) BA",
+"t": "m",
+"f": [
+"row 1, column 1",
+"row 1, column 2",
+"row 2, column 1",
+"row 2, column 2"
+],
+"a": [
+"4",
+"5",
+"-1",
+"-3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "op"
+},
+{
+"l": "(c) Is AB = BA?",
+"t": "c",
+"ch": [
+"No, matrix multiplication is not commutative here",
+"Yes, they are equal",
+"Only their determinants differ"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "op"
+},
+{
+"l": "(d) |AB| =",
+"t": "v",
+"a": "-7",
+"m": [
+"B1"
+],
+"sk": "de",
+"ft": "#0.0*#0.3-#0.1*#0.2"
+}
+],
+"sol": "(a) AB = <table class=\"mx\"><tr><td>2 + 0</td><td>4 + 1</td></tr><tr><td>1 + 0</td><td>2 − 3</td></tr></table> = <table class=\"mx\"><tr><td>2</td><td>5</td></tr><tr><td>1</td><td>-1</td></tr></table>. (b) BA = <table class=\"mx\"><tr><td>2 + 2</td><td>−1 + 6</td></tr><tr><td>0 − 1</td><td>0 − 3</td></tr></table> = <table class=\"mx\"><tr><td>4</td><td>5</td></tr><tr><td>-1</td><td>-3</td></tr></table>. (c) No. (d) |AB| = 2(−1) − 5(1) = −7 (also |A| × |B| = 7 × (−1))."
+},
+{
+"id": "MX-P2A-002",
+"p": "A",
+"sk": "de",
+"d": 3,
+"dok": 2,
+"stem": "<p>Use a matrix method to solve 2x + 3y = 7 and x + 2y = 4.</p><p>(a) Find the determinant of the coefficient matrix <table class=\"mx\"><tr><td>2</td><td>3</td></tr><tr><td>1</td><td>2</td></tr></table>. (1 mark)<br>(b) Find its inverse. (2 marks)<br>(c) Hence find x and y. (3 marks)</p>",
+"h": [
+"The determinant is 4 − 3 = 1.",
+"Multiply the inverse by <table class=\"mx\"><tr><td>7</td></tr><tr><td>4</td></tr></table>."
+],
+"c": [
+{
+"l": "(a) Determinant",
+"t": "v",
+"a": "1",
+"m": [
+"B1"
+],
+"sk": "de"
+},
+{
+"l": "(b) Inverse",
+"t": "m",
+"f": [
+"row 1, column 1",
+"row 1, column 2",
+"row 2, column 1",
+"row 2, column 2"
+],
+"a": [
+"2",
+"-3",
+"-1",
+"2"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "de"
+},
+{
+"l": "(c) Solution",
+"t": "m",
+"f": [
+"x",
+"y"
+],
+"a": [
+"2",
+"1"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "de"
+}
+],
+"sol": "(a) 2×2 − 3×1 = 1. (b) <table class=\"mx\"><tr><td>2</td><td>-3</td></tr><tr><td>-1</td><td>2</td></tr></table>. (c) <table class=\"mx\"><tr><td>2</td><td>-3</td></tr><tr><td>-1</td><td>2</td></tr></table><table class=\"mx\"><tr><td>7</td></tr><tr><td>4</td></tr></table> = <table class=\"mx\"><tr><td>14 − 12</td></tr><tr><td>−7 + 8</td></tr></table> = <table class=\"mx\"><tr><td>2</td></tr><tr><td>1</td></tr></table>, so x = 2 and y = 1."
+},
+{
+"id": "MX-P2B-001",
+"p": "B",
+"sk": "co",
+"d": 4,
+"dok": 3,
+"stem": "<p>(a) A chop bar sells rice at GH₵ 15 a plate and banku at GH₵ 12 a plate. On Monday it sold 20 rice and 30 banku; on Tuesday, 25 rice and 18 banku. Use <table class=\"mx\"><tr><td>20</td><td>30</td></tr><tr><td>25</td><td>18</td></tr></table><table class=\"mx\"><tr><td>15</td></tr><tr><td>12</td></tr></table> to find the takings each day. (3 marks)</p><p>(b) Messages are coded with K = <table class=\"mx\"><tr><td>3</td><td>1</td></tr><tr><td>2</td><td>1</td></tr></table>, using A = 1, B = 2, …, Z = 26.<br>(i) Code the word HI. (2 marks)<br>(ii) Find K⁻¹. (2 marks)<br>(iii) The coded pair 31, 22 is received. Decode it, and give the letters. (3 marks)</p><p>(c) Find k if <table class=\"mx\"><tr><td>k</td><td>2</td></tr><tr><td>6</td><td>3</td></tr></table> is singular, and say why it could not be used as a coding matrix. (3 marks)</p>",
+"h": [
+"H = 8 and I = 9. Multiply K by <table class=\"mx\"><tr><td>8</td></tr><tr><td>9</td></tr></table>.",
+"|K| = 3 − 2 = 1, so K⁻¹ = <table class=\"mx\"><tr><td>1</td><td>-1</td></tr><tr><td>-2</td><td>3</td></tr></table>."
+],
+"c": [
+{
+"l": "(a) Takings (GH₵)",
+"t": "m",
+"f": [
+"Monday",
+"Tuesday"
+],
+"a": [
+"660",
+"591"
+],
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(b)(i) Coded pair for HI",
+"t": "m",
+"f": [
+"first",
+"second"
+],
+"a": [
+"33",
+"25"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(b)(ii) K⁻¹",
+"t": "m",
+"f": [
+"row 1, column 1",
+"row 1, column 2",
+"row 2, column 1",
+"row 2, column 2"
+],
+"a": [
+"1",
+"-1",
+"-2",
+"3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "de"
+},
+{
+"l": "(b)(iii) Decoded numbers",
+"t": "m",
+"f": [
+"first",
+"second"
+],
+"a": [
+"9",
+"4"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "co"
+},
+{
+"l": "(b)(iii) The letters are",
+"t": "c",
+"ch": [
+"ID",
+"DI",
+"IB"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "co"
+},
+{
+"l": "(c) k =",
+"t": "v",
+"a": "4",
+"m": [
+"M1",
+"A1"
+],
+"sk": "de"
+},
+{
+"l": "(c) It cannot be a coding matrix because",
+"t": "c",
+"ch": [
+"it has no inverse, so messages could not be decoded",
+"its entries are too large",
+"it changes the order of the letters"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "de"
+}
+],
+"sol": "(a) Monday 20×15 + 30×12 = 660; Tuesday 25×15 + 18×12 = 591 (GH₵). (b)(i) K<table class=\"mx\"><tr><td>8</td></tr><tr><td>9</td></tr></table> = <table class=\"mx\"><tr><td>24 + 9</td></tr><tr><td>16 + 9</td></tr></table> = <table class=\"mx\"><tr><td>33</td></tr><tr><td>25</td></tr></table>. (ii) |K| = 1, K⁻¹ = <table class=\"mx\"><tr><td>1</td><td>-1</td></tr><tr><td>-2</td><td>3</td></tr></table>. (iii) K⁻¹<table class=\"mx\"><tr><td>31</td></tr><tr><td>22</td></tr></table> = <table class=\"mx\"><tr><td>31 − 22</td></tr><tr><td>−62 + 66</td></tr></table> = <table class=\"mx\"><tr><td>9</td></tr><tr><td>4</td></tr></table>: I, D, so ID. (c) 3k − 12 = 0, k = 4. A singular matrix has no inverse, so the message could not be decoded."
+}
+]
+}

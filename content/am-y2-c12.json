@@ -1,0 +1,470 @@
+{
+"id": "am-y2-c12",
+"subject": "am",
+"year": 2,
+"ch": 12,
+"title": "Differentiation",
+"prefix": "D2",
+"lo": "Differentiate using the chain, product and quotient rules, including trigonometric, exponential, logarithmic and implicit functions",
+"book": "https://claude.ai/artifact/TmusVvZSz9sogBpHnL19qm",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ch": "The chain rule",
+"pq": "Product and quotient rules",
+"te": "Trigonometric, exponential and log functions",
+"im": "Implicit and second derivatives"
+},
+"ideas": {
+"ch": [
+"dy/dx = dy/du × du/dx. For (ax + b)ⁿ: n(ax + b)ⁿ⁻¹ × a. Rates of change: link two rates through a chain.",
+"§12.1, Worked Examples 1 to 3"
+],
+"pq": [
+"(uv)′ = u′v + uv′; (u/v)′ = (u′v − uv′)/v². Take out common factors to simplify.",
+"§12.2, Worked Examples 4 and 5"
+],
+"te": [
+"(sin ax)′ = a cos ax, (cos ax)′ = −a sin ax, (eᵃˣ)′ = a eᵃˣ, (ln u)′ = u′/u. Combine with the chain and product rules.",
+"§12.3, Worked Examples 6 and 7"
+],
+"im": [
+"Differentiate every term with respect to x; a y term gets a factor dy/dx. Then make dy/dx the subject. Differentiate twice for d²y/dx².",
+"§12.4, Worked Examples 8 to 10"
+]
+},
+"q": [
+{
+"id": "D2-P1-001",
+"p": "P1",
+"sk": "ch",
+"d": 2,
+"dok": 1,
+"stem": "<p>Differentiate y = (2x + 1)⁴.</p>",
+"o": [
+[
+"8(2x + 1)³",
+""
+],
+[
+"4(2x + 1)³",
+"Multiply by the derivative of the inside, 2."
+],
+[
+"2(2x + 1)³",
+"Bring down the power 4 as well."
+],
+[
+"8(2x + 1)⁴",
+"Reduce the power by 1."
+]
+],
+"k": 0,
+"h": "Chain rule: power × bracket^(power − 1) × derivative of the inside.",
+"sol": "4(2x + 1)³ × 2 = 8(2x + 1)³."
+},
+{
+"id": "D2-P1-002",
+"p": "P1",
+"sk": "te",
+"d": 2,
+"dok": 1,
+"stem": "<p>Differentiate y = sin 3x.</p>",
+"o": [
+[
+"3cos 3x",
+""
+],
+[
+"cos 3x",
+"Multiply by 3, the derivative of 3x."
+],
+[
+"−3cos 3x",
+"The derivative of sin is +cos."
+],
+[
+"3 sin 3x",
+"sin differentiates to cos."
+]
+],
+"k": 0,
+"h": "d/dx (sin ax) = a cos ax.",
+"sol": "3cos 3x."
+},
+{
+"id": "D2-P1-003",
+"p": "P1",
+"sk": "te",
+"d": 3,
+"dok": 2,
+"stem": "<p>Differentiate y = ln(x² + 1).</p>",
+"o": [
+[
+"2x/(x² + 1)",
+""
+],
+[
+"1/(x² + 1)",
+"Multiply by the derivative of the inside, 2x."
+],
+[
+"2x ln(x² + 1)",
+"d/dx ln u = u′/u."
+],
+[
+"2/(x² + 1)",
+"The inside differentiates to 2x, not 2."
+]
+],
+"k": 0,
+"h": "d/dx ln u = u′/u.",
+"sol": "u = x² + 1, u′ = 2x, so 2x/(x² + 1)."
+},
+{
+"id": "D2-P1-004",
+"p": "P1",
+"sk": "pq",
+"d": 3,
+"dok": 2,
+"stem": "<p>Differentiate y = xeˣ.</p>",
+"o": [
+[
+"eˣ(1 + x)",
+""
+],
+[
+"eˣ",
+"Use the product rule: both x and eˣ change."
+],
+[
+"xeˣ",
+"Don't forget the derivative of x."
+],
+[
+"eˣ + x",
+"The second term is x × eˣ, not x."
+]
+],
+"k": 0,
+"h": "Product rule: (uv)′ = u′v + uv′.",
+"sol": "1 × eˣ + x × eˣ = eˣ(1 + x)."
+},
+{
+"id": "D2-P1-005",
+"p": "P1",
+"sk": "im",
+"d": 4,
+"dok": 3,
+"stem": "<p>Find dy/dx for x² + y² = 169 at the point (5, 12).</p>",
+"o": [
+[
+"−5/12",
+""
+],
+[
+"5/12",
+"2x + 2y dy/dx = 0 gives dy/dx = −x/y."
+],
+[
+"−12/5",
+"Check: dy/dx = −x/y = −5/12."
+],
+[
+"12/5",
+"That is the gradient of the radius, with the wrong sign too."
+]
+],
+"k": 0,
+"h": "Differentiate implicitly: 2x + 2y dy/dx = 0.",
+"sol": "dy/dx = −x/y = −5/12."
+},
+{
+"id": "D2-P1-006",
+"p": "P1",
+"sk": "im",
+"d": 4,
+"dok": 3,
+"stem": "<p>Find d²y/dx² for y = e³ˣ + cos x.</p>",
+"o": [
+[
+"9e³ˣ − cos x",
+""
+],
+[
+"3e³ˣ − sin x",
+"That is the first derivative. Differentiate again."
+],
+[
+"9e³ˣ + cos x",
+"−sin x differentiates to −cos x."
+],
+[
+"9e³ˣ − sin x",
+"Differentiate −sin x again."
+]
+],
+"k": 0,
+"h": "Differentiate twice.",
+"sol": "dy/dx = 3e³ˣ − sin x; d²y/dx² = 9e³ˣ − cos x."
+},
+{
+"id": "D2-P2A-001",
+"p": "A",
+"sk": "ch",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Differentiate y = (x² + 3)⁴. (2 marks)<br>(b) y = √(1 + 2x). Find dy/dx when x = 4. (2 marks)<br>(c) y = 1/(x − 2)². Find dy/dx when x = 3. (2 marks)</p>",
+"h": [
+"(b) y = (1 + 2x)^(1/2), so dy/dx = (1 + 2x)^(−1/2).",
+"(c) y = (x − 2)⁻², so dy/dx = −2(x − 2)⁻³."
+],
+"c": [
+{
+"l": "(a) dy/dx =",
+"t": "e",
+"a": "8x(x^2+3)^3",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ch",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"(",
+")"
+]
+},
+{
+"l": "(b) dy/dx at x = 4",
+"t": "v",
+"a": "1/3",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ch"
+},
+{
+"l": "(c) dy/dx at x = 3",
+"t": "v",
+"a": "-2",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ch"
+}
+],
+"sol": "(a) 4(x² + 3)³ × 2x = 8x(x² + 3)³. (b) 1/√(1 + 2x) = 1/√9 = 1/3. (c) −2/(x − 2)³ = −2/1 = −2."
+},
+{
+"id": "D2-P2A-002",
+"p": "A",
+"sk": "pq",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Differentiate y = x³(2x − 1)², giving your answer fully factorised. (3 marks)<br>(b) Find its value when x = 1. (1 mark)<br>(c) y = (3x − 1)/(x + 2). Find dy/dx when x = 0. (2 marks)</p>",
+"h": [
+"(a) Product rule: 3x²(2x − 1)² + x³ × 2(2x − 1) × 2. Take out x²(2x − 1).",
+"(c) Quotient rule: [3(x + 2) − (3x − 1)]/(x + 2)²."
+],
+"c": [
+{
+"l": "(a) dy/dx =",
+"t": "e",
+"a": "x^2(2x-1)(10x-3)",
+"m": [
+"M1",
+"A1",
+"A1"
+],
+"sk": "pq",
+"keys": [
+"x",
+"^",
+"+",
+"−",
+"(",
+")"
+]
+},
+{
+"l": "(b) Value at x = 1",
+"t": "v",
+"a": "7",
+"m": [
+"B1"
+],
+"sk": "pq"
+},
+{
+"l": "(c) dy/dx at x = 0",
+"t": "v",
+"a": "7/4",
+"m": [
+"M1",
+"A1"
+],
+"sk": "pq"
+}
+],
+"sol": "(a) 3x²(2x − 1)² + 4x³(2x − 1) = x²(2x − 1)(6x − 3 + 4x) = x²(2x − 1)(10x − 3). (b) 1 × 1 × 7 = 7. (c) 7/(x + 2)² = 7/4."
+},
+{
+"id": "D2-P2A-003",
+"p": "A",
+"sk": "te",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) y = e²ˣ sin x. Find dy/dx when x = 0. (2 marks)<br>(b) Find the gradient and y-intercept of the tangent to y = x² ln x at x = 1. (2 marks)<br>(c) y = sin²x. Find dy/dx when x = π/4. (2 marks)</p>",
+"h": [
+"(a) dy/dx = 2e²ˣ sin x + e²ˣ cos x.",
+"(b) dy/dx = 2x ln x + x, and y = 0 when x = 1."
+],
+"c": [
+{
+"l": "(a) dy/dx at x = 0",
+"t": "v",
+"a": "1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "te"
+},
+{
+"l": "(b) Tangent",
+"t": "m",
+"f": [
+"gradient",
+"y-intercept"
+],
+"a": [
+"1",
+"-1"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "te"
+},
+{
+"l": "(c) dy/dx at x = π/4",
+"t": "v",
+"a": "1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "te"
+}
+],
+"sol": "(a) e⁰(2 sin 0 + cos 0) = 1. (b) Gradient 2(1)(0) + 1 = 1; through (1, 0): y = x − 1. (c) 2 sin x cos x = sin 2x = sin(π/2) = 1."
+},
+{
+"id": "D2-P2B-001",
+"p": "B",
+"sk": "im",
+"d": 4,
+"dok": 3,
+"stem": "<p>A curve has equation x² + 2xy − y² = 7.</p><p>(a) Find dy/dx at the point (2, 1). (3 marks)<br>(b) Find the gradient and y-intercept of the tangent at (2, 1). (2 marks)<br>(c) Find the gradient and y-intercept of the normal at (2, 1). (2 marks)<br>(d) y = e⁻ˣ + x³. Find d²y/dx² when x = 0. (2 marks)<br>(e) A spherical balloon is blown up at 100 cm³ per second. Find the rate at which its radius grows when r = 5 cm, correct to 3 decimal places. (3 marks)<br>(f) d²y/dx² &gt; 0 at a point. What does this tell you about the curve there? (1 mark)</p>",
+"h": [
+"(a) 2x + 2y + 2x dy/dx − 2y dy/dx = 0.",
+"(e) V = 4πr³/3, so dV/dt = 4πr² dr/dt."
+],
+"c": [
+{
+"l": "(a) dy/dx",
+"t": "v",
+"a": "-3",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "im"
+},
+{
+"l": "(b) Tangent",
+"t": "m",
+"f": [
+"gradient",
+"y-intercept"
+],
+"a": [
+"-3",
+"7"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "im"
+},
+{
+"l": "(c) Normal",
+"t": "m",
+"f": [
+"gradient",
+"y-intercept"
+],
+"a": [
+"1/3",
+"1/3"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "im"
+},
+{
+"l": "(d) d²y/dx² at x = 0",
+"t": "v",
+"a": "1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "im"
+},
+{
+"l": "(e) dr/dt (cm/s)",
+"t": "r",
+"lo": 0.3175,
+"hi": 0.3185,
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "ch",
+"ex": "1/π ≈ 0.318"
+},
+{
+"l": "(f) Meaning",
+"t": "c",
+"ch": [
+"The curve bends upwards (concave up) there",
+"The curve is falling there",
+"The curve has a maximum there"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "im"
+}
+],
+"sol": "(a) dy/dx = (x + y)/(y − x) = 3/(−1) = −3. (b) y − 1 = −3(x − 2), y = −3x + 7. (c) y − 1 = (x − 2)/3, y = x/3 + 1/3. (d) y″ = e⁻ˣ + 6x = 1. (e) 100 = 4π(25) dr/dt, dr/dt = 1/π = 0.318 cm/s. (f) The gradient is increasing, so the curve is concave up."
+}
+]
+}

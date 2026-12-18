@@ -1,0 +1,469 @@
+{
+"id": "am-y2-c03",
+"subject": "am",
+"year": 2,
+"ch": 3,
+"title": "Series",
+"prefix": "SE",
+"lo": "Find sums of arithmetic and geometric series, sums to infinity, and use series to model real situations",
+"book": "https://claude.ai/artifact/GrYSJiC1UZ6TomfPmPkgF5",
+"marks": {
+"P1": 1,
+"A": 6,
+"B": 13
+},
+"skills": {
+"ap": "Sums of arithmetic series",
+"gp": "Sums of geometric series",
+"inf": "Sums to infinity",
+"mn": "Means and recursive formulas"
+},
+"ideas": {
+"ap": [
+"Sₙ = n/2 [2a + (n − 1)d] = n/2 (first + last). To find n from a sum, form a quadratic in n.",
+"§3.1, Worked Examples 1 to 4"
+],
+"gp": [
+"Sₙ = a(rⁿ − 1)/(r − 1). For 'least n so that the sum exceeds …', solve the inequality and round up.",
+"§3.2, Worked Examples 5 and 6"
+],
+"inf": [
+"A GP converges only when −1 &lt; r &lt; 1. Then S∞ = a/(1 − r).",
+"§3.3, Worked Examples 7 to 9"
+],
+"mn": [
+"Arithmetic means fill the gap with equal steps; geometric means with equal ratios. A recursive formula gives each term from the one before.",
+"§3.4, Worked Example 10; §3.5, Worked Examples 11 and 12"
+]
+},
+"q": [
+{
+"id": "SE-P1-001",
+"p": "P1",
+"sk": "ap",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the sum of the whole numbers from 1 to 100.</p>",
+"o": [
+[
+"5050",
+""
+],
+[
+"5000",
+"Use n/2 × (first + last) = 50 × 101."
+],
+[
+"10100",
+"Divide by 2: there are 50 pairs, not 100."
+],
+[
+"100",
+"100 is the last term."
+]
+],
+"k": 0,
+"h": "Pair the first and last terms: 1 + 100, 2 + 99, …",
+"sol": "Sₙ = n/2 (a + l) = 100/2 × (1 + 100) = 5050."
+},
+{
+"id": "SE-P1-002",
+"p": "P1",
+"sk": "gp",
+"d": 2,
+"dok": 1,
+"stem": "<p>Find the sum of the first 5 terms of 1 + 2 + 4 + 8 + …</p>",
+"o": [
+[
+"31",
+""
+],
+[
+"32",
+"32 is the 6th term."
+],
+[
+"16",
+"16 is the 5th term, not the sum."
+],
+[
+"63",
+"That is the sum of 6 terms."
+]
+],
+"k": 0,
+"h": "Sₙ = a(rⁿ − 1)/(r − 1).",
+"sol": "S₅ = (2⁵ − 1)/(2 − 1) = 31."
+},
+{
+"id": "SE-P1-003",
+"p": "P1",
+"sk": "inf",
+"d": 3,
+"dok": 2,
+"stem": "<p>Find the sum to infinity of 18 + 12 + 8 + …</p>",
+"o": [
+[
+"54",
+""
+],
+[
+"27",
+"S∞ = a/(1 − r) with r = 2/3, so divide by 1/3."
+],
+[
+"36",
+"Use r = 12/18 = 2/3."
+],
+[
+"The series diverges",
+"|r| = 2/3 &lt; 1, so it converges."
+]
+],
+"k": 0,
+"h": "r = 12/18.",
+"sol": "r = 2/3, so S∞ = 18/(1 − 2/3) = 18 × 3 = 54."
+},
+{
+"id": "SE-P1-004",
+"p": "P1",
+"sk": "mn",
+"d": 3,
+"dok": 2,
+"stem": "<p>Insert two geometric means between 3 and 81.</p>",
+"o": [
+[
+"9 and 27",
+""
+],
+[
+"29 and 55",
+"These are arithmetic means."
+],
+[
+"6 and 12",
+"3, 6, 12, 81 has no common ratio."
+],
+[
+"9 and 18",
+"18 × 3 is 54, not 81."
+]
+],
+"k": 0,
+"h": "3, 3r, 3r², 3r³ = 81.",
+"sol": "3r³ = 81 gives r³ = 27 and r = 3, so the means are 9 and 27."
+},
+{
+"id": "SE-P1-005",
+"p": "P1",
+"sk": "inf",
+"d": 4,
+"dok": 3,
+"stem": "<p>Write the recurring decimal 0.272727… as a fraction in its lowest terms.</p>",
+"o": [
+[
+"3/11",
+""
+],
+[
+"27/100",
+"The digits recur for ever, so use a sum to infinity."
+],
+[
+"3/10",
+"That is 0.3."
+],
+[
+"2/7",
+"2/7 = 0.285714…"
+]
+],
+"k": 0,
+"h": "0.2727… = 0.27 + 0.0027 + … is a GP with r = 0.01.",
+"sol": "S∞ = 0.27/(1 − 0.01) = 27/99 = 3/11."
+},
+{
+"id": "SE-P1-006",
+"p": "P1",
+"sk": "ap",
+"d": 4,
+"dok": 3,
+"stem": "<p>How many terms of 5 + 9 + 13 + … must be taken to give a sum of 275?</p>",
+"o": [
+[
+"11",
+""
+],
+[
+"10",
+"S₁₀ = 230."
+],
+[
+"12",
+"S₁₂ = 324."
+],
+[
+"25",
+"Solve n/2 × [2(5) + 4(n − 1)] = 275."
+]
+],
+"k": 0,
+"h": "Sₙ = n/2 [2a + (n − 1)d] with a = 5, d = 4.",
+"sol": "n(2n + 3) = 275, so 2n² + 3n − 275 = 0, (2n + 25)(n − 11) = 0 and n = 11."
+},
+{
+"id": "SE-P2A-001",
+"p": "A",
+"sk": "ap",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Find the sum of the first 20 terms of 3 + 7 + 11 + … (2 marks)<br>(b) Evaluate the sum of (2r + 1) from r = 1 to r = 10. (2 marks)<br>(c) The sum of the first n terms of an AP is n² + 2n. Find its 10th term. (2 marks)</p>",
+"h": [
+"(b) The terms are 3, 5, 7, …, 21.",
+"(c) T₁₀ = S₁₀ − S₉."
+],
+"c": [
+{
+"l": "(a) S₂₀",
+"t": "v",
+"a": "820",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(b) Sum",
+"t": "v",
+"a": "120",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(c) 10th term",
+"t": "v",
+"a": "21",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+}
+],
+"sol": "(a) S₂₀ = 20/2 [6 + 19(4)] = 10 × 82 = 820. (b) 10 terms from 3 to 21: 10/2 (3 + 21) = 120. (c) S₁₀ = 120 and S₉ = 99, so T₁₀ = 21."
+},
+{
+"id": "SE-P2A-002",
+"p": "A",
+"sk": "gp",
+"d": 3,
+"dok": 2,
+"stem": "<p>(a) Find the sum of the first 8 terms of 2 + 6 + 18 + … (2 marks)<br>(b) Find the least number of terms of 1 + 2 + 4 + … whose sum exceeds 1000. (2 marks)<br>(c) For which values of x does 1 + 2x + 4x² + … converge? (1 mark)<br>(d) Find its sum to infinity when x = 1/4. (1 mark)</p>",
+"h": [
+"(b) Sₙ = 2ⁿ − 1.",
+"(c) The common ratio is 2x."
+],
+"c": [
+{
+"l": "(a) S₈",
+"t": "v",
+"a": "6560",
+"m": [
+"M1",
+"A1"
+],
+"sk": "gp"
+},
+{
+"l": "(b) Least n",
+"t": "v",
+"a": "10",
+"m": [
+"M1",
+"A1"
+],
+"sk": "gp"
+},
+{
+"l": "(c) Converges when",
+"t": "c",
+"ch": [
+"−1/2 &lt; x &lt; 1/2",
+"−1 &lt; x &lt; 1",
+"x &lt; 1/2",
+"x &gt; −1/2"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "inf"
+},
+{
+"l": "(d) S∞",
+"t": "v",
+"a": "2",
+"m": [
+"B1"
+],
+"sk": "inf"
+}
+],
+"sol": "(a) S₈ = 2(3⁸ − 1)/(3 − 1) = 3⁸ − 1 = 6560. (b) 2ⁿ − 1 &gt; 1000 gives 2ⁿ &gt; 1001; 2⁹ = 512, 2¹⁰ = 1024, so n = 10. (c) |2x| &lt; 1, so −1/2 &lt; x &lt; 1/2. (d) r = 1/2, so S∞ = 1/(1 − 1/2) = 2."
+},
+{
+"id": "SE-P2A-003",
+"p": "A",
+"sk": "mn",
+"d": 3,
+"dok": 2,
+"stem": "<p>A sequence is defined by u₁ = 1 and uₙ₊₁ = 2uₙ + 1.</p><p>(a) Find u₅. (1 mark)<br>(b) Suggest an explicit formula for uₙ. (2 marks)<br>(c) Insert three arithmetic means between 4 and 20. (2 marks)<br>(d) Find the geometric mean of 4 and 9. (1 mark)</p>",
+"h": [
+"The first terms are 1, 3, 7, 15, … Compare them with powers of 2.",
+"(c) 4, 4 + d, 4 + 2d, 4 + 3d, 20, so 4d = 16."
+],
+"c": [
+{
+"l": "(a) u₅",
+"t": "v",
+"a": "31",
+"m": [
+"B1"
+],
+"sk": "mn"
+},
+{
+"l": "(b) uₙ =",
+"t": "e",
+"a": "2^n-1",
+"m": [
+"M1",
+"A1"
+],
+"sk": "mn",
+"keys": [
+"n",
+"^",
+"−",
+"(",
+")"
+]
+},
+{
+"l": "(c) Means",
+"t": "m",
+"f": [
+"first",
+"second",
+"third"
+],
+"a": [
+"8",
+"12",
+"16"
+],
+"m": [
+"M1",
+"A1"
+],
+"sk": "mn"
+},
+{
+"l": "(d) Geometric mean",
+"t": "v",
+"a": "6",
+"m": [
+"B1"
+],
+"sk": "mn"
+}
+],
+"sol": "(a) 1, 3, 7, 15, 31. (b) Each term is one less than a power of 2: uₙ = 2ⁿ − 1. (c) 4d = 16, d = 4: 8, 12, 16. (d) √(4 × 9) = 6."
+},
+{
+"id": "SE-P2B-001",
+"p": "B",
+"sk": "ap",
+"d": 4,
+"dok": 3,
+"stem": "<p>A teacher's starting salary is GH₵ 24,000 a year, and it rises by GH₵ 1,200 each year.</p><p>(a) Find the salary in the 10th year. (2 marks)<br>(b) Find the total earned in the first 10 years. (2 marks)<br>(c) After how many complete years does the total earned first exceed GH₵ 500,000? (3 marks)</p><p>A ball is dropped from a height of 10 m. After each bounce it rises to 3/5 of the height it fell from.</p><p>(d) Find the height it reaches after the 3rd bounce. (2 marks)<br>(e) Find the total distance it travels before it comes to rest. (3 marks)<br>(f) Why does the total distance have a finite value? (1 mark)</p>",
+"h": [
+"(c) Sₙ = n/2 [48,000 + 1,200(n − 1)]. Try n = 15 and n = 16.",
+"(e) The ball falls 10 m, then goes up and down 6 m, 3.6 m, … Add 10 to twice the sum of the bounce heights."
+],
+"c": [
+{
+"l": "(a) 10th year salary (GH₵)",
+"t": "v",
+"a": "34800",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(b) Total in 10 years (GH₵)",
+"t": "v",
+"a": "294000",
+"m": [
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(c) Years",
+"t": "v",
+"a": "16",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "ap"
+},
+{
+"l": "(d) Height after 3rd bounce (m)",
+"t": "v",
+"a": "2.16",
+"m": [
+"M1",
+"A1"
+],
+"sk": "gp"
+},
+{
+"l": "(e) Total distance (m)",
+"t": "v",
+"a": "40",
+"m": [
+"M1",
+"M1",
+"A1"
+],
+"sk": "inf"
+},
+{
+"l": "(f) Reason",
+"t": "c",
+"ch": [
+"The bounce heights form a GP with ratio 3/5, which is less than 1",
+"The ball stops after 10 bounces",
+"The heights form an AP"
+],
+"a": 0,
+"m": [
+"B1"
+],
+"sk": "inf"
+}
+],
+"sol": "(a) 24,000 + 9(1,200) = GH₵ 34,800. (b) 10/2 (24,000 + 34,800) = GH₵ 294,000. (c) S₁₅ = 15(24,000 + 8,400) = 486,000 and S₁₆ = 16(24,000 + 9,000) = 528,000, so 16 years. (d) 10(3/5)³ = 2.16 m. (e) Bounce heights 6 + 3.6 + … = 6/(1 − 3/5) = 15 m. Total = 10 + 2(15) = 40 m. (f) The heights form a GP with |r| = 3/5 &lt; 1, so their sum converges."
+}
+]
+}
