@@ -1,6 +1,6 @@
 // Offline support: pages and assets are cached as they are visited, and the whole question
 // bank is cached on install, so students can practise with no data connection.
-const VERSION = 'qb-v4';
+const VERSION = 'qb-v5';
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const cache = await caches.open(VERSION);

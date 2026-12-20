@@ -66,6 +66,23 @@ const kv = (k, v) => `<span class="kv"><span>${k}</span><b>${v}</b></span>`;
 // fixed "random" offsets so scatter widgets look natural but never change between visits
 const NOISE = [0.9, -1.4, 0.3, 1.8, -0.6, -1.9, 1.2, 0.1, -1.1, 1.5, -0.2, 0.7];
 
+// Venn diagram: C = [[cx, cy, r, label], ...]; on = list of region membership arrays (1 = inside, 0 = outside)
+function vennSvg(C, on, H) {
+  const id = 'vn' + (++uid), mx = C.reduce((a, c) => a + c[0], 0) / C.length, my = C.reduce((a, c) => a + c[1], 0) / C.length;
+  let h = '<defs>' + C.map((c, i) => `<clipPath id="${id}i${i}"><circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}"/></clipPath><mask id="${id}o${i}"><rect x="0" y="0" width="640" height="${H}" fill="#fff"/><circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="#000"/></mask>`).join('') + '</defs>';
+  h += `<rect x="20" y="10" width="600" height="${H - 20}" rx="8" fill="none" stroke="var(--soft)" stroke-width="1.5"/><text x="32" y="32" font-size="15" font-weight="700" fill="var(--soft)">U</text>`;
+  on.forEach(bits => {
+    let g = `<rect x="20" y="10" width="600" height="${H - 20}" fill="var(--blue)" fill-opacity=".42"/>`;
+    bits.forEach((b, i) => { g = b ? `<g clip-path="url(#${id}i${i})">${g}</g>` : `<g mask="url(#${id}o${i})">${g}</g>`; });
+    h += g;
+  });
+  C.forEach(c => {
+    let dx = c[0] - mx, dy = c[1] - my; const L = Math.hypot(dx, dy) || 1; dx /= L; dy /= L;
+    h += `<circle cx="${c[0]}" cy="${c[1]}" r="${c[2]}" fill="none" stroke="var(--ink)" stroke-width="2"/><text x="${c[0] + dx * (c[2] + 14)}" y="${c[1] + dy * (c[2] + 14) + 6}" font-size="17" font-weight="700" text-anchor="middle" fill="var(--ink)">${c[3]}</text>`;
+  });
+  return h;
+}
+
 const X = {
   /* ---------- Year 1 ---------- */
   pascal(el) {
@@ -272,6 +289,152 @@ const X = {
       D.forEach(([x, y]) => { sxy += (x - mx) * (y - my); sxx += (x - mx) ** 2; syy += (y - my) ** 2; }); const b = sxy / sxx, a = my - b * mx, r = sxy / Math.sqrt(sxx * syy);
       return { curves: [{ f: x => a + b * x, col: 'r', w: 2 }], segs: D.map(([x, y]) => [x, y, x, a + b * x, { col: 's', w: 1, dash: 1 }]), pts: D.map(([x, y], i) => ({ x, y, col: i === 8 ? 'g' : 'b', r: i === 8 ? 6 : 4.5 })),
         out: `${kv('Line of y on x', `y = ${fmt(a, 3)}${sg(b, 3)}x`)}${kv('r', fmt(r, 3))}<br>The line makes the sum of the squared vertical distances (dashed) as small as possible. It always passes through (x̄, ȳ) = (${fmt(mx, 2)}, ${fmt(my, 2)}).` }; } })
+,
+  /* ---------- added 2026-12-20: chapters that had no interactive ---------- */
+  cayley(el) {
+    el.classList.add('wid');
+    const OPS = [
+      ['a + b (mod n)', (a, b, n) => (a + b) % n],
+      ['a × b (mod n)', (a, b, n) => (a * b) % n],
+      ['a + b + ab (mod n)', (a, b, n) => (a + b + a * b) % n],
+      ['a − b (mod n)', (a, b, n) => ((a - b) % n + n) % n],
+      ['the larger of a and b', (a, b) => Math.max(a, b)]
+    ];
+    let op = 0;
+    el.innerHTML = `<h3>Try it: build a Cayley table</h3><p class="small">Choose an operation on the set {0, 1, …, n − 1}. The table fills itself in, and the properties are checked for you.</p><div class="row ops">${OPS.map((o, i) => `<button class="ghost" data-o="${i}" aria-pressed="${i === 0}">a ∗ b = ${o[0]}</button>`).join('')}</div><div class="ctl"><label class="sl">Size of the set n <b class="vn"></b><input type="range" min="3" max="6" step="1" value="4" aria-label="Size of the set n"></label></div><div class="tbl"></div><div class="wout small"></div>`;
+    const inp = q('input', el), out = q('.wout', el), tb = q('.tbl', el);
+    const draw = () => {
+      const n = +inp.value, f = OPS[op][1], S = [...Array(n).keys()];
+      q('.vn', el).textContent = n;
+      const T = S.map(a => S.map(b => f(a, b, n)));
+      const comm = S.every(a => S.every(b => T[a][b] === T[b][a]));
+      const assoc = S.every(a => S.every(b => S.every(c => T[T[a][b]][c] === T[a][T[b][c]])));
+      const e = S.find(x => S.every(a => T[x][a] === a && T[a][x] === a));
+      const inv = e === undefined ? [] : S.map(a => S.find(b => T[a][b] === e && T[b][a] === e));
+      tb.innerHTML = `<table class="cay"><tr><th>∗</th>${S.map(b => `<th>${b}</th>`).join('')}</tr>${S.map(a => `<tr><th>${a}</th>${S.map(b => `<td${e !== undefined && T[a][b] === e ? ' class="e"' : ''}>${T[a][b]}</td>`).join('')}</tr>`).join('')}</table>`;
+      const invTxt = e === undefined ? 'no identity, so no inverses' : S.map((a, i) => `${a}⁻¹ = ${inv[i] === undefined ? 'none' : inv[i]}`).join(', ');
+      out.innerHTML = `${kv('Closed', 'yes')}${kv('Commutative', comm ? 'yes (table is symmetric)' : 'no')}${kv('Associative', assoc ? 'yes' : 'no')}${kv('Identity', e === undefined ? 'none' : e)}<br>Inverses: ${invTxt}. ${e !== undefined ? 'Gold cells are where the answer is the identity: each one pairs an element with its inverse.' : ''}`;
+    };
+    qa('.ops button', el).forEach(b => b.onclick = () => { op = +b.dataset.o; qa('.ops button', el).forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+    inp.addEventListener('input', draw); draw();
+  },
+  venn2(el) {
+    el.classList.add('wid');
+    const R = [
+      ['A', (a, b) => a], ['B', (a, b) => b], ['A ∪ B', (a, b) => a || b], ['A ∩ B', (a, b) => a && b],
+      ['A′', (a, b) => !a], ['A ∩ B′', (a, b) => a && !b], ['(A ∪ B)′', (a, b) => !a && !b], ['A′ ∪ B′', (a, b) => !a || !b]
+    ];
+    let pick = 2;
+    el.innerHTML = `<h3>Try it: shading a two-set Venn diagram</h3><p class="small">Set the number of elements in each region, then choose a set to shade.</p><div class="row regs">${R.map((r, i) => `<button class="ghost" data-r="${i}" aria-pressed="${i === pick}">${r[0]}</button>`).join('')}</div><div class="ctl">${[['a', 'In A only', 8], ['ab', 'In both', 5], ['b', 'In B only', 6], ['n', 'In neither', 3]].map(s => `<label class="sl">${s[1]} <b data-v="${s[0]}"></b><input type="range" data-k="${s[0]}" min="0" max="20" step="1" value="${s[2]}" aria-label="${s[1]}"></label>`).join('')}</div><svg viewBox="0 0 640 300" width="100%" role="img" aria-label="Venn diagram"></svg><div class="wout small"></div>`;
+    const svg = q('svg', el), out = q('.wout', el), C = [[255, 150, 105, 'A'], [385, 150, 105, 'B']];
+    const draw = () => {
+      const v = {}; qa('input[data-k]', el).forEach(i => { v[i.dataset.k] = +i.value; q(`b[data-v="${i.dataset.k}"]`, el).textContent = i.value; });
+      const regs = [[[1, 0], v.a, 190, 155], [[1, 1], v.ab, 320, 155], [[0, 1], v.b, 450, 155], [[0, 0], v.n, 60, 270]];
+      const f = R[pick][1]; let tot = 0;
+      svg.innerHTML = vennSvg(C, regs.filter(r => f(...r[0])).map(r => r[0]), 300) + regs.map(r => `<text x="${r[2]}" y="${r[3]}" font-size="18" font-weight="700" text-anchor="middle" fill="var(--ink)">${r[1]}</text>`).join('');
+      regs.forEach(r => { if (f(...r[0])) tot += r[1]; });
+      const all = v.a + v.ab + v.b + v.n;
+      out.innerHTML = `${kv('n(' + R[pick][0] + ')', tot)}${kv('n(A)', v.a + v.ab)}${kv('n(B)', v.ab + v.b)}${kv('n(U)', all)}<br>Check: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = ${v.a + v.ab} + ${v.ab + v.b} − ${v.ab} = ${v.a + v.ab + v.b}.`;
+    };
+    qa('.regs button', el).forEach(b => b.onclick = () => { pick = +b.dataset.r; qa('.regs button', el).forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+    qa('input', el).forEach(i => i.addEventListener('input', draw)); draw();
+  },
+  venn3(el) {
+    el.classList.add('wid');
+    const R = [
+      ['(A ∩ B)′', (a, b, c) => !(a && b)], ['A′ ∪ B′', (a, b, c) => !a || !b],
+      ['(A ∪ B)′', (a, b, c) => !(a || b)], ['A′ ∩ B′', (a, b, c) => !a && !b],
+      ['A ∩ (B ∪ C)', (a, b, c) => a && (b || c)], ['(A ∩ B) ∪ (A ∩ C)', (a, b, c) => (a && b) || (a && c)],
+      ['A ∪ (B ∩ C)', (a, b, c) => a || (b && c)], ['A ∩ B ∩ C', (a, b, c) => a && b && c], ['A only', (a, b, c) => a && !b && !c]
+    ];
+    let pick = 0;
+    el.innerHTML = `<h3>Try it: shading three-set expressions</h3><p class="small">Choose an expression to shade. Compare the pairs in each row: when two expressions shade exactly the same regions, they are equal. That is how De Morgan's laws and the distributive law work.</p><div class="row regs">${R.map((r, i) => `<button class="ghost" data-r="${i}" aria-pressed="${i === pick}">${r[0]}</button>`).join('')}</div><svg viewBox="0 0 640 340" width="100%" role="img" aria-label="Three-set Venn diagram"></svg><div class="wout small"></div>`;
+    const svg = q('svg', el), out = q('.wout', el), C = [[270, 135, 95, 'A'], [370, 135, 95, 'B'], [320, 220, 95, 'C']];
+    const bits = []; for (let i = 0; i < 8; i++) bits.push([i & 4 ? 1 : 0, i & 2 ? 1 : 0, i & 1 ? 1 : 0]);
+    const draw = () => {
+      const f = R[pick][1], on = bits.filter(b => f(...b));
+      svg.innerHTML = vennSvg(C, on, 340);
+      const same = R.map((r, i) => i).filter(i => i !== pick && bits.every(b => !!R[i][1](...b) === !!f(...b))).map(i => R[i][0]);
+      out.innerHTML = `${kv('Regions shaded', on.length + ' of 8')}<br>${same.length ? `Same shading as: <b>${same.join(', ')}</b>, so ${R[pick][0]} = ${same.join(' = ')}.` : 'No other expression in the list shades exactly these regions.'}`;
+    };
+    qa('.regs button', el).forEach(b => b.onclick = () => { pick = +b.dataset.r; qa('.regs button', el).forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+    draw();
+  },
+  inverse: P({ title: 'a function and its inverse', xr: [-8, 8], yr: [-6.5, 6.5], eq: 1, xs: 1, ys: 1,
+    sliders: [['a', 'Gradient a in f(x) = ax + b', -3, 3, 0.5, 2], ['b', 'b', -4, 4, 0.5, 1], ['p', 'Point x = p', -3, 3, 0.5, 1]],
+    draw: ({ a, b, p }) => {
+      if (a === 0) return { curves: [{ f: () => b, col: 'b' }, { f: x => x, col: 's', dash: 1, w: 1.5 }], out: `f(x) = ${fmt(b)} is a constant function. Every x gives the same output, so f is not one-to-one and has <b>no inverse</b>.` };
+      const fp = a * p + b;
+      return { curves: [{ f: x => a * x + b, col: 'b' }, { f: x => (x - b) / a, col: 'r' }, { f: x => x, col: 's', dash: 1, w: 1.5 }],
+        segs: [[p, fp, fp, p, { col: 'g', dash: 1 }]],
+        pts: [{ x: p, y: fp, col: 'b', lab: `(${fmt(p)}, ${fmt(fp)})` }, { x: fp, y: p, col: 'r', lab: `(${fmt(fp)}, ${fmt(p)})` }],
+        legend: [['f(x)', 'b'], ['f⁻¹(x)', 'r'], ['y = x', 's', 1]],
+        out: `${kv('f(x)', `${cx(a)}x${b ? sg(b) : ''}`)}${kv('f⁻¹(x)', `(x${b ? sg(-b) : ''})${a === 1 ? '' : ' / ' + fmt(a)}`)}<br>The inverse undoes f: f(${fmt(p)}) = ${fmt(fp)} and f⁻¹(${fmt(fp)}) = ${fmt(p)}. Its graph is the reflection of f in the line y = x, so every point (x, y) on f becomes (y, x) on f⁻¹.` };
+    } }),
+  /* Year 2 */
+  polyroots: P({ title: 'roots that cross, touch or flatten', xr: [-5, 5], yr: [-12, 12], xs: 1, ys: 2,
+    sliders: [['p', 'Root p', -4, 4, 0.5, -2], ['m', 'Power of (x − p)', 1, 3, 1, 2], ['r', 'Root q', -4, 4, 0.5, 2], ['k', 'Power of (x − q)', 1, 3, 1, 1], ['s', 'Sign of the leading term', -1, 1, 2, 1, v => v > 0 ? '+' : '−']],
+    draw: ({ p, m, r, k, s }) => {
+      const f = x => s * (x - p) ** m * (x - r) ** k, d = m + k;
+      const how = e => e === 1 ? 'crosses the x-axis' : e === 2 ? 'touches the x-axis and turns back' : 'crosses with a flat bend (point of inflection)';
+      const endR = s > 0 ? 'up' : 'down', endL = (d % 2 === 0) === (s > 0) ? 'up' : 'down';
+      return { curves: [{ f, col: 'b' }], pts: p === r ? [{ x: p, y: 0, col: 'r' }] : [{ x: p, y: 0, col: 'r', lab: 'p' }, { x: r, y: 0, col: 'g', lab: 'q' }],
+        out: `${kv('y', `${s < 0 ? '−' : ''}(x${sg(-p)})${m > 1 ? '<sup>' + m + '</sup>' : ''}(x${sg(-r)})${k > 1 ? '<sup>' + k + '</sup>' : ''}`)}${kv('Degree', d)}<br>${p === r ? `Both factors give the same root, so it has power ${d}: the curve ${how(d % 2 ? (d === 1 ? 1 : 3) : 2)}.` : `At x = ${fmt(p)} the curve ${how(m)}. At x = ${fmt(r)} it ${how(k)}.`} Far to the right the curve goes ${endR}; far to the left it goes ${endL}.` };
+    } }),
+  compound: P({ title: 'the compound angle formula for sin(x + B)', xr: [0, 360], yr: [-2.2, 2.2], xticks: [90, 180, 270, 360].map(v => [v, v + '°']), ys: 0.5, h: 320, lg: 'r',
+    sliders: [['B', 'Angle B', 0, 180, 5, 60, v => v + '°'], ['x', 'Angle x', 0, 360, 5, 30, v => v + '°']],
+    draw: ({ B, x }) => {
+      const s = t => Math.sin(t * deg), co = t => Math.cos(t * deg);
+      const L = s(x + B), Rr = s(x) * co(B) + co(x) * s(B), W = s(x) + s(B);
+      return { curves: [{ f: t => s(t + B), col: 'b', w: 4 }, { f: t => s(t) * co(B) + co(t) * s(B), col: 'g', dash: 1 }, { f: t => s(t) + s(B), col: 'r', w: 1.5, dash: '2 4' }],
+        segs: [[x, -2.2, x, 2.2, { col: 's', w: 1 }]], pts: [{ x, y: L, col: 'b' }, { x, y: W, col: 'r', r: 4 }],
+        legend: [['sin(x + B)', 'b'], ['sin x cos B + cos x sin B', 'g', 1], ['sin x + sin B (wrong)', 'r', 1]],
+        out: `${kv('sin(' + x + '° + ' + B + '°)', fmt(L, 4))}${kv('sin x cos B + cos x sin B', fmt(Rr, 4))}${kv('sin x + sin B', fmt(W, 4))}<br>The blue and gold curves lie exactly on top of each other for every x and every B: that is the identity. The red curve shows that sin(x + B) is <b>not</b> sin x + sin B.` };
+    } }),
+    /* Year 3 */
+  truth(el) {
+    el.classList.add('wid');
+    const E = [['p ∧ q', (p, q) => p && q], ['p ∨ q', (p, q) => p || q], ['p → q', (p, q) => !p || q], ['¬p ∨ q', (p, q) => !p || q], ['q → p', (p, q) => !q || p], ['¬q → ¬p', (p, q) => q || !p], ['p ↔ q', (p, q) => p === q], ['¬(p ∧ q)', (p, q) => !(p && q)], ['¬p ∨ ¬q', (p, q) => !p || !q]];
+    let pick = 2, P1 = true, Q1 = false;
+    el.innerHTML = `<h3>Try it: truth tables</h3><p class="small">Choose a statement, then set p and q to see which row of the table you are in.</p><div class="row ex">${E.map((x, i) => `<button class="ghost" data-e="${i}" aria-pressed="${i === pick}">${x[0]}</button>`).join('')}</div><div class="row"><button class="tp"></button><button class="tq"></button></div><div class="tbl"></div><div class="wout small"></div>`;
+    const tb = q('.tbl', el), out = q('.wout', el), TF = v => v ? 'T' : 'F';
+    const draw = () => {
+      const f = E[pick][1]; q('.tp', el).textContent = 'p is ' + (P1 ? 'true' : 'false'); q('.tq', el).textContent = 'q is ' + (Q1 ? 'true' : 'false');
+      q('.tp', el).setAttribute('aria-pressed', P1); q('.tq', el).setAttribute('aria-pressed', Q1);
+      const rows = [[true, true], [true, false], [false, true], [false, false]];
+      tb.innerHTML = `<table class="cay"><tr><th>p</th><th>q</th><th>${E[pick][0]}</th></tr>${rows.map(([p, q2]) => `<tr${p === P1 && q2 === Q1 ? ' class="now"' : ''}><td>${TF(p)}</td><td>${TF(q2)}</td><td><b>${TF(f(p, q2))}</b></td></tr>`).join('')}</table>`;
+      const col = rows.map(r => f(...r)), same = E.map((x, i) => i).filter(i => i !== pick && rows.every((r, j) => E[i][1](...r) === col[j])).map(i => E[i][0]);
+      out.innerHTML = `${kv('With these values, ' + E[pick][0] + ' is', f(P1, Q1) ? 'true' : 'false')}<br>${col.every(v => v) ? 'Every row is T, so this statement is a tautology. ' : ''}${same.length ? `It has the same truth table as <b>${same.join(', ')}</b>, so they are logically equivalent.` : ''}${pick === 2 ? ' Note that p → q is false only when p is true and q is false.' : ''}`;
+    };
+    qa('.ex button', el).forEach(b => b.onclick = () => { pick = +b.dataset.e; qa('.ex button', el).forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+    q('.tp', el).onclick = () => { P1 = !P1; draw(); }; q('.tq', el).onclick = () => { Q1 = !Q1; draw(); };
+    draw();
+  },
+  partangent: P({ title: 'tangent and normal to y² = 4ax', xr: [-7, 12], yr: [-9, 9], eq: 1, xs: 2, ys: 2, lg: 'r',
+    sliders: [['a', 'a', 0.5, 2, 0.5, 1], ['t', 'Parameter t of P(at², 2at)', -3, 3, 0.25, 1.5]],
+    draw: ({ a, t }) => {
+      const px = a * t * t, py = 2 * a * t, base = { params: [{ fx: s => a * s * s, fy: s => 2 * a * s, t0: -4, t1: 4, col: 'b' }], segs: [[-a, -9, -a, 9, { col: 's', dash: 1, w: 1.5 }]] };
+      if (t === 0) return Object.assign(base, { segs: base.segs.concat([[0, -9, 0, 9, { col: 'g' }], [-7, 0, 12, 0, { col: 'r', w: 2 }]]), pts: [{ x: 0, y: 0, col: 'k', lab: 'P(0, 0)' }, { x: a, y: 0, col: 'r', lab: 'S', dy: 16 }],
+        legend: [['tangent', 'g'], ['normal', 'r']], out: 'At the vertex (t = 0) the tangent is the y-axis, x = 0, and the normal is the x-axis, y = 0.' });
+      return Object.assign(base, { curves: [{ f: x => (x + a * t * t) / t, col: 'g' }, { f: x => -t * x + 2 * a * t + a * t ** 3, col: 'r', w: 2 }],
+        pts: [{ x: px, y: py, col: 'k', lab: `P(${fmt(px, 2)}, ${fmt(py, 2)})` }, { x: a, y: 0, col: 'r', lab: 'S', dy: 16 }, { x: -px, y: 0, col: 'g', r: 4, lab: 'T', dy: 16 }],
+        legend: [['tangent', 'g'], ['normal', 'r'], ['directrix x = −a', 's', 1]],
+        out: `${kv('Gradient of tangent', '1/t = ' + fmt(1 / t, 3))}${kv('Tangent', `${fmt(t)}y = x + ${fmt(a * t * t)}`)}${kv('Normal', `y + ${fmt(t)}x = ${fmt(2 * a * t + a * t ** 3)}`)}<br>The tangent meets the x-axis at T(−at², 0) = (${fmt(-px)}, 0). Notice that SP = ST = ${fmt(a + px)}: the focus S is always the same distance from P and from T.` });
+    } }),
+  permcomb(el) {
+    el.classList.add('wid');
+    el.innerHTML = `<h3>Try it: selections and arrangements</h3><p class="small">Choose r letters from the first n letters of the alphabet. Each chip is one selection (a combination). Each selection can be put in order in r! ways.</p><div class="ctl"><label class="sl">n <b class="vn"></b><input class="in" type="range" min="2" max="6" step="1" value="5" aria-label="n"></label><label class="sl">r <b class="vr"></b><input class="ir" type="range" min="1" max="6" step="1" value="3" aria-label="r"></label></div><div class="chips"></div><div class="wout small"></div>`;
+    const In = q('.in', el), Ir = q('.ir', el), out = q('.wout', el), ch = q('.chips', el), F = k => { let r = 1; for (let i = 2; i <= k; i++) r *= i; return r; };
+    const combos = (arr, r) => r === 0 ? [[]] : arr.length < r ? [] : combos(arr.slice(1), r - 1).map(c => [arr[0], ...c]).concat(combos(arr.slice(1), r));
+    const draw = () => {
+      const n = +In.value; if (+Ir.value > n) Ir.value = n; const r = +Ir.value;
+      q('.vn', el).textContent = n; q('.vr', el).textContent = r;
+      const L = 'ABCDEF'.slice(0, n).split(''), cs = combos(L, r), C = cs.length, Pn = C * F(r);
+      ch.innerHTML = cs.map(c => `<span class="chip">${c.join('')}</span>`).join('');
+      out.innerHTML = `${kv('Selections ⁿCᵣ', C)}${kv('Orders of each selection r!', F(r))}${kv('Arrangements ⁿPᵣ', Pn)}<br>ⁿPᵣ = r! × ⁿCᵣ: ${Pn} = ${F(r)} × ${C}. ${r > 1 ? `For example, the selection ${cs[0].join('')} can be arranged as ${cs[0].join('')}${r === 2 ? ' and ' + cs[0].slice().reverse().join('') : ', ' + [cs[0][1], cs[0][0], ...cs[0].slice(2)].join('') + ' and so on'}.` : ''} Use ⁿCᵣ when only the group matters, and ⁿPᵣ when the order matters.`;
+    };
+    In.addEventListener('input', draw); Ir.addEventListener('input', draw); draw();
+  }
 };
 window.SHW_EXTRA = X;
 })();

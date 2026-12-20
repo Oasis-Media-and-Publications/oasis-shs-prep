@@ -129,3 +129,12 @@ mark{background:#ffe08a;color:inherit;border-radius:2px;padding:0 1px}
 .top .find{margin-left:auto;margin-right:14px}
 section.flash{animation:flash 2s ease-out}
 @keyframes flash{0%{background:#fff5d1}100%{background:transparent}}
+/* widgets added 2026-12-20 */
+.wid table.cay{width:auto;margin:10px 0;font:600 16px Lexend,sans-serif}
+.wid table.cay th,.wid table.cay td{text-align:center;min-width:42px;padding:6px 10px}
+.wid table.cay th{background:var(--panel)}
+.wid table.cay td.e{background:var(--gold);color:#141a29}
+.wid table.cay tr.now td{background:var(--brand2);outline:2px solid var(--blue)}
+.wid .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.wid .chip{font:600 15px Lexend,sans-serif;padding:4px 10px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.wid .row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
