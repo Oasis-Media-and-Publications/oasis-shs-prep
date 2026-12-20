@@ -17,14 +17,55 @@ async function boot() {
   addEventListener('hashchange', route); route();
 }
 function route() {
-  const id = location.hash.slice(1);
+  const [id, sec] = decodeURIComponent(location.hash.slice(1)).split('/');
   const ch = TOC.find(c => c.id === id && c.ready);
-  if (ch) chapter(ch); else contents();
+  if (ch) chapter(ch, sec); else contents(id === 'find');
   scrollTo(0, 0);
 }
 
+/* ---------- full-text search ---------- */
+let INDEX = null;
+const loadIndex = async () => { if (!INDEX) { try { INDEX = await (await fetch('search.json')).json(); } catch (e) { INDEX = []; } } return INDEX; };
+const fold = s => s.toLowerCase().replace(/[’‘]/g, "'");
+const terms = q => fold(q).split(/\s+/).filter(t => t.length > 1);
+const reEsc = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function findText(q) {
+  const ts = terms(q); if (!ts.length || !INDEX) return [];
+  const res = [];
+  for (const [cid, sid, title, text] of INDEX) {
+    const T = fold(title), X = fold(text);
+    if (!ts.every(t => T.includes(t) || X.includes(t))) continue;
+    let score = 0;
+    for (const t of ts) { if (T.includes(t)) score += 20; let i = -1, n = 0; while ((i = X.indexOf(t, i + 1)) >= 0 && n < 20) n++; score += n; }
+    res.push({ cid, sid, title, text, score });
+  }
+  return res.sort((a, b) => b.score - a.score).slice(0, 30);
+}
+const markTerms = (html, ts) => ts.reduce((h, t) => h.replace(new RegExp('(' + reEsc(esc(t)) + ')', 'gi'), '<mark>$1</mark>'), html);
+function snippet(text, q) {
+  const ts = terms(q), X = fold(text); let at = -1;
+  for (const t of ts) { const i = X.indexOf(t); if (i >= 0 && (at < 0 || i < at)) at = i; }
+  const a = Math.max(0, at - 70), piece = (a ? '… ' : '') + text.slice(a, a + 220) + (a + 220 < text.length ? ' …' : '');
+  return markTerms(esc(piece), ts);
+}
+function highlightIn(el, q) {
+  const ts = terms(q); if (!ts.length) return null;
+  const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('.katex, button, script, mark') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+  let first = null;
+  for (const n of nodes) {
+    const v = fold(n.nodeValue); let best = -1, len = 0;
+    for (const t of ts) { const i = v.indexOf(t); if (i >= 0 && (best < 0 || i < best)) { best = i; len = t.length; } }
+    if (best < 0) continue;
+    const r = n.splitText(best); r.splitText(len);
+    const m = document.createElement('mark'); m.textContent = r.nodeValue; r.replaceWith(m);
+    if (!first) first = m;
+  }
+  return first;
+}
+
 /* ---------- contents ---------- */
-function contents() {
+function contents(focus) {
   document.title = 'SHS Additional Mathematics';
   const ready = TOC.filter(c => c.ready), tq = ready.reduce((a, c) => a + c.questions, 0), dq = ready.reduce((a, c) => a + chDone(c), 0);
   const last = store.get('last', null), lc = last && TOC.find(c => c.id === last && c.ready);
@@ -39,33 +80,48 @@ function contents() {
   </div></div>
   <main class="wrap">
     <div class="years" role="tablist">${[1, 2, 3].map(y => `<button class="ghost yr" role="tab" data-y="${y}" aria-pressed="${y === year}">Year ${y}</button>`).join('')}
-      <input id="search" type="search" placeholder="Find a chapter or topic" aria-label="Find a chapter or topic"></div>
+      <input id="search" type="search" placeholder="Search the book, e.g. partial fractions" aria-label="Search the book"></div>
     <div class="list" id="list"></div>
+    <div id="hits"></div>
   </main>
   <footer class="wrap">Sample online edition. Your progress is saved in this browser only.</footer>`;
-  const draw = () => {
-    const q = ($('#search').value || '').trim().toLowerCase();
+  const draw = async () => {
+    const raw = ($('#search').value || '').trim(), q = raw.toLowerCase();
+    sessionStorage.setItem('shsam-q', raw);
     const items = TOC.filter(c => q ? (c.title + ' ' + (c.sections || []).join(' ')).toLowerCase().includes(q) : c.year === year);
+    const hb = $('#hits');
+    if (raw.length < 3) hb.innerHTML = '';
+    else {
+      if (!INDEX) { hb.innerHTML = '<p class="m">Searching…</p>'; await loadIndex(); if (!$('#search') || $('#search').value.trim() !== raw) return; }
+      const hs = findText(raw);
+      hb.innerHTML = hs.length ? `<h2 class="hh">Found in the text (${hs.length}${hs.length === 30 ? '+' : ''})</h2>` + hs.map(h => {
+        const c = TOC.find(x => x.id === h.cid);
+        return `<a class="hit" href="#${h.cid}/${h.sid}"><div class="m">Year ${c.year} · Chapter ${c.n}: ${esc(c.title)}</div><div class="t">${markTerms(esc(h.title), terms(raw))}</div><p>${snippet(h.text, raw)}</p></a>`;
+      }).join('') : '<p class="m">No matches in the text. Try fewer or different words.</p>';
+    }
     $('#list').innerHTML = items.map(c => {
       const pct = c.ready && c.questions ? Math.round(chDone(c) / c.questions * 100) : 0;
       return `<a class="card${c.ready ? '' : ' soon'}" href="#${c.id}"><div class="n">${c.n}</div><div><div class="t">${esc(c.title)}</div><div class="m">${c.ready ? `Year ${c.year} · ${c.questions} questions · ${pct}% done` : ''}</div>${c.ready ? `<div class="bar"><i style="width:${pct}%"></i></div>` : ''}</div></a>`;
-    }).join('') || '<p>No chapter matches that search.</p>';
+    }).join('') || (raw.length < 3 ? '<p>No chapter matches that search.</p>' : '');
   };
   $$('.yr').forEach(b => b.onclick = () => { year = +b.dataset.y; store.set('year', year); $('#search').value = ''; $$('.yr').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
-  $('#search').addEventListener('input', draw);
+  let tm; $('#search').addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(draw, 200); });
+  const lastq = sessionStorage.getItem('shsam-q');
+  if (lastq) $('#search').value = lastq;
+  if (focus) setTimeout(() => $('#search').focus(), 50);
   const cb = $('#cont'); if (cb) cb.onclick = () => location.hash = (lc || ready[0]).id;
   draw();
 }
 
 /* ---------- chapter ---------- */
-async function chapter(c) {
+async function chapter(c, sec) {
   store.set('last', c.id);
   document.title = c.title + ' · SHS Additional Mathematics';
   let body = '';
   try { body = await (await fetch('ch/' + c.id + '.html')).text(); } catch (e) { body = '<p>Could not load this chapter.</p>'; }
   const i = TOC.indexOf(c), prev = TOC.slice(0, i).reverse().find(x => x.ready), next = TOC.slice(i + 1).find(x => x.ready);
   app.innerHTML = `
-  <header class="top"><div class="wrap"><a href="#">← Contents</a><div class="prog" title="Exercises done in this chapter"><i id="pbar"></i></div></div></header>
+  <header class="top"><div class="wrap"><a href="#">← Contents</a><a class="find" href="#find" aria-label="Search the book">Search</a><div class="prog" title="Exercises done in this chapter"><i id="pbar"></i></div></div></header>
   <div class="band"><div class="wrap"><div class="kick">Year ${c.year} · Chapter ${c.n}</div><h1>${esc(c.title)}</h1>${TOPICS[c.id] && TOPICS[c.id].outcome ? `<div class="lo"><span>NaCCA learning outcome</span>${esc(TOPICS[c.id].outcome)}</div>` : ''}</div></div>
   <nav class="secs" aria-label="Sections"><div class="wrap scroll" id="navrow"></div></nav>
   <main class="wrap"><div class="col" id="body">${body}
@@ -77,6 +133,16 @@ async function chapter(c) {
   $$('#navrow a').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.dataset.s).scrollIntoView({ behavior: 'smooth' }); });
   practise(c);
   enhance(c);
+  if (sec) {
+    const el = document.getElementById(sec);
+    if (el) {
+      const q = sessionStorage.getItem('shsam-q') || '';
+      $$('.step', el).forEach(s => s.classList.add('show'));
+      const m = highlightIn(el, q);
+      (m || el).scrollIntoView({ block: m ? 'center' : 'start' });
+      el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2000);
+    }
+  }
 }
 function practise(c) {
   const t = TOPICS[c.id]; if (!t || c.id === 'y3-c11') return;

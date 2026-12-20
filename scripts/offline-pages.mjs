@@ -14,6 +14,6 @@ if (fs.existsSync('content/mocks'))
 // The online textbook's shell (public/book). Chapters, figures and fonts are cached when first opened,
 // so installing the app doesn't download all 5 MB of the book at once.
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]));
-if (fs.existsSync('public/book')) pages.push('/book/', ...walk('public/book').map((f) => f.slice('public'.length)).filter((f) => !f.endsWith('/index.html') && !/^\/book\/(ch|fig)\//.test(f) && !/\.(woff2?|ttf)$/.test(f)));
+if (fs.existsSync('public/book')) pages.push('/book/', ...walk('public/book').map((f) => f.slice('public'.length)).filter((f) => !f.endsWith('/index.html') && !/^\/book\/(ch|fig)\//.test(f) && !/\.(woff2?|ttf)$/.test(f) && f !== '/book/search.json'));
 fs.writeFileSync('public/offline-pages.json', JSON.stringify(pages));
 console.log(`offline-pages.json: ${pages.length} pages`);
