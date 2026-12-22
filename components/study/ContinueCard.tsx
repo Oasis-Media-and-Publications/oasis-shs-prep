@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { readSaved, useProgress } from '@/lib/store';
+import { readSaved, useProgress, useSavedVersion } from '@/lib/store';
 import { dayNo, finishedChapters, isoDay, itemKey, mockKey } from '@/lib/study';
 import { PLAN_KEY, type SavedPlan } from './PlanView';
 import type { Run } from './SetRunner';
@@ -11,6 +11,7 @@ type Row = { href: string; text: string; cta: string; plain?: boolean };
 /** The home page's next steps: unfinished work first, then today's ten, this week's plan and the last chapter read. */
 export default function ContinueCard({ titles }: { titles: Record<string, string> }) {
   const { log } = useProgress();
+  const version = useSavedVersion();
   const [rows, setRows] = useState<Row[] | null>(null);
   useEffect(() => {
     const out: Row[] = [], today = dayNo(Date.now());
@@ -39,7 +40,7 @@ export default function ContinueCard({ titles }: { titles: Record<string, string
     const read = readSaved<string>('shsam-last');
     if (read && titles[`am-${read}`]) out.push({ href: `/book/#${read}`, text: `Last read: ${titles[`am-${read}`]}`, cta: 'Keep reading', plain: true });
     setRows(out);
-  }, [log, titles]);
+  }, [log, titles, version]);
 
   if (!rows) return null;
   return (

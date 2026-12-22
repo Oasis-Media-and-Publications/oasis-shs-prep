@@ -1,13 +1,15 @@
 'use client';
 import Link from 'next/link';
-import { resetProgress, useProgress } from '@/lib/store';
+import { useProgress } from '@/lib/store';
 import { weekly } from '@/lib/study';
-
-export type QMeta = { chapter: string; chapterTitle: string; sk: string; skill: string; href?: string; name?: string };
+import { clearProgress, useAccount } from '@/lib/account';
+import type { QMeta } from '@/lib/meta';
+import WeekBars from './WeekBars';
 
 /** Weakness map (score per skill, weakest first) and an error log of marks lost. */
 export default function ProgressView({ meta }: { meta: Record<string, QMeta> }) {
   const { att, log } = useProgress();
+  const { acct } = useAccount();
   const ids = Object.keys(att).filter((id) => meta[id]);
   if (!ids.length) return <p>You haven&apos;t answered any questions yet. Start with the <Link href="/study/check">weak-topic check</Link>, or <Link href="/practice">choose a chapter</Link>.</p>;
 
@@ -26,21 +28,12 @@ export default function ProgressView({ meta }: { meta: Record<string, QMeta> }) 
   const errors = ids.filter((id) => att[id].lost.length).sort((x, y) => att[y].at - att[x].at);
 
   const weeks = weekly(log, Date.now());
-  const weekName = (ago: number) => (ago === 0 ? 'Last 7 days' : ago === 1 ? 'The week before' : `${ago} weeks ago`);
 
   return (
     <>
       <div className="act"><Link className="btn" href="/study/daily">Today&apos;s ten questions</Link><Link className="btn ghost" href="/study/plan">My study plan</Link></div>
       <h3>Your weeks</h3>
-      <div className="bars">
-        {weeks.map((w) => (
-          <div key={w.ago} className="bar">
-            <div className="lab">{weekName(w.ago)} <span>{w.pct}% from {w.n} question{w.n > 1 ? 's' : ''}</span></div>
-            <div className="tr" aria-hidden><div className="fi" style={{ width: `${w.pct}%`, background: 'var(--brand)' }} /></div>
-          </div>
-        ))}
-        {!weeks.length && <p>No questions answered in the last six weeks.</p>}
-      </div>
+      <WeekBars weeks={weeks} />
       <h3>Skills, weakest first</h3>
       <div className="list">
         {skills.map(({ m, e, t, n, first, firstW }) => {
@@ -63,7 +56,7 @@ export default function ProgressView({ meta }: { meta: Record<string, QMeta> }) 
           ))}
         </ul>
       ) : <p>No marks lost so far.</p>}
-      <p><button className="btn ghost" onClick={() => { if (window.confirm('Clear all your progress on this device? This includes your study plan and mock papers.')) resetProgress(); }}>Clear my progress</button></p>
+      <p><button className="btn ghost" onClick={() => { if (window.confirm(`Clear all your progress ${acct ? 'in your account, on every device' : 'on this device'}? This includes your study plan and mock papers.`)) clearProgress(); }}>Clear my progress</button></p>
     </>
   );
 }

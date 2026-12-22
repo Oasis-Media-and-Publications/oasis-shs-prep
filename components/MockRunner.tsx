@@ -4,7 +4,7 @@ import { useSearchParams } from 'next/navigation';
 import { useEffect, useMemo, useState } from 'react';
 import type { Chapter } from '@/lib/types';
 import { FIXED_PAPER_SKILLS } from '@/lib/areas';
-import { mcqAttempt, saveAttempts } from '@/lib/store';
+import { mcqAttempt, readSaved, saveAttempts, useSavedVersion, writeSaved } from '@/lib/store';
 import { markValue, randomPaper, RULES, schemeTotal, type MockPaper } from '@/lib/mock';
 
 type Part = 'p1' | 'p2';
@@ -19,10 +19,7 @@ function load(key: string): Saved | null {
   try { return JSON.parse(localStorage.getItem(key) || 'null'); } catch { return null; }
 }
 function addHistory(r: MockResult) {
-  try {
-    const h: MockResult[] = JSON.parse(localStorage.getItem(HIST) || '[]');
-    localStorage.setItem(HIST, JSON.stringify([r, ...h].slice(0, 50)));
-  } catch { /* storage blocked */ }
+  writeSaved(HIST, [r, ...(readSaved<MockResult[]>(HIST) ?? [])].slice(0, 50));
 }
 
 /** Runs one timed paper. Paper 1 is marked automatically; Paper 2 is written on paper and marked with the scheme. */
@@ -244,6 +241,7 @@ export default function MockRunner({ fixed, pool, id, title }: { fixed?: MockPap
 
 export function useMockHistory() {
   const [h, setH] = useState<MockResult[]>([]);
-  useEffect(() => { try { setH(JSON.parse(localStorage.getItem(HIST) || '[]')); } catch { /* ignore */ } }, []);
+  const version = useSavedVersion();
+  useEffect(() => { setH(readSaved<MockResult[]>(HIST) ?? []); }, [version]);
   return h;
 }

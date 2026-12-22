@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { readSaved, writeSaved } from '@/lib/store';
+import { readSaved, useSavedVersion, writeSaved } from '@/lib/store';
 import { bookLink, buildPlan, dayNo, finishedChapters, isoDay, isoToDay, itemKey, mockKey, type Plan } from '@/lib/study';
 import { Choice, PoolWait, useLevels, usePool, useYears, YEAR_OPTIONS } from './usePool';
 
@@ -23,13 +23,14 @@ export default function PlanView() {
   const [saved, setSaved] = useState<SavedPlan | null>(null);
   const [editing, setEditing] = useState(false);
   const [ready, setReady] = useState(false);
+  const version = useSavedVersion();
   useEffect(() => {
     const s = readSaved<SavedPlan>(PLAN_KEY);
     setSaved(s);
     setExam(s?.exam ?? (isoToDay(WASSCE) > dayNo(Date.now()) ? WASSCE : ''));
     const p = Number(localStorage.getItem('qb-sessions-v1')); if (p) setPerWeek(p);
     setReady(true);
-  }, []);
+  }, [version]);
   if (!pool || !ready) return <PoolWait failed={failed} />;
   const keep = (s: SavedPlan) => { setSaved(s); writeSaved(PLAN_KEY, s); };
   const today = dayNo(Date.now());

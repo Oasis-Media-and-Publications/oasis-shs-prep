@@ -25,9 +25,18 @@ npm run build && npm start
 
 `content/<subject>-y<year>-c<chapter>.json`, one file per chapter (see `lib/types.ts`). The tests check that every question is well formed and that the correct answers earn full marks.
 
+## Accounts
+
+Students sign in with Google (Supabase Auth). The device keeps its own copy of all progress and `lib/account.ts` syncs it, so everything works offline and without an account. Parents get a private link (`/parent#<code>`) and no login. Admins use `/admin`.
+
+- Database: `supabase/migrations`. Tables are closed; the browser can only call the functions listed at the end of the file, and each one checks who is asking. `tests/accounts-db.test.ts` runs the real migration in an in-memory Postgres.
+- Sign-in stays hidden until the project's URL and publishable key are set in `lib/account-config.ts` or as `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_KEY`.
+- In Supabase: turn on the Google provider, turn off email sign-ups, and set the Site URL and the allowed redirect URL `<site>/account`.
+- First admin: sign in once, then run `insert into public.admins select id from auth.users where email = '<their email>';`. They can add other admins on `/admin`.
+
 ## Still to build
 
-1. Accounts and progress sync (Supabase), so progress follows a student across devices.
-2. Payments (Paystack, mobile money) and plan limits.
+1. Payments (Paystack, mobile money) and plan limits.
+2. Phone-number sign-in, for students without a Google account.
 3. Photo checking of handwritten working (Mathpix OCR, then matching against the scheme; AI only as fallback).
 4. Teacher dashboard and Play Store package (Trusted Web Activity).

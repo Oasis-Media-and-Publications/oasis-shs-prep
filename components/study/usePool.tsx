@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
-import { useProgress } from '@/lib/store';
+import { readSaved, useProgress, useSavedVersion, writeSaved } from '@/lib/store';
 import { levels, type Pool } from '@/lib/study';
 
 let cached: Pool | null = null;
@@ -34,8 +34,9 @@ export function useLevels(pool: Pool | null) {
 const PREF = 'qb-years-v1';
 export function useYears() {
   const [years, set] = useState(3);
-  useEffect(() => { const y = Number(localStorage.getItem(PREF)); if (y >= 1 && y <= 3) set(y); }, []);
-  return [years, (y: number) => { set(y); try { localStorage.setItem(PREF, String(y)); } catch { /* storage blocked */ } }] as const;
+  const version = useSavedVersion();
+  useEffect(() => { const y = Number(readSaved<number>(PREF)); if (y >= 1 && y <= 3) set(y); }, [version]);
+  return [years, (y: number) => { set(y); writeSaved(PREF, y); }] as const;
 }
 
 export function Choice<T extends string | number>({ label, value, options, onChange }: {
