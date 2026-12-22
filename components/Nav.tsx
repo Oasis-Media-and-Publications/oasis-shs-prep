@@ -1,6 +1,8 @@
 'use client';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useAccount } from '@/lib/account';
+import { accountsOpen } from '@/lib/account-config';
 
 const LINKS = [
   { href: '/', label: 'Home', match: (p: string) => p === '/' },
@@ -21,4 +23,10 @@ export default function Nav() {
       <a href="/book/">Textbook</a>
     </nav>
   );
+}
+
+/** Sits beside the site name, so the menu below stays on two lines on a phone. */
+export function AccountLink() {
+  const { acct } = useAccount();
+  return accountsOpen ? <Link href="/account" className="acct">{acct ? 'My account' : 'Sign in'}</Link> : null;
 }

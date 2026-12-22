@@ -3,8 +3,8 @@ import { AREAS, areaOf } from './areas';
 import { rng } from './mock';
 
 export type Via = 'q' | 'set' | 'daily' | 'check' | 'mock';
-/** One try at one question: f is the share of marks earned, w how much the try counts. */
-export type Try = { id: string; f: number; w: number; at: number; via: Via };
+/** One try at one question: f is the share of marks earned, w how much the try counts, s is set once it is saved to the account. */
+export type Try = { id: string; f: number; w: number; at: number; via: Via; s?: 1 };
 export type PoolQ = { id: string; ch: string; sk: string; dok: number; stem: string; o: string[]; k: number; sol: string };
 export type PoolChapter = { id: string; year: number; ch: number; title: string; skills: Record<string, string> };
 /** q: objective questions; of: the chapter of every question, written ones and the sample paper included. */
@@ -197,5 +197,15 @@ export function weekly(log: Try[], now: number, weeks = 6) {
     const ts = log.filter((t) => Math.floor((dayNo(now) - dayNo(t.at)) / 7) === ago);
     const w = ts.reduce((s, t) => s + t.w, 0);
     return { ago, n: ts.length, pct: w ? Math.round((100 * ts.reduce((s, t) => s + t.f * t.w, 0)) / w) : 0 };
+  }).filter((x) => x.n);
+}
+
+/** The same weekly figures from daily totals: [day number, questions, marks earned, marks available]. */
+export function weeklyFromDays(days: [number, number, number, number][], now: number, weeks = 6) {
+  return Array.from({ length: weeks }, (_, i) => {
+    const ago = weeks - 1 - i;
+    const ds = days.filter((d) => Math.floor((dayNo(now) - d[0]) / 7) === ago);
+    const sum = (k: 1 | 2 | 3) => ds.reduce((s, d) => s + d[k], 0);
+    return { ago, n: sum(1), pct: sum(3) ? Math.round((100 * sum(2)) / sum(3)) : 0 };
   }).filter((x) => x.n);
 }

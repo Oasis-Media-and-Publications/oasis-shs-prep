@@ -3,7 +3,8 @@ import Link from 'next/link';
 import './globals.css';
 import SWRegister from '@/components/SWRegister';
 import HashRedirect from '@/components/HashRedirect';
-import Nav from '@/components/Nav';
+import Nav, { AccountLink } from '@/components/Nav';
+import SyncStatus from '@/components/SyncStatus';
 
 export const metadata: Metadata = {
   title: { default: 'Oasis SHS Prep', template: '%s · Oasis SHS Prep' },
@@ -24,13 +25,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="top">
           <div className="in">
-            <h1><Link href="/" style={{ color: '#fff', textDecoration: 'none' }}>Oasis SHS Prep</Link></h1>
+            <div className="brandrow">
+              <h1><Link href="/" style={{ color: '#fff', textDecoration: 'none' }}>Oasis SHS Prep</Link></h1>
+              <AccountLink />
+            </div>
             <p>Additional Mathematics textbook, practice and mock papers · new NaCCA curriculum</p>
             <Nav />
           </div>
         </header>
         <main className="wrap">{children}</main>
-        <div className="wrap"><p className="foot">Works offline once installed. Your progress is saved on this device.</p></div>
+        <div className="wrap"><SyncStatus /></div>
         <SWRegister />
         <HashRedirect />
       </body>

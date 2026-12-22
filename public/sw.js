@@ -1,6 +1,6 @@
 // Offline support: pages and assets are cached as they are visited, and the whole question
 // bank is cached on install, so students can practise with no data connection.
-const VERSION = 'qb-v6';
+const VERSION = 'qb-v7';
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const cache = await caches.open(VERSION);
@@ -32,7 +32,8 @@ self.addEventListener('fetch', (e) => {
     const cache = await caches.open(VERSION);
     try {
       const res = await fetch(req);
-      if (res.ok) cache.put(req, res.clone());
+      // The address after a sign-in holds a one-time code, so that copy is not kept.
+      if (res.ok && !req.url.includes('/account?')) cache.put(req, res.clone());
       return res;
     } catch {
       return (await cache.match(req, { ignoreSearch: req.mode === 'navigate' })) || (await cache.match('/')) || Response.error();
