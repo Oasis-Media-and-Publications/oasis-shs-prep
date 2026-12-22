@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useMemo, useState } from 'react';
 import type { Chapter } from '@/lib/types';
+import { FIXED_PAPER_SKILLS } from '@/lib/areas';
+import { mcqAttempt, saveAttempts } from '@/lib/store';
 import { markValue, randomPaper, RULES, schemeTotal, type MockPaper } from '@/lib/mock';
 
 type Part = 'p1' | 'p2';
@@ -42,13 +44,21 @@ export default function MockRunner({ fixed, pool, id, title }: { fixed?: MockPap
   const paper = useMemo(() => fixed ?? (pool && s ? randomPaper(id, title, pool, s.seed ?? 1) : null), [fixed, pool, id, title, !!s, s?.seed]); // eslint-disable-line react-hooks/exhaustive-deps
   const left = s?.start ? Math.max(0, Math.round(rule.minutes * 60 - (now - s.start) / 1000)) : rule.minutes * 60;
 
-  const finish = (timeUp = false) => setS((x) => {
-    if (!x || !paper || x.stage !== 'run') return x;
-    if (part === 'p2') return { ...x, stage: 'mark', timeUp };
-    const score = paper.p1.filter((q, i) => x.ans[i] === q.k).length;
-    addHistory({ paper: id, title: paper.title, part, score, total: paper.p1.length, at: Date.now(), minutes: Math.round((Date.now() - (x.start ?? Date.now())) / 60000) });
-    return { ...x, stage: 'done', timeUp, score };
-  });
+  /** The skill a question tests, for My progress. Undefined if the question is in neither the bank nor the sample paper's list. */
+  const skillOf = (qid: string) => FIXED_PAPER_SKILLS[qid]?.split(':')[1] ?? pool?.flatMap((c) => c.q).find((q) => q.id === qid)?.sk;
+
+  const finish = (timeUp = false) => {
+    if (!s || !paper || s.stage !== 'run') return;
+    if (part === 'p2') { setS({ ...s, stage: 'mark', timeUp }); return; }
+    const score = paper.p1.filter((q, i) => s.ans[i] === q.k).length;
+    addHistory({ paper: id, title: paper.title, part, score, total: paper.p1.length, at: Date.now(), minutes: Math.round((Date.now() - (s.start ?? Date.now())) / 60000) });
+    // Questions left blank say nothing about the skill, so only answered ones count towards progress.
+    saveAttempts(paper.p1.flatMap((q, i) => {
+      const sk = skillOf(q.id);
+      return sk && s.ans[i] != null ? [{ id: q.id, a: mcqAttempt(sk, s.ans[i] === q.k) }] : [];
+    }), 'mock');
+    setS({ ...s, stage: 'done', timeUp, score });
+  };
   useEffect(() => { if (s?.stage === 'run' && left === 0) finish(true); }); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!s || !paper) return <p>Loading…</p>;
@@ -111,6 +121,7 @@ export default function MockRunner({ fixed, pool, id, title }: { fixed?: MockPap
                 const k = q.strand ?? 'Other'; m[k] = m[k] ?? [0, 0]; m[k][1]++; if (s.ans[i] === q.k) m[k][0]++; return m;
               }, {})).sort((x, y) => x[1][0] / x[1][1] - y[1][0] / y[1][1]).map(([k, [ok, n]]) => <li key={k}>{k}: {ok} of {n}</li>)}
             </ul>
+            <p className="small">These results now count in <Link href="/progress">My progress</Link>.</p>
             <p><button className="btn ghost" onClick={restart}>{paper.random ? 'Try a new paper' : 'Sit this paper again'}</button></p>
           </div>
         )}
@@ -204,6 +215,7 @@ export default function MockRunner({ fixed, pool, id, title }: { fixed?: MockPap
         <div className="box">
           <div className="total">{scoreA + scoreB} / {totalA + totalB}</div>
           <p>Section A: {scoreA} / {totalA} · Section B (best {RULES.p2.answerB}): {scoreB} / {totalB}</p>
+          <p className="small">These results now count in <Link href="/progress">My progress</Link>.</p>
           <p><button className="btn ghost" onClick={restart}>{paper.random ? 'Try a new paper' : 'Sit this paper again'}</button></p>
         </div>
       )}
@@ -216,6 +228,13 @@ export default function MockRunner({ fixed, pool, id, title }: { fixed?: MockPap
       {s.stage === 'mark' && (
         <p><button className="btn" onClick={() => {
           addHistory({ paper: id, title: paper.title, part, score: scoreA + scoreB, total: totalA + totalB, at: Date.now(), minutes: rule.minutes });
+          // Section B questions with no marks ticked are taken as not attempted. Self-marked scores count for half.
+          saveAttempts(paper.p2.flatMap((q, qi) => {
+            const sk = skillOf(q.id), e = got(qi), t = schemeTotal(q.scheme);
+            if (!sk || (q.sec === 'B' && !e)) return [];
+            const lost = q.scheme.filter((l, li) => l.m.some((_, mi) => !s.ticks[qi]?.[li * 10 + mi])).map((l) => l.l);
+            return [{ id: q.id, a: { e, t, hints: 0, per: { [sk]: [e, t] }, lost, at: Date.now(), weight: 0.5, mode: 'self' as const } }];
+          }), 'mock');
           setS({ ...s, stage: 'done', score: scoreA + scoreB });
         }}>Save my marks</button></p>
       )}

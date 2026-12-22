@@ -139,5 +139,34 @@ a{color:var(--brand)}
 .homecard:hover{border-color:var(--brand);box-shadow:0 2px 10px rgba(29,70,196,.12)}
 .homecard h3{margin:0;font-family:Lexend,sans-serif}
 .homecard p{margin:0;flex:1;color:var(--ink,#16181d)}
-.homecard .cta{color:#1d46c4;font-weight:700}
+.homecard .cta{color:var(--link);font-weight:700}
 nav{flex-wrap:wrap}
+
+/* Study tools */
+.choice{border:0;padding:0;margin:18px 0}
+.choice legend,.pick{font-weight:700;padding:0;margin-bottom:8px}
+.pick{display:grid;gap:8px;margin:18px 0;max-width:460px}
+.pick select,.pick input{font:inherit;font-weight:400;min-height:46px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.wrap a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.meter{height:8px;background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--brand)}
+.run .timer{justify-content:space-between}
+.area{margin:22px 0}.area p{margin:4px 0 6px}
+.todo{list-style:none;padding:0;margin:10px 0}
+.todo li{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.todo li>:first-child{flex:1 1 260px}
+.todo label{display:flex;gap:10px;align-items:center}
+.todo .tick{flex:none}
+.todo a{padding:8px 0;font-weight:700}
+.week{margin:22px 0;padding-left:14px;border-left:4px solid var(--line)}
+.week.now{border-color:var(--gold)}
+.week small{font:400 14px "Atkinson Hyperlegible",sans-serif;color:var(--soft);margin-left:6px}
+.next{background:var(--panel);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:14px 18px;margin:16px 0}
+.good{color:var(--ok)}.bad{color:var(--bad)}
+.list+h3,.bars+h3{margin:26px 0 12px}
+@media(max-width:560px){
+  nav{margin-top:12px;gap:2px}
+  nav a{padding:10px 11px;font-size:15px}
+  .todo li>:first-child{flex-basis:100%}
+}

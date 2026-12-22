@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 
 const LINKS = [
   { href: '/', label: 'Home', match: (p: string) => p === '/' },
+  { href: '/study', label: 'Study tools', match: (p: string) => p.startsWith('/study') },
   { href: '/practice', label: 'Practice', match: (p: string) => p.startsWith('/practice') || p.startsWith('/c/') || p.startsWith('/q/') },
   { href: '/mock', label: 'Mock papers', match: (p: string) => p.startsWith('/mock') },
   { href: '/progress', label: 'My progress', match: (p: string) => p.startsWith('/progress') },

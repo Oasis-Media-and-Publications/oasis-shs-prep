@@ -7,7 +7,8 @@ WASSCE-style Additional Mathematics and Mathematics practice for Ghana SHS stude
 - Practice by chapter and skill, with three ways to answer: objective (Paper 1), step-by-step checkpoints marked on the device, and "mark it myself" against the scheme.
 - Hints, "Explain this" links into the online textbook, and worked solutions.
 - Timed mock papers: Paper 1 (40 objective questions, 90 minutes, marked automatically, with DoK and topic breakdown) and Paper 2 (8 Section A + 7 Section B, answer any 4, 150 minutes, self-marked with the scheme). Papers are drawn from the bank, so each one is new.
-- Progress: weakness map by skill, list of marks lost, mock results. Stored on the device for now.
+- Study tools (`/study`): weak-topic check, week-by-week study plan, daily ten (missed questions return after 1, 3, 7 and 21 days) and practice sets. The logic is in `lib/study.ts`; topic areas are in `lib/areas.ts`. No account or AI needed. A new fixed mock paper needs its questions listed in `FIXED_PAPER_SKILLS` so that it counts towards progress.
+- Progress: weekly score, weakness map by skill, list of marks lost, with mock papers included. Stored on the device for now.
 - Installable (PWA) and works offline: the service worker caches every page on install.
 - Links from the textbook: `/#q-<question id>` and `/#am-y1-c05` redirect to the question or chapter.
 
